@@ -370,6 +370,15 @@
 .interview-doc .ask-list .fr-text{margin:0 0 4px;}
 .interview-doc .fr-box li{color:var(--idoc-bad);font-style:italic;}
 
+/* ---- Endings lesson (scoped) ---- */
+.endings-doc .fr-text{font-size:13.5px;margin-top:5px;}
+.endings-doc .pv-why-grid .qcard .fr-text{margin-top:6px;}
+.endings-doc .pv-side .fr-text{font-family:"IBM Plex Sans",sans-serif;}
+.endings-doc .fr-cell{color:var(--idoc-bad);font-style:italic;}
+.endings-doc .pv-table{margin-bottom:14px;}
+.endings-doc .pv-compare{margin:8px 0;}
+.endings-doc ol.pv-ex li .fr-text{margin:0;}
+
 /* ---- Passive Voice lesson (scoped) ---- */
 .passive-doc .pv-body{font-size:15px;margin:14px 0 0;}
 .passive-doc .pv-compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 14px;}
@@ -892,6 +901,7 @@
       <button class="nav-btn" data-tab="scramble">Word Scramble</button>
       <button class="nav-btn" data-tab="timer">Activity Timer</button>
       <button class="nav-btn" data-tab="passive">Passive Voice</button>
+      <button class="nav-btn" data-tab="endings">-ing, -ed &amp; -y</button>
       <button class="nav-btn" data-tab="interview">Interview Prep</button>
     </nav>
   </div>
@@ -1215,6 +1225,257 @@
 
   <footer class="note">
     Lesson tool for live screen-sharing. Have Nelly read sentences aloud before revealing answers — hearing "was" and "-ed" together is what makes the passive stick.
+  </footer>
+
+</div>
+</div>
+    </div>
+
+    <!-- ENDINGS: -ING / -ED / -Y -->
+    <div class="tab-panel hidden" id="panel-endings">
+<div class="interview-doc passive-doc endings-doc">
+<div class="wrap">
+
+  <header class="hero">
+    <span class="idoc-eyebrow"><span class="dot"></span>English with Lesley · Grammar Lesson</span>
+    <h1>-ing, -ed &amp; -y: Three Endings, Three Jobs</h1>
+    <p class="hero-sub">Small endings, big difference in meaning. When to use each one, why it matters, and the spelling traps hiding inside them.</p>
+  </header>
+
+  <nav class="jump">
+    <a href="#en-map">The map</a>
+    <a href="#en-feel">-ed vs -ing</a>
+    <a href="#en-y">-y vs -ing</a>
+    <a href="#en-spell">Spelling y / ey / ie</a>
+    <a href="#en-watch">Watch out</a>
+    <a href="#en-worksheet">Worksheet</a>
+    <a href="#en-cheat">Cheat sheet</a>
+  </nav>
+
+  <!-- 01 MAP -->
+  <section class="block" id="en-map">
+    <div class="block-head"><span class="block-num">01</span><h2>The map: three endings, three jobs</h2></div>
+    <p class="block-intro">Each ending answers a different question. Learn the question, and the ending chooses itself.</p>
+    <div class="pv-why-grid">
+      <div class="qcard"><span class="idoc-tag">-ed</span><p class="pv-why-t">How does the person feel?</p><p class="why">"I'm <strong>bored</strong>." The feeling is <em>inside</em> me.</p><div class="fr-text">Je m'ennuie.</div></div>
+      <div class="qcard"><span class="idoc-tag">-ing (adjective)</span><p class="pv-why-t">What causes the feeling?</p><p class="why">"The meeting is <strong>boring</strong>." The meeting <em>gives</em> the feeling.</p><div class="fr-text">La réunion est ennuyeuse.</div></div>
+      <div class="qcard"><span class="idoc-tag">-y</span><p class="pv-why-t">What quality does it have?</p><p class="why">"A <strong>sunny</strong> day." Noun + y = <em>full of</em> / <em>like</em> the noun.</p><div class="fr-text">Une journée ensoleillée.</div></div>
+      <div class="qcard"><span class="idoc-tag">-ing (verb)</span><p class="pv-why-t">What is happening right now?</p><p class="why">"The sun is <strong>shining</strong>." An action in progress.</p><div class="fr-text">Le soleil brille.</div></div>
+    </div>
+    <div class="callout"><span class="mark">Bonus round</span>&nbsp;The words ending in <strong>-y / -ey</strong> also change spelling when you add -ing, -ed or -s. (study → studying → studied). That's Part C.</div>
+  </section>
+
+  <!-- 02 -ED vs -ING -->
+  <section class="block" id="en-feel">
+    <div class="block-head"><span class="block-num">02</span><h2>Part A · -ed vs -ing: the feeling and its cause</h2></div>
+    <p class="block-intro">Same root, opposite direction. <strong>-ed</strong> describes the person who <em>receives</em> the feeling. <strong>-ing</strong> describes the thing (or person) that <em>creates</em> it.</p>
+    <div class="pv-compare">
+      <div class="pv-side active-side"><div class="pv-label">-ed — the person feels it</div><div class="pv-sentence small">Nelly was <strong>interested</strong> in the job.</div><div class="fr-text">Nelly était intéressée par le poste.</div></div>
+      <div class="pv-side passive-side"><div class="pv-label">-ing — the thing causes it</div><div class="pv-sentence small">The job was <strong>interesting</strong>.</div><div class="fr-text">Le poste était intéressant.</div></div>
+    </div>
+    <div class="pv-compare">
+      <div class="pv-side active-side"><div class="pv-label">-ed</div><div class="pv-sentence small">The team was <strong>exhausted</strong>.</div><div class="fr-text">L'équipe était épuisée.</div></div>
+      <div class="pv-side passive-side"><div class="pv-label">-ing</div><div class="pv-sentence small">The restructuring was <strong>exhausting</strong>.</div><div class="fr-text">La restructuration était épuisante.</div></div>
+    </div>
+    <div class="callout"><span class="mark">Why -ed?</span>&nbsp;It's the past participle, just like in the passive. Something <em>was done to</em> you: the meeting bored you, so you <strong>are bored</strong>.</div>
+    <table class="pv-table"><thead><tr><th>-ed (I feel…)</th><th>-ing (it is…)</th><th>🇫🇷 Français</th></tr></thead><tbody><tr><td><strong>bored</strong></td><td><strong>boring</strong></td><td><span class="fr-cell">ennuyé / ennuyeux</span></td></tr><tr><td><strong>interested</strong></td><td><strong>interesting</strong></td><td><span class="fr-cell">intéressé / intéressant</span></td></tr><tr><td><strong>tired</strong></td><td><strong>tiring</strong></td><td><span class="fr-cell">fatigué / fatigant</span></td></tr><tr><td><strong>excited</strong></td><td><strong>exciting</strong></td><td><span class="fr-cell">enthousiaste / passionnant</span></td></tr><tr><td><strong>confused</strong></td><td><strong>confusing</strong></td><td><span class="fr-cell">perdu / déroutant</span></td></tr><tr><td><strong>surprised</strong></td><td><strong>surprising</strong></td><td><span class="fr-cell">surpris / surprenant</span></td></tr><tr><td><strong>embarrassed</strong></td><td><strong>embarrassing</strong></td><td><span class="fr-cell">gêné / gênant</span></td></tr><tr><td><strong>frustrated</strong></td><td><strong>frustrating</strong></td><td><span class="fr-cell">frustré / frustrant</span></td></tr><tr><td><strong>relaxed</strong></td><td><strong>relaxing</strong></td><td><span class="fr-cell">détendu / relaxant</span></td></tr><tr><td><strong>motivated</strong></td><td><strong>motivating</strong></td><td><span class="fr-cell">motivé / motivant</span></td></tr></tbody></table>
+    <div class="callout"><span class="mark">Tip for French speakers</span>&nbsp;French often makes the same split: <em>intéress<strong>é</strong> / intéress<strong>ant</strong></em>, <em>fatigu<strong>é</strong> / fatig<strong>ant</strong></em>, <em>surpr<strong>is</strong> / surpren<strong>ant</strong></em>. If French says <strong>-é</strong>, English usually says <strong>-ed</strong>; if French says <strong>-ant</strong>, English usually says <strong>-ing</strong>.</div>
+  </section>
+
+  <!-- 03 -Y vs -ING -->
+  <section class="block" id="en-y">
+    <div class="block-head"><span class="block-num">03</span><h2>Part B · -y vs -ing: a quality vs an action</h2></div>
+    <p class="block-intro"><strong>-y</strong> turns a <em>noun</em> into an adjective meaning "full of" or "having the quality of". <strong>-ing</strong> comes from a <em>verb</em>: either something happening now, or the effect something has on you.</p>
+    <div class="pv-formula">
+      <span>noun</span><em>+</em><span class="hl">-y</span><em>=</em><span class="hl2">adjective (a quality)</span>
+    </div>
+    <table class="pv-table"><thead><tr><th>Noun</th><th>+ y</th><th>🇫🇷 Français</th></tr></thead><tbody><tr><td>sun</td><td><strong>sunny</strong></td><td><span class="fr-cell">ensoleillé</span></td></tr><tr><td>rain</td><td><strong>rainy</strong></td><td><span class="fr-cell">pluvieux</span></td></tr><tr><td>wind</td><td><strong>windy</strong></td><td><span class="fr-cell">venteux</span></td></tr><tr><td>cloud</td><td><strong>cloudy</strong></td><td><span class="fr-cell">nuageux</span></td></tr><tr><td>fog</td><td><strong>foggy</strong></td><td><span class="fr-cell">brumeux</span></td></tr><tr><td>salt</td><td><strong>salty</strong></td><td><span class="fr-cell">salé</span></td></tr><tr><td>taste</td><td><strong>tasty</strong></td><td><span class="fr-cell">savoureux</span></td></tr><tr><td>noise</td><td><strong>noisy</strong></td><td><span class="fr-cell">bruyant</span></td></tr><tr><td>luck</td><td><strong>lucky</strong></td><td><span class="fr-cell">chanceux</span></td></tr><tr><td>risk</td><td><strong>risky</strong></td><td><span class="fr-cell">risqué</span></td></tr><tr><td>health</td><td><strong>healthy</strong></td><td><span class="fr-cell">sain</span></td></tr><tr><td>mess</td><td><strong>messy</strong></td><td><span class="fr-cell">en désordre</span></td></tr><tr><td>fun</td><td><strong>funny</strong></td><td><span class="fr-cell">drôle</span></td></tr><tr><td>sleep</td><td><strong>sleepy</strong></td><td><span class="fr-cell">somnolent</span></td></tr></tbody></table>
+    <p class="pv-body"><strong>Spelling:</strong> short vowel + one consonant → double it (sun → su<strong>nn</strong>y, fog → fo<strong>gg</strong>y, fun → fu<strong>nn</strong>y). Silent final <em>e</em> → drop it (noise → nois<strong>y</strong>, taste → tast<strong>y</strong>, ice → ic<strong>y</strong>).</p>
+    <h3 class="pv-h3">Side by side: same root, different job</h3>
+    <div class="pv-compare">
+      <div class="pv-side active-side"><div class="pv-label">-y — describes the weather</div><div class="pv-sentence small">It's a <strong>rainy</strong> day.</div><div class="fr-text">C'est une journée pluvieuse.</div></div>
+      <div class="pv-side passive-side"><div class="pv-label">-ing — happening right now</div><div class="pv-sentence small">It's <strong>raining</strong>.</div><div class="fr-text">Il pleut.</div></div>
+    </div>
+    <div class="pv-compare">
+      <div class="pv-side active-side"><div class="pv-label">-y — I want to sleep</div><div class="pv-sentence small">I feel <strong>sleepy</strong>.</div><div class="fr-text">J'ai sommeil.</div></div>
+      <div class="pv-side passive-side"><div class="pv-label">-ing — actually asleep</div><div class="pv-sentence small">a <strong>sleeping</strong> baby</div><div class="fr-text">un bébé qui dort</div></div>
+    </div>
+    <div class="pv-compare">
+      <div class="pv-side active-side"><div class="pv-label">-y — lots of wind</div><div class="pv-sentence small">a <strong>windy</strong> day</div><div class="fr-text">une journée venteuse</div></div>
+      <div class="pv-side passive-side"><div class="pv-label">-ing — from “to wind” /waɪnd/ (to twist)</div><div class="pv-sentence small">a <strong>winding</strong> road</div><div class="fr-text">une route sinueuse</div></div>
+    </div>
+    <div class="pv-compare">
+      <div class="pv-side active-side"><div class="pv-label">-y — a quality it has</div><div class="pv-sentence small">a <strong>tasty</strong> meal</div><div class="fr-text">un repas savoureux</div></div>
+      <div class="pv-side passive-side"><div class="pv-label">-ing — an event / action</div><div class="pv-sentence small">a wine <strong>tasting</strong></div><div class="fr-text">une dégustation de vin</div></div>
+    </div>
+  </section>
+
+  <!-- 04 SPELLING -->
+  <section class="block" id="en-spell">
+    <div class="block-head"><span class="block-num">04</span><h2>Part C · Spelling: verbs and nouns ending in -y, -ey, -ie</h2></div>
+    <p class="block-intro">Three rules, and one memory hook: <strong>a vowel protects the y.</strong></p>
+    <div class="pv-why-grid">
+      <div class="qcard"><span class="idoc-tag">Rule 1 · + ing</span><p class="pv-why-t">Never touch the y.</p><p class="why">study → study<strong>ing</strong>, play → play<strong>ing</strong>, obey → obey<strong>ing</strong>. English hates "ii" (<s>studiing</s>), so the y stays.</p></div>
+      <div class="qcard"><span class="idoc-tag">Rule 2 · + ed / + s</span><p class="pv-why-t">Consonant + y → i. Vowel + y → keep y.</p><p class="why">stu<strong>dy</strong> → stud<strong>ied</strong> / stud<strong>ies</strong>, but pl<strong>ay</strong> → play<strong>ed</strong>, ob<strong>ey</strong> → obey<strong>ed</strong>, enj<strong>oy</strong> → enjoy<strong>s</strong>.</p></div>
+      <div class="qcard"><span class="idoc-tag">Rule 3 · -ie + ing</span><p class="pv-why-t">-ie becomes y.</p><p class="why">die → d<strong>ying</strong>, lie → l<strong>ying</strong>, tie → t<strong>ying</strong>. With -ed it's normal: died, lied, tied.</p></div>
+      <div class="qcard"><span class="idoc-tag">Exceptions</span><p class="pv-why-t">Three irregular past forms.</p><p class="why">pay → <strong>paid</strong>, say → <strong>said</strong>, lay → <strong>laid</strong>. (But: pay<strong>ing</strong>, say<strong>ing</strong>. Rule 1 still applies.)</p></div>
+    </div>
+    <table class="pv-table"><thead><tr><th>Verb</th><th>+ ing</th><th>+ ed</th><th>+ s</th><th>Why</th></tr></thead><tbody><tr><td>study</td><td>study<strong>ing</strong></td><td>stud<strong>ied</strong></td><td>stud<strong>ies</strong></td><td>consonant + y → <strong>i</strong> (except before -ing)</td></tr><tr><td>carry</td><td>carry<strong>ing</strong></td><td>carr<strong>ied</strong></td><td>carr<strong>ies</strong></td><td>consonant + y</td></tr><tr><td>apply</td><td>apply<strong>ing</strong></td><td>appl<strong>ied</strong></td><td>appl<strong>ies</strong></td><td>consonant + y</td></tr><tr><td>play</td><td>play<strong>ing</strong></td><td>play<strong>ed</strong></td><td>play<strong>s</strong></td><td>vowel + y → <strong>keep y</strong></td></tr><tr><td>obey</td><td>obey<strong>ing</strong></td><td>obey<strong>ed</strong></td><td>obey<strong>s</strong></td><td>vowel + y (-ey)</td></tr><tr><td>survey</td><td>survey<strong>ing</strong></td><td>survey<strong>ed</strong></td><td>survey<strong>s</strong></td><td>vowel + y (-ey)</td></tr><tr><td>enjoy</td><td>enjoy<strong>ing</strong></td><td>enjoy<strong>ed</strong></td><td>enjoy<strong>s</strong></td><td>vowel + y</td></tr><tr><td>die</td><td>d<strong>ying</strong></td><td>di<strong>ed</strong></td><td>die<strong>s</strong></td><td>-ie → <strong>y</strong> before -ing</td></tr><tr><td>lie</td><td>l<strong>ying</strong></td><td>li<strong>ed</strong></td><td>lie<strong>s</strong></td><td>-ie → y before -ing</td></tr><tr><td>tie</td><td>t<strong>ying</strong></td><td>ti<strong>ed</strong></td><td>tie<strong>s</strong></td><td>-ie → y before -ing</td></tr></tbody></table>
+    <h3 class="pv-h3">The same rule works for noun plurals</h3>
+    <table class="pv-table"><thead><tr><th>Consonant + y → -ies</th><th>Vowel + y (-ey, -ay, -oy) → just + s</th></tr></thead><tbody><tr><td>company → compan<strong>ies</strong></td><td>key → key<strong>s</strong></td></tr><tr><td>strategy → strateg<strong>ies</strong></td><td>journey → journey<strong>s</strong></td></tr><tr><td>city → cit<strong>ies</strong></td><td>survey → survey<strong>s</strong></td></tr><tr><td>opportunity → opportunit<strong>ies</strong></td><td>attorney → attorney<strong>s</strong></td></tr></tbody></table>
+  </section>
+
+  <!-- 05 WATCH OUT -->
+  <section class="block" id="en-watch">
+    <div class="block-head"><span class="block-num">05</span><h2>Watch out: mistakes French speakers make</h2></div>
+    <p class="block-intro">These come up in almost every lesson. The first one can be quite embarrassing.</p>
+    <div class="mistake-row">
+      <div class="mistake-cell bad"><span class="lead">✕</span>"I’m boring at work."</div>
+      <div class="mistake-cell good"><span class="lead">✓</span>"I’m bored at work."</div>
+    </div>
+    <p class="mistake-note">"I’m boring" means <em>other people find you dull</em>. Use -ed for how you feel.</p>
+    <div class="mistake-row">
+      <div class="mistake-cell bad"><span class="lead">✕</span>"I am very interesting in cybersecurity."</div>
+      <div class="mistake-cell good"><span class="lead">✓</span>"I am very interested in cybersecurity."</div>
+    </div>
+    <p class="mistake-note">The person is always -ed. And the preposition is <strong>in</strong>, not "by".</p>
+    <div class="mistake-row">
+      <div class="mistake-cell bad"><span class="lead">✕</span>"The training was very interested."</div>
+      <div class="mistake-cell good"><span class="lead">✓</span>"The training was very interesting."</div>
+    </div>
+    <p class="mistake-note">The training creates the interest, so it’s -ing.</p>
+    <div class="mistake-row">
+      <div class="mistake-cell bad"><span class="lead">✕</span>"The party was very funny."</div>
+      <div class="mistake-cell good"><span class="lead">✓</span>"The party was really fun."</div>
+    </div>
+    <p class="mistake-note"><strong>fun</strong> = enjoyable; <strong>funny</strong> = it makes you laugh. A party is fun; a joke is funny.</p>
+    <div class="mistake-row">
+      <div class="mistake-cell bad"><span class="lead">✕</span>"It’s very sun today."</div>
+      <div class="mistake-cell good"><span class="lead">✓</span>"It’s very sunny today."</div>
+    </div>
+    <p class="mistake-note">Weather adjectives need -y: sunny, rainy, windy, cloudy, foggy.</p>
+    <div class="mistake-row">
+      <div class="mistake-cell bad"><span class="lead">✕</span>"The company is studing the market."</div>
+      <div class="mistake-cell good"><span class="lead">✓</span>"The company is studying the market."</div>
+    </div>
+    <p class="mistake-note">Never remove the y before -ing (Rule 1).</p>
+    <div class="mistake-row">
+      <div class="mistake-cell bad"><span class="lead">✕</span>"Two companys applyed."</div>
+      <div class="mistake-cell good"><span class="lead">✓</span>"Two companies applied."</div>
+    </div>
+    <p class="mistake-note">Consonant + y → <strong>i</strong> before -es and -ed (Rule 2).</p>
+    <div class="mistake-row">
+      <div class="mistake-cell bad"><span class="lead">✕</span>"We surveied our clients."</div>
+      <div class="mistake-cell good"><span class="lead">✓</span>"We surveyed our clients."</div>
+    </div>
+    <p class="mistake-note">Vowel + y keeps the y: survey<strong>ed</strong>, play<strong>ed</strong>, obey<strong>ed</strong>.</p>
+  </section>
+
+  <!-- 06 WORKSHEET -->
+  <section class="block" id="en-worksheet">
+    <div class="block-head"><span class="block-num">06</span><h2>Worksheet</h2></div>
+    <p class="block-intro">Type an answer first, then press <strong>Enter</strong> or click <strong>Check</strong> to reveal it.</p>
+    <div class="qcard">
+      <span class="idoc-tag">Exercise 1</span>
+      <p class="question">-ed or -ing?</p>
+      <p class="why">Complete with the correct adjective form of the word in brackets.</p>
+      <ol class="pv-ex">
+        <li><span class="pv-q">The presentation was really ______ (interest).</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">interesting<div class="fr-text">La présentation était vraiment intéressante.</div></div></details></li>
+        <li><span class="pv-q">Nelly was ______ (surprise) by the results.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">surprised<div class="fr-text">Nelly a été surprise par les résultats.</div></div></details></li>
+        <li><span class="pv-q">After a ten-hour flight, I felt completely ______ (exhaust).</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">exhausted<div class="fr-text">Après un vol de dix heures, je me sentais complètement épuisée.</div></div></details></li>
+        <li><span class="pv-q">The new software is very ______ (confuse).</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">confusing<div class="fr-text">Le nouveau logiciel est très déroutant.</div></div></details></li>
+        <li><span class="pv-q">Are you ______ (excite) about the new job?</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">excited<div class="fr-text">Es-tu enthousiaste à l'idée de ce nouveau poste ?</div></div></details></li>
+        <li><span class="pv-q">It was an ______ (embarrass) mistake.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">embarrassing<div class="fr-text">C'était une erreur gênante.</div></div></details></li>
+        <li><span class="pv-q">The team felt ______ (motivate) after the workshop.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">motivated<div class="fr-text">L'équipe se sentait motivée après l'atelier.</div></div></details></li>
+      </ol>
+    </div>
+    <div class="qcard">
+      <span class="idoc-tag">Exercise 2</span>
+      <p class="question">-y or -ing?</p>
+      <p class="why">A quality it has (-y), or something happening right now (-ing)?</p>
+      <ol class="pv-ex">
+        <li><span class="pv-q">Take an umbrella — it's ______ (rain) right now.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">raining <em>(action happening now)</em><div class="fr-text">Prends un parapluie — il pleut en ce moment.</div></div></details></li>
+        <li><span class="pv-q">Marseille is very ______ (wind) in winter — the mistral!</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">windy<div class="fr-text">Marseille est très venteuse en hiver — le mistral !</div></div></details></li>
+        <li><span class="pv-q">After lunch I always feel a bit ______ (sleep).</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">sleepy <em>(I want to sleep)</em><div class="fr-text">Après le déjeuner, j'ai toujours un peu sommeil.</div></div></details></li>
+        <li><span class="pv-q">Shh! Don't wake the ______ (sleep) baby.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">sleeping <em>(the baby is asleep now)</em><div class="fr-text">Chut ! Ne réveille pas le bébé qui dort.</div></div></details></li>
+        <li><span class="pv-q">Putting everything on one client is very ______ (risk).</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">risky<div class="fr-text">Tout miser sur un seul client, c'est très risqué.</div></div></details></li>
+        <li><span class="pv-q">The sun is ______ (shine) — let's eat outside.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">shining<div class="fr-text">Le soleil brille — mangeons dehors.</div></div></details></li>
+        <li><span class="pv-q">The open-plan office is so ______ (noise) that I can't concentrate.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">noisy<div class="fr-text">L'open space est tellement bruyant que je n'arrive pas à me concentrer.</div></div></details></li>
+        <li><span class="pv-q">This soup is far too ______ (salt).</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">salty<div class="fr-text">Cette soupe est beaucoup trop salée.</div></div></details></li>
+      </ol>
+    </div>
+    <div class="qcard">
+      <span class="idoc-tag">Exercise 3</span>
+      <p class="question">Spelling: -ing and -ed</p>
+      <p class="why">Write both forms of each verb.</p>
+      <ol class="pv-ex">
+        <li><span class="pv-q">study</span><input class="pv-input" placeholder="…ing · …ed"><details class="reveal"><summary>Check</summary><div class="answer-box">studying · studied<div class="fr-text">étudier</div></div></details></li>
+        <li><span class="pv-q">play</span><input class="pv-input" placeholder="…ing · …ed"><details class="reveal"><summary>Check</summary><div class="answer-box">playing · played<div class="fr-text">jouer</div></div></details></li>
+        <li><span class="pv-q">obey</span><input class="pv-input" placeholder="…ing · …ed"><details class="reveal"><summary>Check</summary><div class="answer-box">obeying · obeyed<div class="fr-text">obéir</div></div></details></li>
+        <li><span class="pv-q">carry</span><input class="pv-input" placeholder="…ing · …ed"><details class="reveal"><summary>Check</summary><div class="answer-box">carrying · carried<div class="fr-text">porter</div></div></details></li>
+        <li><span class="pv-q">survey</span><input class="pv-input" placeholder="…ing · …ed"><details class="reveal"><summary>Check</summary><div class="answer-box">surveying · surveyed<div class="fr-text">sonder, enquêter</div></div></details></li>
+        <li><span class="pv-q">lie <em>(not tell the truth)</em></span><input class="pv-input" placeholder="…ing · …ed"><details class="reveal"><summary>Check</summary><div class="answer-box">lying · lied<div class="fr-text">mentir</div></div></details></li>
+        <li><span class="pv-q">apply</span><input class="pv-input" placeholder="…ing · …ed"><details class="reveal"><summary>Check</summary><div class="answer-box">applying · applied<div class="fr-text">postuler, appliquer</div></div></details></li>
+        <li><span class="pv-q">enjoy</span><input class="pv-input" placeholder="…ing · …ed"><details class="reveal"><summary>Check</summary><div class="answer-box">enjoying · enjoyed<div class="fr-text">apprécier</div></div></details></li>
+      </ol>
+    </div>
+    <div class="qcard">
+      <span class="idoc-tag">Exercise 4</span>
+      <p class="question">Spelling: plurals and he/she/it</p>
+      <p class="why">Write the correct form.</p>
+      <ol class="pv-ex">
+        <li><span class="pv-q">one company → two ______</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">companies<div class="fr-text">deux entreprises</div></div></details></li>
+        <li><span class="pv-q">one journey → two ______</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">journeys<div class="fr-text">deux trajets</div></div></details></li>
+        <li><span class="pv-q">one strategy → two ______</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">strategies<div class="fr-text">deux stratégies</div></div></details></li>
+        <li><span class="pv-q">one key → two ______</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">keys<div class="fr-text">deux clés</div></div></details></li>
+        <li><span class="pv-q">I try → she ______</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">tries<div class="fr-text">elle essaie</div></div></details></li>
+        <li><span class="pv-q">I pay → he ______</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">pays<div class="fr-text">il paie</div></div></details></li>
+        <li><span class="pv-q">one survey → two ______</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">surveys<div class="fr-text">deux enquêtes</div></div></details></li>
+        <li><span class="pv-q">one city → two ______</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box">cities<div class="fr-text">deux villes</div></div></details></li>
+      </ol>
+    </div>
+    <div class="qcard">
+      <span class="idoc-tag">Exercise 5</span>
+      <p class="question">Business challenge round: fix Nelly's email</p>
+      <p class="why">Each sentence has one or two mistakes from today's lesson. Rewrite it correctly.</p>
+      <ol class="pv-ex">
+        <li><span class="pv-q">I was very interesting by the Palo Alto offer.</span><input class="pv-input" placeholder="Type the corrected sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">I was very <strong>interested in</strong> the Palo Alto offer. <em>(-ed for the person; and it's "interested in", not "by")</em><div class="fr-text">J'étais très intéressée par l'offre de Palo Alto.</div></div></details></li>
+        <li><span class="pv-q">The restructuring was tired for everyone.</span><input class="pv-input" placeholder="Type the corrected sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">The restructuring was <strong>tiring</strong> for everyone.<div class="fr-text">La restructuration a été fatigante pour tout le monde.</div></div></details></li>
+        <li><span class="pv-q">Two companys applyed for the partnership.</span><input class="pv-input" placeholder="Type the corrected sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">Two <strong>companies applied</strong> for the partnership.<div class="fr-text">Deux entreprises ont postulé pour le partenariat.</div></div></details></li>
+        <li><span class="pv-q">We are surveing our clients and the results are encouraged.</span><input class="pv-input" placeholder="Type the corrected sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">We are <strong>surveying</strong> our clients and the results are <strong>encouraging</strong>.<div class="fr-text">Nous sondons nos clients et les résultats sont encourageants.</div></div></details></li>
+        <li><span class="pv-q">Selling through only one partner is very risking.</span><input class="pv-input" placeholder="Type the corrected sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">Selling through only one partner is very <strong>risky</strong>.<div class="fr-text">Vendre via un seul partenaire, c'est très risqué.</div></div></details></li>
+        <li><span class="pv-q">The team was exciting about the new strategys.</span><input class="pv-input" placeholder="Type the corrected sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">The team was <strong>excited</strong> about the new <strong>strategies</strong>.<div class="fr-text">L'équipe était enthousiaste à propos des nouvelles stratégies.</div></div></details></li>
+      </ol>
+    </div>
+    <div class="qcard">
+      <span class="idoc-tag">Exercise 6</span>
+      <p class="question">Say it out loud</p>
+      <p class="why">Answer in full sentences. Listen for -ed vs -ing as she speaks.</p>
+      <ol class="pv-ex"><li><span class="pv-q">What's the most <strong>interesting</strong> project you've ever worked on?</span><div class="fr-text">Quel est le projet le plus intéressant sur lequel tu aies travaillé ?</div></li><li><span class="pv-q">When did you last feel really <strong>surprised</strong> at work?</span><div class="fr-text">Quand t'es-tu sentie vraiment surprise au travail pour la dernière fois ?</div></li><li><span class="pv-q">What do you find <strong>tiring</strong> about your job — and what keeps you <strong>motivated</strong>?</span><div class="fr-text">Qu'est-ce que tu trouves fatigant dans ton travail — et qu'est-ce qui te garde motivée ?</div></li><li><span class="pv-q">Describe the weather today using a <strong>-y</strong> adjective.</span><div class="fr-text">Décris la météo d'aujourd'hui avec un adjectif en -y.</div></li></ol>
+    </div>
+    <div style="text-align:center;margin-top:6px;">
+      <button class="action secondary" id="en-reset">Clear all answers</button>
+    </div>
+  </section>
+
+  <!-- 07 CHEAT SHEET -->
+  <section class="block" id="en-cheat">
+    <div class="block-head"><span class="block-num">07</span><h2>Cheat sheet</h2></div>
+    <table class="pv-table">
+      <thead><tr><th>Ending</th><th>Ask yourself</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td><strong>-ed</strong></td><td>How does the person feel?</td><td>I'm <strong>tired</strong>.<div class="fr-text">Je suis fatiguée.</div></td></tr>
+        <tr><td><strong>-ing</strong> (adjective)</td><td>What causes the feeling?</td><td>The trip was <strong>tiring</strong>.<div class="fr-text">Le voyage était fatigant.</div></td></tr>
+        <tr><td><strong>-ing</strong> (verb)</td><td>What is happening now?</td><td>It's <strong>snowing</strong>.<div class="fr-text">Il neige.</div></td></tr>
+        <tr><td><strong>-y</strong></td><td>What quality does it have?</td><td>a <strong>snowy</strong> morning<div class="fr-text">un matin enneigé</div></td></tr>
+        <tr><td><strong>y → i</strong></td><td>Consonant before the y? (not before -ing)</td><td>study → stud<strong>ied</strong>, compan<strong>ies</strong></td></tr>
+        <tr><td><strong>keep y</strong></td><td>Vowel before the y? Or adding -ing?</td><td>obey<strong>ed</strong>, journey<strong>s</strong>, study<strong>ing</strong></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer class="note">
+    Lesson tool for live screen-sharing. Exercise 6 is the real test: in free speech, "I'm interesting" slips out long after the worksheet is perfect.
   </footer>
 
 </div>
@@ -2209,6 +2470,17 @@ document.getElementById('pv-reset').addEventListener('click', ()=>{
   document.querySelectorAll('#panel-passive details.reveal').forEach(d=>d.open=false);
 });
 document.querySelectorAll('#panel-passive .pv-input').forEach(inp=>{
+  inp.addEventListener('keydown', (e)=>{
+    if(e.key === 'Enter'){ e.preventDefault(); const d = inp.nextElementSibling; if(d && d.tagName==='DETAILS') d.open = true; }
+  });
+});
+
+// ---------- ENDINGS (-ing / -ed / -y) ----------
+document.getElementById('en-reset').addEventListener('click', ()=>{
+  document.querySelectorAll('#panel-endings .pv-input').forEach(i=>i.value='');
+  document.querySelectorAll('#panel-endings details.reveal').forEach(d=>d.open=false);
+});
+document.querySelectorAll('#panel-endings .pv-input').forEach(inp=>{
   inp.addEventListener('keydown', (e)=>{
     if(e.key === 'Enter'){ e.preventDefault(); const d = inp.nextElementSibling; if(d && d.tagName==='DETAILS') d.open = true; }
   });
