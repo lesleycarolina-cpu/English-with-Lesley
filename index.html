@@ -298,11 +298,15 @@
     font-weight:700;
   }
   main{position:relative;}
+  .wordcraft-open{margin:-12px 0 12px;font-size:0.9rem;font-weight:600;}
+  .wordcraft-open a{color:var(--ink);}
+  .wordcraft-frame{display:block;width:100%;height:82vh;min-height:560px;border:2px solid var(--ink);background:#F6F7F9;}
   @media (max-width:760px){
     .app{grid-template-columns:1fr;}
     .sidebar{border-right:none;border-bottom:2px solid var(--ink);}
     .main-text{font-size:1.5rem;}
     .timer-display{font-size:3.2rem;}
+    .wordcraft-frame{width:calc(100% + 72px);margin:0 -36px;}
   }  .login-gate{
     position:fixed;
     inset:0;
@@ -1006,6 +1010,7 @@
       <button class="nav-btn" data-tab="idiom">Idiom Corner</button>
       <button class="nav-btn" data-tab="grammar">Grammar Fix</button>
       <button class="nav-btn" data-tab="scramble">Word Scramble</button>
+      <button class="nav-btn" data-tab="wordcraft">Word Games</button>
       <button class="nav-btn" data-tab="timer">Activity Timer</button>
       <button class="nav-btn" data-tab="passive">Passive Voice</button>
       <button class="nav-btn" data-tab="endings">-ing, -ed &amp; -y</button>
@@ -1120,6 +1125,14 @@
         <button class="action" id="scramble-correct">They got it! +1</button>
         <button class="action" id="scramble-next">New word →</button>
       </div>
+    </div>
+
+    <!-- WORD GAMES (Wordcraft, source in wordcraft-src/) -->
+    <div class="tab-panel hidden" id="panel-wordcraft">
+      <div class="eyebrow">Wordcraft</div>
+      <h1 class="stage-title">Play with grammar and words</h1>
+      <p class="wordcraft-open"><a href="wordcraft/index.html" target="_blank" rel="noopener">Open full screen ↗</a></p>
+      <iframe class="wordcraft-frame" id="wordcraft-frame" title="Wordcraft word and grammar games" data-src="wordcraft/index.html"></iframe>
     </div>
 
     <!-- TIMER -->
@@ -3000,6 +3013,9 @@ document.querySelectorAll('.nav-btn').forEach(btn=>{
     btn.classList.add('active');
     document.getElementById('panel-'+btn.dataset.tab).classList.remove('hidden');
     document.getElementById('scoreBox').classList.toggle('hidden', btn.dataset.tab!=='scramble');
+    // Load the Wordcraft games only when their tab is first opened.
+    const frame = document.getElementById('wordcraft-frame');
+    if(btn.dataset.tab==='wordcraft' && !frame.src) frame.src = frame.dataset.src;
   });
 });
 
