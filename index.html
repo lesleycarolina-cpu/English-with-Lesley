@@ -370,6 +370,15 @@
 .interview-doc .ask-list .fr-text{margin:0 0 4px;}
 .interview-doc .fr-box li{color:var(--idoc-bad);font-style:italic;}
 
+/* ---- Endings lesson (scoped) ---- */
+.endings-doc .fr-text{font-size:13.5px;margin-top:5px;}
+.endings-doc .pv-why-grid .qcard .fr-text{margin-top:6px;}
+.endings-doc .pv-side .fr-text{font-family:"IBM Plex Sans",sans-serif;}
+.endings-doc .fr-cell{color:var(--idoc-bad);font-style:italic;}
+.endings-doc .pv-table{margin-bottom:14px;}
+.endings-doc .pv-compare{margin:8px 0;}
+.endings-doc ol.pv-ex li .fr-text{margin:0;}
+
 /* ---- Passive Voice lesson (scoped) ---- */
 .passive-doc .pv-body{font-size:15px;margin:14px 0 0;}
 .passive-doc .pv-compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 14px;}
@@ -410,122 +419,6 @@
 .passive-doc .pv-sentence .fr-text{font-family:"IBM Plex Sans",sans-serif;}
 .passive-doc .pv-h3{font-size:18px;margin:28px 0 4px;}
 @media (max-width:620px){.passive-doc .pv-compare,.passive-doc .pv-why-grid{grid-template-columns:1fr;}}
-
-/* ---- Tenses lesson (scoped) ---- */
-.tense-doc .mono{font-family:"IBM Plex Mono",monospace;font-size:13px;}
-.tense-doc .pv-table td{vertical-align:top;}
-.tense-doc .tn-line{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 4px;position:relative;}
-.tense-doc .tn-zone{border-radius:10px;padding:12px;background:var(--idoc-surface);border:1px solid var(--idoc-border);border-top:5px solid var(--idoc-muted);box-shadow:var(--idoc-shadow);display:flex;flex-direction:column;gap:6px;}
-.tense-doc .tn-zone span{font-size:13px;font-weight:600;background:var(--idoc-surface-2);border-radius:5px;padding:4px 8px;}
-.tense-doc .tn-zone.past{border-top-color:#8a6b0f;}
-.tense-doc .tn-zone.bridge{border-top-color:var(--idoc-teal);}
-.tense-doc .tn-zone.now{border-top-color:var(--idoc-accent);}
-.tense-doc .tn-zone.future{border-top-color:#5b5fc7;}
-.tense-doc .tn-sig-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
-.tense-doc .tn-sig{margin-bottom:0;}
-.tense-doc .tn-blank{color:var(--idoc-accent);font-weight:700;}
-.tense-doc .tn-opts{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 6px;}
-.tense-doc .tn-opt{font-family:"IBM Plex Sans",sans-serif;font-size:14px;font-weight:600;padding:6px 14px;border-radius:999px;border:1.5px solid var(--idoc-border);background:var(--idoc-bg);color:var(--idoc-ink);cursor:pointer;}
-.tense-doc .tn-opt:hover{border-color:var(--idoc-accent);}
-.tense-doc .tn-opt.right{background:var(--idoc-good-soft);border-color:var(--idoc-good);color:var(--idoc-good);}
-.tense-doc .tn-opt.wrong{background:var(--idoc-bad-soft);border-color:var(--idoc-bad);color:var(--idoc-bad);text-decoration:line-through;}
-.tense-doc .tn-explain{font-size:13.5px;background:var(--idoc-teal-soft);color:var(--idoc-teal-ink);border-radius:8px;padding:10px 12px;}
-.tense-doc .tn-explain.hidden{display:none;}
-.tense-doc .tn-verdict{font-weight:700;}
-.tense-doc .tn-score{font-size:13.5px;font-weight:600;color:var(--idoc-teal);margin-top:10px;}
-.tense-doc .tn-email{font-family:"Fraunces",serif;font-size:15.5px;line-height:1.65;background:var(--idoc-bg);border:1px dashed var(--idoc-border);border-radius:8px;padding:14px 16px;margin-bottom:10px;}
-.tense-doc .tn-area{max-width:100%;font-size:14.5px;line-height:1.5;resize:vertical;}
-.tense-doc .tn-email-good mark{background:var(--idoc-accent-soft);color:var(--idoc-accent);font-weight:700;border-radius:3px;padding:0 3px;}
-.tense-doc .tn-topic{text-align:center;font-family:"Fraunces",serif;font-size:22px;font-weight:600;margin:6px 0 12px;}
-.tense-doc .tn-ladder{display:flex;flex-direction:column;gap:6px;max-width:520px;margin:0 auto;}
-.tense-doc .tn-rung{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;background:var(--idoc-surface-2);font-size:14.5px;}
-.tense-doc .tn-rung:nth-child(1){margin-left:60px;}.tense-doc .tn-rung:nth-child(2){margin-left:40px;}.tense-doc .tn-rung:nth-child(3){margin-left:20px;}
-.tense-doc .tn-rn{flex:none;width:24px;height:24px;border-radius:50%;background:var(--idoc-accent);color:var(--idoc-accent-ink);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;}
-.tense-doc .tn-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px;align-items:center;}
-.tense-doc .tn-dice{display:grid;grid-template-columns:1.4fr 1.4fr 0.8fr;gap:10px;}
-.tense-doc .tn-die{border:2px solid var(--idoc-border);border-radius:12px;padding:14px;text-align:center;background:var(--idoc-bg);}
-.tense-doc .tn-die-v{font-family:"Fraunces",serif;font-size:19px;font-weight:600;min-height:28px;}
-.tense-doc .tn-clock .tn-die-v,.tense-doc .tn-press-clock{font-family:"IBM Plex Mono",monospace;font-size:24px;}
-.tense-doc .tn-die-v.warn,.tense-doc .tn-press-clock.warn{color:var(--idoc-bad);}
-.tense-doc .tn-starter{font-size:13px;color:var(--idoc-muted);font-style:italic;margin-top:4px;}
-.tense-doc .tn-events{display:flex;flex-direction:column;gap:8px;}
-.tense-doc .tn-ev{display:flex;gap:12px;align-items:center;text-align:left;font-family:"IBM Plex Sans",sans-serif;font-size:14.5px;font-weight:600;color:var(--idoc-ink);background:var(--idoc-bg);border:1.5px solid var(--idoc-border);border-radius:10px;padding:10px 14px;cursor:pointer;}
-.tense-doc .tn-ev:hover{border-color:var(--idoc-accent);}
-.tense-doc .tn-num{flex:none;width:28px;height:28px;border-radius:50%;border:2px dashed var(--idoc-border);display:flex;align-items:center;justify-content:center;font-weight:700;}
-.tense-doc .tn-ev.picked .tn-num{background:var(--idoc-accent);border:none;color:var(--idoc-accent-ink);}
-.tense-doc .tn-ev.right{border-color:var(--idoc-good);background:var(--idoc-good-soft);}
-.tense-doc .tn-ev.wrong{border-color:var(--idoc-bad);background:var(--idoc-bad-soft);}
-.tense-doc .tn-ev-t{display:flex;flex-direction:column;}
-.tense-doc .tn-ev-fr{font-weight:400;font-style:italic;color:var(--coral);font-size:13px;}
-.tense-doc .tn-ev-tense{display:none;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--idoc-teal);margin-top:3px;}
-.tense-doc .tn-events.checked .tn-ev-tense{display:block;}
-.tense-doc .tn-legend{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;}
-.tense-doc .tn-key{font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:999px;}
-.tense-doc .tn-v{cursor:pointer;border-bottom:2px dotted var(--idoc-muted);position:relative;}
-.tense-doc .tn-lbl{display:none;}
-.tense-doc .tn-v.on{border-bottom:none;border-radius:4px;padding:0 3px;font-weight:700;}
-.tense-doc .tn-v.on .tn-lbl{display:inline;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-left:4px;vertical-align:2px;}
-.tense-doc [data-t="ps"].tn-key,.tense-doc .tn-v.on[data-t="ps"]{background:#fbe6d8;color:#a8461f;}
-.tense-doc [data-t="pc"].tn-key,.tense-doc .tn-v.on[data-t="pc"]{background:#fde2ea;color:#a3284f;}
-.tense-doc [data-t="pa"].tn-key,.tense-doc .tn-v.on[data-t="pa"]{background:#f6ecc8;color:#7a5c05;}
-.tense-doc [data-t="pac"].tn-key,.tense-doc .tn-v.on[data-t="pac"]{background:#efe3d1;color:#6b4a1f;}
-.tense-doc [data-t="pp"].tn-key,.tense-doc .tn-v.on[data-t="pp"]{background:#e2f0ec;color:#0f5c4a;}
-.tense-doc [data-t="ppc"].tn-key,.tense-doc .tn-v.on[data-t="ppc"]{background:#d6eef4;color:#0d5566;}
-.tense-doc [data-t="fu"].tn-key,.tense-doc .tn-v.on[data-t="fu"]{background:#e4e5fb;color:#3b3fa3;}
-@media (max-width:620px){.tense-doc .tn-line,.tense-doc .tn-sig-grid{grid-template-columns:1fr 1fr;}.tense-doc .tn-dice{grid-template-columns:1fr;}.tense-doc .tn-rung{margin-left:0!important;}}
-
-/* ---- Endings lesson (scoped) ---- */
-.endings-doc .fr-text{font-size:13.5px;margin-top:5px;}
-.endings-doc .pv-why-grid .qcard .fr-text{margin-top:6px;}
-.endings-doc .pv-side .fr-text{font-family:"IBM Plex Sans",sans-serif;}
-.endings-doc .fr-cell{color:var(--idoc-bad);font-style:italic;}
-.endings-doc .pv-table{margin-bottom:14px;}
-.endings-doc .pv-compare{margin:8px 0;}
-.endings-doc ol.pv-ex li .fr-text{margin:0;}
-
-/* ---- Review tab (scoped) ---- */
-.review-doc .rv-board{display:grid;grid-template-columns:1fr 2fr;gap:12px;background:var(--idoc-surface);border:1px solid var(--idoc-border);border-radius:12px;box-shadow:var(--idoc-shadow);padding:16px 18px;margin-bottom:6px;}
-.review-doc .rv-big{font-family:"Fraunces",serif;font-size:30px;font-weight:600;}
-.review-doc .rv-bar{height:8px;border-radius:99px;background:var(--idoc-surface-2);overflow:hidden;margin-top:6px;}
-.review-doc .rv-bar span{display:block;height:100%;width:0;background:var(--idoc-teal);transition:width .3s;}
-.review-doc .rv-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
-.review-doc .rv-mini a{display:block;text-decoration:none;color:var(--idoc-ink);background:var(--idoc-surface-2);border-radius:8px;padding:8px 10px;font-size:12.5px;}
-.review-doc .rv-mini a b{display:block;font-family:"IBM Plex Mono",monospace;font-size:15px;color:var(--idoc-teal);}
-.review-doc .rv-sec-score{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--idoc-teal);background:var(--idoc-teal-soft);border-radius:99px;padding:3px 10px;}
-.review-doc .rv-sum{border-left:4px solid var(--idoc-accent);}
-.review-doc .rv-points{margin:0 0 12px;padding-left:18px;}
-.review-doc .rv-points li{margin-bottom:10px;font-size:14.5px;}
-.review-doc .rv-points .fr-text{font-size:13px;margin-top:2px;}
-.review-doc .rv-traps{border-top:1px dashed var(--idoc-border);padding-top:10px;}
-.review-doc .rv-trap{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px;font-size:13.5px;}
-.review-doc .rv-trap span{border-radius:6px;padding:6px 10px;}
-.review-doc .rv-trap .bad{background:var(--idoc-bad-soft);color:var(--idoc-bad);}
-.review-doc .rv-trap .good{background:var(--idoc-good-soft);color:var(--idoc-good);}
-.review-doc .rv-row{display:flex;gap:8px;align-items:center;margin-top:4px;}
-.review-doc .rv-row .pv-input{flex:1;max-width:340px;margin:0;}
-.review-doc .rv-row .pv-input.rv-wide{max-width:none;}
-.review-doc .rv-check,.review-doc .rv-show{font-family:"IBM Plex Sans",sans-serif;font-size:13px;font-weight:600;border-radius:7px;padding:7px 12px;cursor:pointer;border:1.5px solid var(--idoc-teal);background:var(--idoc-surface);color:var(--idoc-teal);}
-.review-doc .rv-show{border-color:var(--idoc-border);color:var(--idoc-muted);padding:3px 9px;margin-left:6px;}
-.review-doc .rv-item.right .pv-input{border-color:var(--idoc-good);background:var(--idoc-good-soft);}
-.review-doc .rv-item.wrong .pv-input{border-color:var(--idoc-bad);background:var(--idoc-bad-soft);}
-.review-doc .rv-fb{font-size:13.5px;border-radius:8px;padding:8px 12px;margin-top:6px;}
-.review-doc .rv-fb.hidden{display:none;}
-.review-doc .rv-fb.ok{background:var(--idoc-good-soft);color:var(--idoc-good);}
-.review-doc .rv-fb.no{background:var(--idoc-bad-soft);color:var(--idoc-bad);}
-.review-doc .rv-fb.shown{background:var(--idoc-teal-soft);color:var(--idoc-teal-ink);}
-.review-doc .rv-speak{border-top:1px dashed var(--idoc-border);padding-top:12px;margin-top:12px;}
-.review-doc .rv-speak:first-of-type{border-top:none;margin-top:0;padding-top:0;}
-.review-doc .rv-sq{font-size:15px;font-weight:600;margin:0 0 2px;}
-.review-doc .rv-idioms{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 14px;}
-.review-doc .rv-idiom{display:flex;flex-direction:column;font-size:13.5px;padding:6px 0;border-bottom:1px solid var(--idoc-border);}
-.review-doc .rv-idiom span{color:var(--idoc-muted);}
-.review-doc .rv-idiom em{color:var(--coral);font-size:12.5px;}
-.review-doc .rv-mock li{margin-bottom:10px;font-size:15px;font-family:"Fraunces",serif;font-style:italic;}
-.review-doc .rv-mock .fr-text{font-family:"IBM Plex Sans",sans-serif;font-style:italic;font-size:13px;}
-.review-doc .rv-targets{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;}
-.review-doc .rv-targets label{display:flex;gap:8px;align-items:center;background:var(--idoc-surface-2);border-radius:8px;padding:9px 12px;font-size:14px;cursor:pointer;}
-.review-doc .rv-targets input{accent-color:var(--idoc-teal);width:16px;height:16px;}
-@media (max-width:620px){.review-doc .rv-board,.review-doc .rv-trap,.review-doc .rv-idioms,.review-doc .rv-targets{grid-template-columns:1fr;}.review-doc .rv-mini{grid-template-columns:1fr 1fr;}.review-doc .rv-row{flex-wrap:wrap;}}
 
 /* ---- Interview Prep (scoped) ---- */
 .interview-doc {
@@ -1009,9 +902,7 @@
       <button class="nav-btn" data-tab="timer">Activity Timer</button>
       <button class="nav-btn" data-tab="passive">Passive Voice</button>
       <button class="nav-btn" data-tab="endings">-ing, -ed &amp; -y</button>
-      <button class="nav-btn" data-tab="tenses">Tenses</button>
       <button class="nav-btn" data-tab="interview">Interview Prep</button>
-      <button class="nav-btn" data-tab="review">Review</button>
     </nav>
   </div>
 
@@ -1255,7 +1146,7 @@
         <li><span class="pv-q">The manager reviews every contract.</span><input class="pv-input short" placeholder="A / P"><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>Active</strong> — "the manager" does the reviewing.<div class="fr-text">Le manager examine chaque contrat.</div></div></details></li>
         <li><span class="pv-q">Cybersecurity training is offered every month.</span><input class="pv-input short" placeholder="A / P"><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>Passive</strong> — we don't know (or need) who offers it.<div class="fr-text">Une formation en cybersécurité est proposée chaque mois.</div></div></details></li>
         <li><span class="pv-q">New hires were trained by the HR department.</span><input class="pv-input short" placeholder="A / P"><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>Passive</strong> — "new hires" receives the action; "by the HR department" names the doer.<div class="fr-text">Les nouvelles recrues ont été formées par le service RH.</div></div></details></li>
-        <li><span class="pv-q">Our company values disruption and integrity.</span><input class="pv-input short" placeholder="A / P"><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>Active</strong> — "our company" is the doer.<div class="fr-text">Notre entreprise valorise la disruption et l'intégrité.</div></div></details></li>
+        <li><span class="pv-q">Palo Alto Networks values disruption and integrity.</span><input class="pv-input short" placeholder="A / P"><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>Active</strong> — "Palo Alto Networks" is the doer.<div class="fr-text">Palo Alto Networks valorise la disruption et l'intégrité.</div></div></details></li>
       </ol>
     </div>
 
@@ -1266,7 +1157,7 @@
       <ol class="pv-ex">
         <li><span class="pv-q">Bouygues Business promoted Nelly to Regional Manager.</span><input class="pv-input" placeholder="Type the passive sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">Nelly was promoted to Regional Manager (by Bouygues Business).<div class="fr-text">Nelly a été promue Responsable Régionale (par Bouygues Business).</div></div></details></li>
         <li><span class="pv-q">The HR team recruits new employees every quarter.</span><input class="pv-input" placeholder="Type the passive sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">New employees are recruited every quarter (by the HR team).<div class="fr-text">De nouveaux employés sont recrutés chaque trimestre (par l'équipe RH).</div></div></details></li>
-        <li><span class="pv-q">The company will launch a new product next year.</span><input class="pv-input" placeholder="Type the passive sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">A new product will be launched next year (by the company).<div class="fr-text">Un nouveau produit sera lancé l'année prochaine (par l'entreprise).</div></div></details></li>
+        <li><span class="pv-q">Palo Alto Networks will launch a new product next year.</span><input class="pv-input" placeholder="Type the passive sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">A new product will be launched next year (by Palo Alto Networks).<div class="fr-text">Un nouveau produit sera lancé l'année prochaine (par Palo Alto Networks).</div></div></details></li>
         <li><span class="pv-q">You must send the invoice before Friday.</span><input class="pv-input" placeholder="Type the passive sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">The invoice must be sent before Friday.<div class="fr-text">La facture doit être envoyée avant vendredi.</div></div></details></li>
       </ol>
     </div>
@@ -1289,7 +1180,7 @@
       <p class="question">Business challenge round</p>
       <p class="why">Same task, sales &amp; interview vocabulary this time.</p>
       <ol class="pv-ex">
-        <li><span class="pv-q">Our company develops innovative security solutions.</span><input class="pv-input" placeholder="Type the passive sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">Innovative security solutions are developed by our company.<div class="fr-text">Des solutions de sécurité innovantes sont développées par notre entreprise.</div></div></details></li>
+        <li><span class="pv-q">Palo Alto Networks develops innovative security solutions.</span><input class="pv-input" placeholder="Type the passive sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">Innovative security solutions are developed by Palo Alto Networks.<div class="fr-text">Des solutions de sécurité innovantes sont développées par Palo Alto Networks.</div></div></details></li>
         <li><span class="pv-q">The company hired 200 new salespeople last year.</span><input class="pv-input" placeholder="Type the passive sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">200 new salespeople were hired last year.<div class="fr-text">200 nouveaux commerciaux ont été embauchés l'année dernière.</div></div></details></li>
         <li><span class="pv-q">The team has completed the territory plan.</span><input class="pv-input" placeholder="Type the passive sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">The territory plan has been completed.<div class="fr-text">Le plan de territoire a été finalisé.</div></div></details></li>
         <li><span class="pv-q">Managers must submit forecasts every month.</span><input class="pv-input" placeholder="Type the passive sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">Forecasts must be submitted every month.<div class="fr-text">Les prévisions doivent être soumises chaque mois.</div></div></details></li>
@@ -1340,7 +1231,7 @@
 </div>
     </div>
 
-<!-- ENDINGS: -ING / -ED / -Y -->
+    <!-- ENDINGS: -ING / -ED / -Y -->
     <div class="tab-panel hidden" id="panel-endings">
 <div class="interview-doc passive-doc endings-doc">
 <div class="wrap">
@@ -1548,7 +1439,7 @@
       <p class="question">Business challenge round: fix Nelly's email</p>
       <p class="why">Each sentence has one or two mistakes from today's lesson. Rewrite it correctly.</p>
       <ol class="pv-ex">
-        <li><span class="pv-q">I was very interesting by the job offer.</span><input class="pv-input" placeholder="Type the corrected sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">I was very <strong>interested in</strong> the job offer. <em>(-ed for the person; and it's "interested in", not "by")</em><div class="fr-text">J'étais très intéressée par l'offre d'emploi.</div></div></details></li>
+        <li><span class="pv-q">I was very interesting by the Palo Alto offer.</span><input class="pv-input" placeholder="Type the corrected sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">I was very <strong>interested in</strong> the Palo Alto offer. <em>(-ed for the person; and it's "interested in", not "by")</em><div class="fr-text">J'étais très intéressée par l'offre de Palo Alto.</div></div></details></li>
         <li><span class="pv-q">The restructuring was tired for everyone.</span><input class="pv-input" placeholder="Type the corrected sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">The restructuring was <strong>tiring</strong> for everyone.<div class="fr-text">La restructuration a été fatigante pour tout le monde.</div></div></details></li>
         <li><span class="pv-q">Two companys applyed for the partnership.</span><input class="pv-input" placeholder="Type the corrected sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">Two <strong>companies applied</strong> for the partnership.<div class="fr-text">Deux entreprises ont postulé pour le partenariat.</div></div></details></li>
         <li><span class="pv-q">We are surveing our clients and the results are encouraged.</span><input class="pv-input" placeholder="Type the corrected sentence..."><details class="reveal"><summary>Check</summary><div class="answer-box">We are <strong>surveying</strong> our clients and the results are <strong>encouraging</strong>.<div class="fr-text">Nous sondons nos clients et les résultats sont encourageants.</div></div></details></li>
@@ -1591,636 +1482,6 @@
 </div>
     </div>
 
-    
-    <!-- TENSES -->
-    <div class="tab-panel hidden" id="panel-tenses">
-<div class="interview-doc passive-doc tense-doc">
-<div class="wrap">
-
-  <header class="hero">
-    <span class="idoc-eyebrow"><span class="dot"></span>English with Lesley · Grammar Lesson</span>
-    <h1>Tenses: the Right Time, Every Time</h1>
-    <p class="hero-sub">A map of the tenses Nelly needs most, the traps French speakers fall into, then written, spoken and creative practice — all built from her own story.</p>
-  </header>
-
-  <nav class="jump">
-    <a href="#tn-map">Tense map</a>
-    <a href="#tn-signals">Signal words</a>
-    <a href="#tn-watch">Watch out</a>
-    <a href="#tn-written">Written practice</a>
-    <a href="#tn-spoken">Spoken practice</a>
-    <a href="#tn-creative">Creative corner</a>
-  </nav>
-
-  <!-- 01 MAP -->
-  <section class="block" id="tn-map">
-    <div class="block-head"><span class="block-num">01</span><h2>The tense map</h2></div>
-    <p class="block-intro">Before the grammar names, ask one question: <em>when</em> is this happening — and is it finished?</p>
-    <div class="tn-line">
-      <div class="tn-zone past"><div class="pv-label">Past · finished</div><span>Past simple</span><span>Past continuous</span></div>
-      <div class="tn-zone bridge"><div class="pv-label">Past → now</div><span>Present perfect</span><span>Present perfect continuous</span></div>
-      <div class="tn-zone now"><div class="pv-label">Now</div><span>Present simple</span><span>Present continuous</span></div>
-      <div class="tn-zone future"><div class="pv-label">Future</div><span>going to</span><span>will</span></div>
-    </div>
-    <table class="pv-table">
-      <thead><tr><th>Tense</th><th>Form</th><th>Use it for</th><th>Nelly's example</th></tr></thead>
-      <tbody><tr><td><strong>Present simple</strong></td><td class="mono">I sell · she sells</td><td>Habits, facts, schedules</td><td>I <strong>teach</strong> Zero Trust at KEDGE.<div class="fr-text">J'enseigne le Zero Trust à KEDGE.</div></td></tr><tr><td><strong>Present continuous</strong></td><td class="mono">I am selling</td><td>Happening now, or temporary</td><td>I<strong>'m preparing</strong> for a job interview.<div class="fr-text">Je prépare un entretien d'embauche.</div></td></tr><tr><td><strong>Past simple</strong></td><td class="mono">I sold</td><td>Finished action, finished time</td><td>In my first month at Bouygues, I <strong>analyzed</strong> every account.<div class="fr-text">Le premier mois chez Bouygues, j'ai analysé chaque compte.</div></td></tr><tr><td><strong>Past continuous</strong></td><td class="mono">I was selling</td><td>Background action, interrupted</td><td>I <strong>was leading</strong> a workshop when the client called.<div class="fr-text">J'animais un atelier quand le client a appelé.</div></td></tr><tr><td><strong>Present perfect</strong></td><td class="mono">I have sold</td><td>Past → now: experience, results so far</td><td>I<strong>'ve taught</strong> cybersecurity to business students.<div class="fr-text">J'ai enseigné la cybersécurité à des étudiants en école de commerce.</div></td></tr><tr><td><strong>Present perfect continuous</strong></td><td class="mono">I have been selling</td><td>Duration up to now (for / since)</td><td>I<strong>'ve been working</strong> in B2B sales for many years.<div class="fr-text">Je travaille dans la vente B2B depuis de nombreuses années.</div></td></tr><tr><td><strong>Future: going to / will</strong></td><td class="mono">I'm going to sell · I'll sell</td><td>Plans (going to), promises & quick decisions (will)</td><td>In my first 90 days, I<strong>'m going to build</strong> a territory plan.<div class="fr-text">Pendant mes 90 premiers jours, je vais construire un plan de territoire.</div></td></tr></tbody>
-    </table>
-    <div class="callout"><span class="mark">The golden rule</span>&nbsp;<div>A <strong>finished time</strong> (yesterday, in 2020, three years ago) → <strong>past simple</strong>. No finished time, or "up to now" → <strong>present perfect</strong>.<div class="fr-text">Un moment terminé (hier, en 2020, il y a trois ans) → prétérit. Pas de moment terminé, ou « jusqu'à maintenant » → present perfect.</div></div></div>
-  </section>
-
-  <!-- 02 SIGNALS -->
-  <section class="block" id="tn-signals">
-    <div class="block-head"><span class="block-num">02</span><h2>Signal words</h2></div>
-    <p class="block-intro">These little words are clues. Spot one, and the tense almost chooses itself.</p>
-    <div class="tn-sig-grid"><div class="qcard tn-sig"><span class="idoc-tag">Past simple</span><div class="vocab-strip"><span class="vocab-chip">yesterday <span>hier</span></span><span class="vocab-chip">last week <span>la semaine dernière</span></span><span class="vocab-chip">three years ago <span>il y a trois ans</span></span><span class="vocab-chip">in 2019 <span>en 2019</span></span><span class="vocab-chip">when I was… <span>quand j'étais…</span></span></div></div><div class="qcard tn-sig"><span class="idoc-tag">Present perfect</span><div class="vocab-strip"><span class="vocab-chip">already <span>déjà</span></span><span class="vocab-chip">yet <span>encore / déjà (question)</span></span><span class="vocab-chip">ever / never <span>déjà / jamais</span></span><span class="vocab-chip">just <span>venir de</span></span><span class="vocab-chip">so far <span>jusqu'à présent</span></span><span class="vocab-chip">this year <span>cette année (pas finie)</span></span></div></div><div class="qcard tn-sig"><span class="idoc-tag">Present perfect continuous</span><div class="vocab-strip"><span class="vocab-chip">for + duration <span>depuis + durée</span></span><span class="vocab-chip">since + start <span>depuis + point de départ</span></span><span class="vocab-chip">How long…? <span>Depuis combien de temps… ?</span></span></div></div><div class="qcard tn-sig"><span class="idoc-tag">Present simple</span><div class="vocab-strip"><span class="vocab-chip">every day <span>tous les jours</span></span><span class="vocab-chip">usually <span>d'habitude</span></span><span class="vocab-chip">always / often <span>toujours / souvent</span></span></div></div><div class="qcard tn-sig"><span class="idoc-tag">Present continuous</span><div class="vocab-strip"><span class="vocab-chip">now <span>maintenant</span></span><span class="vocab-chip">currently <span>actuellement</span></span><span class="vocab-chip">at the moment <span>en ce moment</span></span><span class="vocab-chip">these days <span>ces temps-ci</span></span></div></div><div class="qcard tn-sig"><span class="idoc-tag">Future</span><div class="vocab-strip"><span class="vocab-chip">tomorrow <span>demain</span></span><span class="vocab-chip">next quarter <span>le trimestre prochain</span></span><span class="vocab-chip">soon <span>bientôt</span></span><span class="vocab-chip">in my first 90 days <span>pendant mes 90 premiers jours</span></span></div></div></div>
-  </section>
-
-  <!-- 03 WATCH OUT -->
-  <section class="block" id="tn-watch">
-    <div class="block-head"><span class="block-num">03</span><h2>Watch out — mistakes French speakers make</h2></div>
-    <p class="block-intro">Six classics. The first three alone cover most tense errors in interviews.</p>
-    <div class="mistake-row">
-      <div class="mistake-cell bad"><span class="lead">✕</span>"I am in sales since 2015."</div>
-      <div class="mistake-cell good"><span class="lead">✓</span>"I have been in sales since 2015."</div>
-    </div>
-    <p class="mistake-note">French <em>depuis</em> + present becomes English <strong>present perfect</strong>. If the situation is still true now, English needs <em>have</em>.</p>
-    <div class="mistake-row">
-      <div class="mistake-cell bad"><span class="lead">✕</span>"How long are you a trainer?"</div>
-      <div class="mistake-cell good"><span class="lead">✓</span>"How long have you been a trainer?"</div>
-    </div>
-    <p class="mistake-note">Same trap as a question. <strong>How long…?</strong> almost always calls for the present perfect.</p>
-    <div class="mistake-row">
-      <div class="mistake-cell bad"><span class="lead">✕</span>"Yesterday I have called the client."</div>
-      <div class="mistake-cell good"><span class="lead">✓</span>"Yesterday I called the client."</div>
-    </div>
-    <p class="mistake-note">A finished time (<em>yesterday, last week, ago, in 2020</em>) means <strong>past simple</strong>, never the present perfect, even though French says <em>j'ai appelé</em>.</p>
-    <div class="mistake-row">
-      <div class="mistake-cell bad"><span class="lead">✕</span>"I will call you when I will arrive."</div>
-      <div class="mistake-cell good"><span class="lead">✓</span>"I will call you when I arrive."</div>
-    </div>
-    <p class="mistake-note">After <strong>when, as soon as, before, after, if</strong>, English uses the present for the future. Only one <em>will</em> per sentence.</p>
-    <div class="mistake-row">
-      <div class="mistake-cell bad"><span class="lead">✕</span>"Currently, I prepare an interview."</div>
-      <div class="mistake-cell good"><span class="lead">✓</span>"Currently, I am preparing for an interview."</div>
-    </div>
-    <p class="mistake-note"><em>Currently / at the moment</em> + a temporary activity = <strong>present continuous</strong>. And it's <em>prepare <strong>for</strong></em> an interview.</p>
-    <div class="mistake-row">
-      <div class="mistake-cell bad"><span class="lead">✕</span>"I am agree with you."</div>
-      <div class="mistake-cell good"><span class="lead">✓</span>"I agree with you."</div>
-    </div>
-    <p class="mistake-note"><em>Agree</em> is a verb in English, not an adjective. No <em>am</em>.</p>
-  </section>
-
-  <!-- 04 WRITTEN -->
-  <section class="block" id="tn-written">
-    <div class="block-head"><span class="block-num">04</span><h2>Written practice</h2></div>
-    <p class="block-intro">Type first, then click <strong>Check</strong> (or press Enter) to reveal.</p>
-
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 1</span>
-      <p class="question">Put the verb in the right tense</p>
-      <p class="why">Look for the signal word in each sentence before you answer.</p>
-      <ol class="pv-ex">
-        <li><span class="pv-q">I ______ (teach) cybersecurity at KEDGE every semester.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>teach</strong><div class="fr-text">J'enseigne la cybersécurité à KEDGE chaque semestre.</div></div></details></li>
-        <li><span class="pv-q">Right now, I ______ (prepare) for a job interview.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>am preparing</strong><div class="fr-text">En ce moment, je prépare un entretien d'embauche.</div></div></details></li>
-        <li><span class="pv-q">Profitability ______ (rise) from 40% to 90% during my time at Bouygues.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>rose</strong><div class="fr-text">La rentabilité est passée de 40 % à 90 % pendant mon passage chez Bouygues.</div></div></details></li>
-        <li><span class="pv-q">Three years ago, Bouygues Business ______ (ask) me to fix the branch.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>asked</strong><div class="fr-text">Il y a trois ans, Bouygues Business m'a demandé de redresser l'agence.</div></div></details></li>
-        <li><span class="pv-q">I ______ (work) in sales since I left university.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>have worked / have been working</strong><div class="fr-text">Je travaille dans la vente depuis que j'ai quitté l'université.</div></div></details></li>
-        <li><span class="pv-q">______ you ever ______ (sell) through a channel partner?</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>Have … sold</strong><div class="fr-text">Avez-vous déjà vendu via un partenaire de distribution ?</div></div></details></li>
-        <li><span class="pv-q">We ______ (not / sign) the contract yet.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>haven't signed</strong><div class="fr-text">Nous n'avons pas encore signé le contrat.</div></div></details></li>
-        <li><span class="pv-q">I ______ (lead) a workshop when the client called.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>was leading</strong><div class="fr-text">J'animais un atelier quand le client a appelé.</div></div></details></li>
-        <li><span class="pv-q">In my first 90 days, I ______ (build) a territory plan.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>am going to build (will build is also fine)</strong><div class="fr-text">Pendant mes 90 premiers jours, je vais construire un plan de territoire.</div></div></details></li>
-        <li><span class="pv-q">I'll send you the proposal as soon as I ______ (get) the numbers.</span><input class="pv-input" placeholder="Your answer..."><details class="reveal"><summary>Check</summary><div class="answer-box"><strong>get</strong><div class="fr-text">Je vous enverrai la proposition dès que j'aurai les chiffres.</div></div></details></li>
-      </ol>
-    </div>
-
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 2</span>
-      <p class="question">Quick-fire: which one?</p>
-      <p class="why">Click an answer — you'll see straight away if it's right, and why.</p>
-      <ol class="pv-ex">
-        <li><span class="pv-q">I <span class="tn-blank">___</span> the report yesterday.</span>
-          <div class="tn-opts"><button class="tn-opt" data-ok="0">have finished</button><button class="tn-opt" data-ok="1">finished</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Yesterday</em> is a finished time → past simple.<div class="fr-text">J'ai terminé le rapport hier.</div></div></li>
-        <li><span class="pv-q">I <span class="tn-blank">___</span> here for three years, and I love it.</span>
-          <div class="tn-opts"><button class="tn-opt" data-ok="0">work</button><button class="tn-opt" data-ok="1">have been working</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> Started in the past, still true now, with <em>for</em> → present perfect continuous.<div class="fr-text">Je travaille ici depuis trois ans, et j'adore.</div></div></li>
-        <li><span class="pv-q">Look! The client <span class="tn-blank">___</span> us right now.</span>
-          <div class="tn-opts"><button class="tn-opt" data-ok="0">calls</button><button class="tn-opt" data-ok="1">is calling</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Right now</em> → present continuous.<div class="fr-text">Regarde ! Le client nous appelle en ce moment.</div></div></li>
-        <li><span class="pv-q">I <span class="tn-blank">___</span> to Lyon twice this month.</span>
-          <div class="tn-opts"><button class="tn-opt" data-ok="0">went</button><button class="tn-opt" data-ok="1">have been</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>This month</em> isn't finished yet → present perfect.<div class="fr-text">Je suis allée deux fois à Lyon ce mois-ci.</div></div></li>
-        <li><span class="pv-q">Don't worry, I <span class="tn-blank">___</span> you tomorrow.</span>
-          <div class="tn-opts"><button class="tn-opt" data-ok="0">call</button><button class="tn-opt" data-ok="1">will call</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> A promise about the future → <em>will</em>.<div class="fr-text">Ne t'inquiète pas, je t'appelle demain.</div></div></li>
-        <li><span class="pv-q">When I <span class="tn-blank">___</span> the offer, I'll tell you.</span>
-          <div class="tn-opts"><button class="tn-opt" data-ok="0">will get</button><button class="tn-opt" data-ok="1">get</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> After <em>when</em>, use the present, even for the future.<div class="fr-text">Quand j'aurai l'offre, je te le dirai.</div></div></li>
-        <li><span class="pv-q">We <span class="tn-blank">___</span> a meeting when the fire alarm went off.</span>
-          <div class="tn-opts"><button class="tn-opt" data-ok="0">had</button><button class="tn-opt" data-ok="1">were having</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> Background action interrupted by a short event → past continuous.<div class="fr-text">Nous étions en réunion quand l'alarme incendie s'est déclenchée.</div></div></li>
-        <li><span class="pv-q">She usually <span class="tn-blank">___</span> her emails before 9 a.m.</span>
-          <div class="tn-opts"><button class="tn-opt" data-ok="1">answers</button><button class="tn-opt" data-ok="0">is answering</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Usually</em> = a habit → present simple.<div class="fr-text">D'habitude, elle répond à ses e-mails avant 9 h.</div></div></li>
-      </ol>
-      <div class="tn-score" id="tn-choice-score"></div>
-    </div>
-
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 3</span>
-      <p class="question">Fix my email</p>
-      <p class="why">Nelly wrote this to a prospect. It has <strong>6 tense mistakes</strong>. Rewrite it correctly below.</p>
-      <div class="tn-email">Hi Thomas,<br><br>Thank you for your call. I am agree that we need to move fast. Last month your team has asked for a demo, and yesterday I have spoken with my technical team. They work on the proposal at the moment. We know your company since 2022, so we understand your network well. I will send you the final version when it will be ready.<br><br>Best regards,<br>Nelly</div>
-      <textarea class="pv-input tn-area" rows="7" placeholder="Rewrite the email here..."></textarea>
-      <details class="reveal"><summary>Show the corrected email</summary><div class="answer-box tn-email-good">Hi Thomas,<br><br>Thank you for your call. I <mark>agree</mark> that we need to move fast. Last month your team <mark>asked</mark> for a demo, and yesterday I <mark>spoke</mark> with my technical team. They <mark>are working</mark> on the proposal at the moment. We <mark>have known</mark> your company since 2022, so we understand your network well. I will send you the final version when it <mark>is</mark> ready.<br><br>Best regards,<br>Nelly</div></details>
-      <details class="reveal"><summary>Traduction française</summary><div class="answer-box"><div class="fr-text">Bonjour Thomas, merci pour votre appel. Je suis d'accord, nous devons avancer vite. Le mois dernier, votre équipe a demandé une démo, et hier j'ai parlé avec mon équipe technique. Ils travaillent sur la proposition en ce moment. Nous connaissons votre entreprise depuis 2022, donc nous comprenons bien votre réseau. Je vous enverrai la version finale quand elle sera prête. Cordialement, Nelly</div></div></details>
-    </div>
-  </section>
-
-  <!-- 05 SPOKEN -->
-  <section class="block" id="tn-spoken">
-    <div class="block-head"><span class="block-num">05</span><h2>Spoken practice</h2></div>
-    <p class="block-intro">Writing proves she knows the rule. Speaking proves she can use it under pressure.</p>
-
-    <div class="qcard">
-      <span class="idoc-tag">Activity A · The tense ladder</span>
-      <p class="question">One topic, four tenses — climb the ladder out loud</p>
-      <p class="why">Nelly says one sentence per rung, starting at the bottom. No skipping rungs!</p>
-      <div class="tn-topic"><span id="tn-ladder-topic"></span><div class="fr-text" id="tn-ladder-fr"></div></div>
-      <div class="tn-ladder">
-        <div class="tn-rung"><span class="tn-rn">4</span><strong>Future</strong> — "Next year, I'm going to…"</div>
-        <div class="tn-rung"><span class="tn-rn">3</span><strong>Present continuous</strong> — "At the moment, I'm…"</div>
-        <div class="tn-rung"><span class="tn-rn">2</span><strong>Present perfect</strong> — "So far, I have…"</div>
-        <div class="tn-rung"><span class="tn-rn">1</span><strong>Past simple</strong> — "Last year, I…"</div>
-      </div>
-      <div class="tn-btns"><button class="action secondary" id="tn-ladder-next">New topic →</button></div>
-    </div>
-
-    <div class="qcard">
-      <span class="idoc-tag">Activity B · Story dice</span>
-      <p class="question">Roll a topic and a tense — then talk for 60 seconds</p>
-      <p class="why">Every sentence must use the tense on the dice. Lesley counts the slips.</p>
-      <div class="tn-dice">
-        <div class="tn-die"><div class="pv-label">Topic</div><div class="tn-die-v" id="tn-dice-topic">—</div><div class="fr-text" id="tn-dice-topic-fr"></div></div>
-        <div class="tn-die"><div class="pv-label">Tense</div><div class="tn-die-v" id="tn-dice-tense">—</div><div class="tn-starter" id="tn-dice-starter"></div></div>
-        <div class="tn-die tn-clock"><div class="pv-label">Time</div><div class="tn-die-v" id="tn-dice-clock">1:00</div></div>
-      </div>
-      <div class="tn-btns"><button class="action" id="tn-dice-roll">🎲 Roll the dice</button><button class="action secondary" id="tn-dice-start">Start 60 s</button></div>
-    </div>
-
-    <div class="qcard">
-      <span class="idoc-tag">Activity C · Interview pressure round</span>
-      <p class="question">Real interview questions, each one built to trigger a tense</p>
-      <p class="why">30 seconds per answer. The tense in the question is the tense in the answer — that's the trick.</p>
-      <div class="tn-btns" style="justify-content:flex-start;"><button class="action secondary" id="tn-press-start">Start 30 s</button><span class="tn-press-clock" id="tn-press-clock">0:30</span></div>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Target: Present perfect continuous + for/since</span>
-      <p class="question">"How long have you been working in sales?"</p><div class="fr-text">Depuis combien de temps travaillez-vous dans la vente ?</div>
-      <details class="reveal"><summary>Model answer</summary><div class="answer-box">I've been working in B2B sales for many years, mostly in telecoms and cybersecurity.<div class="fr-text">Je travaille dans la vente B2B depuis de nombreuses années, surtout dans les télécoms et la cybersécurité.</div></div></details>
-      <div class="practiced-row"><label><input type="checkbox">Answered out loud without hesitating</label></div>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Target: Past simple</span>
-      <p class="question">"What did you achieve at Bouygues Business?"</p><div class="fr-text">Qu'avez-vous accompli chez Bouygues Business ?</div>
-      <details class="reveal"><summary>Model answer</summary><div class="answer-box">I turned the branch around. Profitability rose from 40% to 90% in three years.<div class="fr-text">J'ai redressé l'agence. La rentabilité est passée de 40 % à 90 % en trois ans.</div></div></details>
-      <div class="practiced-row"><label><input type="checkbox">Answered out loud without hesitating</label></div>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Target: Present continuous</span>
-      <p class="question">"What are you doing at the moment?"</p><div class="fr-text">Que faites-vous en ce moment ?</div>
-      <details class="reveal"><summary>Model answer</summary><div class="answer-box">At the moment, I'm teaching Zero Trust and NIS2 at KEDGE and ESGI.<div class="fr-text">En ce moment, j'enseigne le Zero Trust et NIS2 à KEDGE et à l'ESGI.</div></div></details>
-      <div class="practiced-row"><label><input type="checkbox">Answered out loud without hesitating</label></div>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Target: Present perfect (experience)</span>
-      <p class="question">"Have you ever sold through channel partners?"</p><div class="fr-text">Avez-vous déjà vendu via des partenaires de distribution ?</div>
-      <details class="reveal"><summary>Model answer</summary><div class="answer-box">I haven't run a pure channel model yet, but I've managed many external stakeholders.<div class="fr-text">Je n'ai pas encore géré un modèle 100 % indirect, mais j'ai coordonné de nombreuses parties prenantes externes.</div></div></details>
-      <div class="practiced-row"><label><input type="checkbox">Answered out loud without hesitating</label></div>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Target: Future: going to (plan) + will</span>
-      <p class="question">"What will you do in your first 90 days?"</p><div class="fr-text">Que ferez-vous pendant vos 90 premiers jours ?</div>
-      <details class="reveal"><summary>Model answer</summary><div class="answer-box">First, I'm going to meet every key partner. Then I'll build a territory plan.<div class="fr-text">D'abord, je vais rencontrer chaque partenaire clé. Ensuite, je construirai un plan de territoire.</div></div></details>
-      <div class="practiced-row"><label><input type="checkbox">Answered out loud without hesitating</label></div>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Target: Past continuous + past simple</span>
-      <p class="question">"What were you doing when you decided to change direction?"</p><div class="fr-text">Que faisiez-vous quand vous avez décidé de changer de voie ?</div>
-      <details class="reveal"><summary>Model answer</summary><div class="answer-box">I was running the regional team when I realized I missed working directly with clients.<div class="fr-text">Je dirigeais l'équipe régionale quand j'ai réalisé que le travail direct avec les clients me manquait.</div></div></details>
-      <div class="practiced-row"><label><input type="checkbox">Answered out loud without hesitating</label></div>
-    </div>
-  </section>
-
-  <!-- 06 CREATIVE -->
-  <section class="block" id="tn-creative">
-    <div class="block-head"><span class="block-num">06</span><h2>Creative corner</h2></div>
-    <p class="block-intro">Two games that turn grammar into storytelling.</p>
-
-    <div class="qcard">
-      <span class="idoc-tag">Game 1 · Career timeline</span>
-      <p class="question">Put Nelly's career in order — then tell it</p>
-      <p class="why">Click the cards from the oldest to the future. Then check, and narrate the story out loud using the tense shown on each card.</p>
-      <div class="tn-events" id="tn-events"><button class="tn-ev" data-i="3"><span class="tn-num"></span><span class="tn-ev-t">Teaches cybersecurity at KEDGE and ESGI<span class="tn-ev-fr">🇫🇷 Enseigne la cybersécurité à KEDGE et à l'ESGI</span><span class="tn-ev-tense">Present simple / perfect continuous</span></span></button><button class="tn-ev" data-i="0"><span class="tn-num"></span><span class="tn-ev-t">Worked at Orange Business<span class="tn-ev-fr">🇫🇷 A travaillé chez Orange Business</span><span class="tn-ev-tense">Past simple</span></span></button><button class="tn-ev" data-i="5"><span class="tn-num"></span><span class="tn-ev-t">Is going to build her own territory, one client at a time<span class="tn-ev-fr">🇫🇷 Va construire son propre territoire, un client à la fois</span><span class="tn-ev-tense">Future: going to</span></span></button><button class="tn-ev" data-i="2"><span class="tn-num"></span><span class="tn-ev-t">Turned the South-East branch around: 40% → 90%<span class="tn-ev-fr">🇫🇷 A redressé l'agence Sud-Est : 40 % → 90 %</span><span class="tn-ev-tense">Past simple</span></span></button><button class="tn-ev" data-i="4"><span class="tn-num"></span><span class="tn-ev-t">Is preparing for job interviews in English<span class="tn-ev-fr">🇫🇷 Prépare des entretiens d'embauche en anglais</span><span class="tn-ev-tense">Present continuous</span></span></button><button class="tn-ev" data-i="1"><span class="tn-num"></span><span class="tn-ev-t">Was recruited by Bouygues Business<span class="tn-ev-fr">🇫🇷 A été recrutée par Bouygues Business</span><span class="tn-ev-tense">Past simple (passive!)</span></span></button></div>
-      <div class="tn-btns"><button class="action" id="tn-tl-check">Check my order</button><button class="action secondary" id="tn-tl-reset">Start again</button></div>
-      <div class="tn-score" id="tn-tl-msg"></div>
-    </div>
-
-    <div class="qcard">
-      <span class="idoc-tag">Game 2 · Tense detective</span>
-      <p class="question">Name the tense of every underlined verb</p>
-      <p class="why">Nelly reads aloud and names the tense of each underlined verb. Click it to check her answer. There are 11.</p>
-      <div class="tn-legend"><span class="tn-key" data-t="ps">Present simple</span><span class="tn-key" data-t="pc">Present continuous</span><span class="tn-key" data-t="pa">Past simple</span><span class="tn-key" data-t="pac">Past continuous</span><span class="tn-key" data-t="pp">Present perfect</span><span class="tn-key" data-t="ppc">Present perfect continuous</span><span class="tn-key" data-t="fu">Future</span></div>
-      <p class="pv-story tn-story" id="tn-story">Nelly <span class="tn-v" data-t="ps">teaches<span class="tn-lbl">Present simple</span></span> cybersecurity in Marseille and Aix. She <span class="tn-v" data-t="ppc">has been working<span class="tn-lbl">Present perfect continuous</span></span> in tech sales for many years. In her last management job, she <span class="tn-v" data-t="pa">took<span class="tn-lbl">Past simple</span></span> over the weakest branch in France. While she <span class="tn-v" data-t="pac">was rebuilding<span class="tn-lbl">Past continuous</span></span> the team, she <span class="tn-v" data-t="pa">realized<span class="tn-lbl">Past simple</span></span> how much she <span class="tn-v" data-t="pa">missed<span class="tn-lbl">Past simple</span></span> client work. These days, she <span class="tn-v" data-t="pc">is preparing<span class="tn-lbl">Present continuous</span></span> for job interviews. She <span class="tn-v" data-t="pp">has already rewritten<span class="tn-lbl">Present perfect</span></span> her pitch twice, and she <span class="tn-v" data-t="fu">is going to walk<span class="tn-lbl">Future</span></span> in confident. When she <span class="tn-v" data-t="ps">lands<span class="tn-lbl">Present simple</span></span> her next job, she <span class="tn-v" data-t="fu">will build<span class="tn-lbl">Future</span></span> her territory one client at a time.</p>
-      <div class="tn-btns" style="justify-content:flex-start;"><button class="action secondary" id="tn-story-all">Reveal all</button><span class="tn-score" id="tn-story-count">0 / 11 found</span></div>
-      <details class="reveal" style="margin-top:12px;"><summary>Traduction française</summary><div class="answer-box"><div class="fr-text">Nelly enseigne la cybersécurité à Marseille et à Aix. Elle travaille dans la vente tech depuis de nombreuses années. Dans son dernier poste de management, elle a repris l'agence la plus faible de France. Pendant qu'elle reconstruisait l'équipe, elle a réalisé à quel point le travail avec les clients lui manquait. En ce moment, elle prépare des entretiens d'embauche. Elle a déjà réécrit son pitch deux fois, et elle va y aller confiante. Quand elle décrochera son prochain poste, elle construira son territoire un client à la fois.</div></div></details>
-    </div>
-
-    <div style="text-align:center;margin-top:6px;">
-      <button class="action secondary" id="tn-reset">Clear all answers</button>
-    </div>
-  </section>
-
-  <footer class="note">
-    Lesson tool for live screen-sharing. Golden habit for Nelly: before every answer, ask herself "finished time or not?" — that one question fixes most tense mistakes.
-  </footer>
-
-</div>
-</div>
-    </div>
-
-    <!-- REVIEW -->
-    <div class="tab-panel hidden" id="panel-review">
-<div class="interview-doc passive-doc tense-doc review-doc">
-<div class="wrap">
-
-  <header class="hero">
-    <span class="idoc-eyebrow"><span class="dot"></span>English with Lesley · Review</span>
-    <h1>Review: Everything So Far</h1>
-    <p class="hero-sub">A one-page summary of every lesson, with practice exercises for each. Answers are checked automatically, so Nelly can work on her own.</p>
-  </header>
-
-  <div class="rv-board">
-    <div class="rv-total"><div class="pv-label">Total score</div><div class="rv-big" id="rv-total">0 / 0</div><div class="rv-bar"><span id="rv-bar"></span></div></div>
-    <div class="rv-mini" id="rv-mini"></div>
-  </div>
-
-  <nav class="jump">
-    <a href="#rv-tenses">Tenses</a>
-    <a href="#rv-passive">Passive voice</a>
-    <a href="#rv-endings">-ing, -ed &amp; -y</a>
-    <a href="#rv-interview">Interview English</a>
-    <a href="#rv-idioms">Idioms</a>
-    <a href="#rv-final">Final challenge</a>
-  </nav>
-
-  <section class="block" id="rv-tenses">
-    <div class="block-head"><span class="block-num">01</span><h2>Tenses</h2><span class="rv-sec-score" id="rv-score-tenses"></span></div>
-    <p class="block-intro">One question decides most tenses: <em>is the time finished, or does it continue up to now?</em></p>
-    <div class="qcard rv-sum">
-      <span class="idoc-tag">Summary</span>
-      <ul class="rv-points"><li><strong>Present simple</strong> — habits and facts: <em>I teach every Tuesday.</em><div class="fr-text">Habitudes et faits : J'enseigne tous les mardis.</div></li><li><strong>Present continuous</strong> — now, or temporary: <em>I'm preparing a presentation.</em><div class="fr-text">Maintenant, ou temporaire : Je prépare une présentation.</div></li><li><strong>Past simple</strong> — finished time (yesterday, last year, ago, in 2020): <em>I signed the deal last week.</em><div class="fr-text">Moment terminé : J'ai signé le contrat la semaine dernière.</div></li><li><strong>Past continuous</strong> — background action, interrupted: <em>I was driving when you called.</em><div class="fr-text">Action en cours, interrompue : Je conduisais quand tu as appelé.</div></li><li><strong>Present perfect</strong> — past to now, experience, results so far: <em>I've trained 200 people.</em><div class="fr-text">Du passé jusqu'à maintenant, expérience, résultats : J'ai formé 200 personnes.</div></li><li><strong>Present perfect continuous</strong> — duration with for / since: <em>I've been working here for five years.</em><div class="fr-text">Durée avec for / since : Je travaille ici depuis cinq ans.</div></li><li><strong>Future</strong> — plans: <em>going to</em>; promises and quick decisions: <em>will</em>.<div class="fr-text">Futur : projets avec « going to » ; promesses et décisions rapides avec « will ».</div></li></ul>
-      <div class="rv-traps"><div class="pv-label">Remember the traps</div><div class="rv-trap"><span class="bad">✕ I work here since 2020.</span><span class="good">✓ I have worked here since 2020.</span></div><div class="rv-trap"><span class="bad">✕ Yesterday I have called him.</span><span class="good">✓ Yesterday I called him.</span></div><div class="rv-trap"><span class="bad">✕ I'll call when I will arrive.</span><span class="good">✓ I'll call when I arrive.</span></div><div class="rv-trap"><span class="bad">✕ Currently I prepare a report.</span><span class="good">✓ Currently I'm preparing a report.</span></div></div>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 1</span>
-      <p class="question">Quick-fire: which one?</p>
-      <p class="why">Click an answer. Look for the signal word first.</p>
-      <ol class="pv-ex">
-        <li class="rv-choice" data-sec="tenses"><span class="pv-q">I <span class="tn-blank">______</span> Nelly since 2024.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">know</button><button class="tn-opt" data-ok="1">have known</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Since</em> + still true now → present perfect.<div class="fr-text">Je connais Nelly depuis 2024.</div></div></li>
-        <li class="rv-choice" data-sec="tenses"><span class="pv-q">We <span class="tn-blank">______</span> the deal last Friday.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">have signed</button><button class="tn-opt" data-ok="1">signed</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Last Friday</em> is a finished time → past simple.<div class="fr-text">Nous avons signé le contrat vendredi dernier.</div></div></li>
-        <li class="rv-choice" data-sec="tenses"><span class="pv-q">She <span class="tn-blank">______</span> a presentation at the moment.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">prepares</button><button class="tn-opt" data-ok="1">is preparing</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>At the moment</em> → present continuous.<div class="fr-text">Elle prépare une présentation en ce moment.</div></div></li>
-        <li class="rv-choice" data-sec="tenses"><span class="pv-q">As soon as the client <span class="tn-blank">______</span>, I'll send the contract.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">will reply</button><button class="tn-opt" data-ok="1">replies</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> After <em>as soon as / when / if</em>, use the present for the future.<div class="fr-text">Dès que le client répondra, j'enverrai le contrat.</div></div></li>
-        <li class="rv-choice" data-sec="tenses"><span class="pv-q"><span class="tn-blank">______</span> you ever <span class="tn-blank">______</span> a team of more than ten people?</span><div class="tn-opts"><button class="tn-opt" data-ok="0">Did … manage</button><button class="tn-opt" data-ok="1">Have … managed</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Ever</em> = life experience → present perfect.<div class="fr-text">Avez-vous déjà dirigé une équipe de plus de dix personnes ?</div></div></li>
-        <li class="rv-choice" data-sec="tenses"><span class="pv-q">I <span class="tn-blank">______</span> my emails when the power went off.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">checked</button><button class="tn-opt" data-ok="1">was checking</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> Background action interrupted by a short event → past continuous.<div class="fr-text">Je consultais mes e-mails quand le courant a été coupé.</div></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 2</span>
-      <p class="question">Put the verb in the right tense</p>
-      <p class="why">Type your answer, then click Check or press Enter.</p>
-      <ol class="pv-ex">
-        <li class="rv-item" data-sec="tenses" data-ans="[&quot;have grown&quot;, &quot;have been growing&quot;]" data-model="&quot;have grown&quot;" data-fr="&quot;Nos ventes ont augmenté de 20 % depuis le début de l&#x27;année.&quot;"><span class="pv-q">Our sales <span class="tn-blank">______</span> (grow) by 20% so far this year.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="tenses" data-ans="[&quot;started&quot;]" data-model="&quot;started&quot;" data-fr="&quot;Il y a deux ans, j&#x27;ai créé ma propre société de formation.&quot;"><span class="pv-q">Two years ago, I <span class="tn-blank">______</span> (start) my own training company.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="tenses" data-ans="[&quot;meets&quot;]" data-model="&quot;meets&quot;" data-fr="&quot;Tous les lundis, l&#x27;équipe se réunit à 9 h.&quot;"><span class="pv-q">Every Monday, the team <span class="tn-blank">______</span> (meet) at 9 a.m.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="tenses" data-ans="[&quot;is ringing&quot;]" data-model="&quot;is ringing&quot;" data-fr="&quot;Regarde, ton téléphone sonne !&quot;"><span class="pv-q">Look — your phone <span class="tn-blank">______</span> (ring)!</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="tenses" data-ans="[&quot;are going to open&quot;, &quot;will open&quot;, &quot;are opening&quot;]" data-model="&quot;are going to open (will open / are opening also work)&quot;" data-fr="&quot;Le trimestre prochain, nous allons ouvrir un bureau à Lyon.&quot;"><span class="pv-q">Next quarter, we <span class="tn-blank">______</span> (open) an office in Lyon.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="tenses" data-ans="[&quot;have you been learning&quot;, &quot;have you learned&quot;, &quot;have you learnt&quot;]" data-model="&quot;have you been learning&quot;" data-fr="&quot;Depuis combien de temps apprenez-vous l&#x27;anglais ?&quot;"><span class="pv-q">How long <span class="tn-blank">______</span> (you / learn) English?</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 3</span>
-      <p class="question">Fix the sentence</p>
-      <p class="why">Each sentence has one tense mistake. Type the whole sentence correctly.</p>
-      <ol class="pv-ex">
-        <li class="rv-item" data-sec="tenses" data-ans="[&quot;I have lived in Aix for ten years&quot;, &quot;I have been living in Aix for ten years&quot;]" data-model="&quot;I&#x27;ve lived (I&#x27;ve been living) in Aix for ten years.&quot;" data-fr="&quot;J&#x27;habite à Aix depuis dix ans.&quot;"><span class="pv-q">I live in Aix since ten years.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the corrected sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="tenses" data-ans="[&quot;Last week I met a new client&quot;]" data-model="&quot;Last week I met a new client&quot;" data-fr="&quot;La semaine dernière, j&#x27;ai rencontré un nouveau client.&quot;"><span class="pv-q">Last week I have met a new client.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the corrected sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="tenses" data-ans="[&quot;I will tell you when I know&quot;]" data-model="&quot;I will tell you when I know&quot;" data-fr="&quot;Je te le dirai quand je saurai.&quot;"><span class="pv-q">I will tell you when I will know.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the corrected sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="tenses" data-ans="[&quot;Currently I am working on a big project&quot;, &quot;I am currently working on a big project&quot;]" data-model="&quot;Currently, I&#x27;m working on a big project.&quot;" data-fr="&quot;Actuellement, je travaille sur un gros projet.&quot;"><span class="pv-q">Currently I work on a big project.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the corrected sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 4</span>
-      <p class="question">Speak</p>
-      <p class="why">Answer out loud. Lesley listens for the tense, not the content.</p>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ Describe your career in four sentences: one past simple, one present perfect, one present continuous, one future.</p><div class="fr-text">Décrivez votre carrière en quatre phrases : un prétérit, un present perfect, un présent continu, un futur.</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">I started in telecoms. I've worked in B2B sales for many years. At the moment, I'm teaching cybersecurity. Next year, I'm going to lead my own territory.<div class="fr-text">J'ai commencé dans les télécoms. Je travaille dans la vente B2B depuis de nombreuses années. En ce moment, j'enseigne la cybersécurité. L'année prochaine, je vais gérer mon propre territoire.</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ What have you done this week? And what did you do last weekend?</p><div class="fr-text">Qu'avez-vous fait cette semaine ? Et qu'avez-vous fait le week-end dernier ?</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">This week I've taught two classes and I've finished a report. Last weekend I went to the beach and visited friends.<div class="fr-text">Cette semaine, j'ai donné deux cours et j'ai terminé un rapport. Le week-end dernier, je suis allée à la plage et j'ai rendu visite à des amis.</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ How long have you lived in your city? Use <em>for</em> and <em>since</em>.</p><div class="fr-text">Depuis combien de temps habitez-vous dans votre ville ? Utilisez « for » et « since ».</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">I've lived in Marseille for twelve years — since 2014.<div class="fr-text">J'habite à Marseille depuis douze ans, depuis 2014.</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="rv-passive">
-    <div class="block-head"><span class="block-num">02</span><h2>The passive voice</h2><span class="rv-sec-score" id="rv-score-passive"></span></div>
-    <p class="block-intro">The receiver of the action leads the sentence. The doer moves to the end — or disappears.</p>
-    <div class="qcard rv-sum">
-      <span class="idoc-tag">Summary</span>
-      <ul class="rv-points"><li>Formula: <strong>subject + be + past participle (+ by + doer)</strong>.<div class="fr-text">Formule : sujet + be + participe passé (+ by + auteur).</div></li><li>Only <em>be</em> changes tense: <em>is made · was made · has been made · will be made · must be made</em>.<div class="fr-text">Seul « be » change de temps ; le participe passé ne bouge pas.</div></li><li>Use it when the doer is unknown or obvious, to sound formal, or to put the result first.<div class="fr-text">On l'utilise quand l'auteur est inconnu ou évident, pour un ton formel, ou pour mettre le résultat en avant.</div></li><li>French <em>on</em> usually becomes a passive: <em>On m'a dit…</em> → <em>I was told…</em><div class="fr-text">Le « on » français devient souvent un passif : On m'a dit… → I was told…</div></li></ul>
-      <div class="rv-traps"><div class="pv-label">Remember the traps</div><div class="rv-trap"><span class="bad">✕ One told me the news.</span><span class="good">✓ I was told the news.</span></div><div class="rv-trap"><span class="bad">✕ The report finished yesterday.</span><span class="good">✓ The report was finished yesterday.</span></div><div class="rv-trap"><span class="bad">✕ The email was send.</span><span class="good">✓ The email was sent.</span></div><div class="rv-trap"><span class="bad">✕ By the board was taken the decision.</span><span class="good">✓ The decision was taken by the board.</span></div></div>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 1</span>
-      <p class="question">Quick-fire: which one?</p>
-      <p class="why">Click the correct passive form.</p>
-      <ol class="pv-ex">
-        <li class="rv-choice" data-sec="passive"><span class="pv-q">The new office <span class="tn-blank">______</span> next month.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">will opened</button><button class="tn-opt" data-ok="1">will be opened</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> Future passive = <em>will be</em> + past participle.<div class="fr-text">Le nouveau bureau sera inauguré le mois prochain.</div></div></li>
-        <li class="rv-choice" data-sec="passive"><span class="pv-q">This software <span class="tn-blank">______</span> in France.</span><div class="tn-opts"><button class="tn-opt" data-ok="1">is made</button><button class="tn-opt" data-ok="0">is make</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> Always the past participle: <em>made</em>.<div class="fr-text">Ce logiciel est fabriqué en France.</div></div></li>
-        <li class="rv-choice" data-sec="passive"><span class="pv-q">The invoices <span class="tn-blank">______</span> yet.</span><div class="tn-opts"><button class="tn-opt" data-ok="1">haven't been sent</button><button class="tn-opt" data-ok="0">haven't sent</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> Present perfect passive = <em>have been</em> + past participle.<div class="fr-text">Les factures n'ont pas encore été envoyées.</div></div></li>
-        <li class="rv-choice" data-sec="passive"><span class="pv-q">The meeting <span class="tn-blank">______</span> by the director.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">was cancel</button><button class="tn-opt" data-ok="1">was cancelled</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> Past participle needed: <em>cancelled</em>.<div class="fr-text">La réunion a été annulée par le directeur.</div></div></li>
-        <li class="rv-choice" data-sec="passive"><span class="pv-q">Natural English for <em>On parle anglais ici</em>:</span><div class="tn-opts"><button class="tn-opt" data-ok="0">One speaks English here.</button><button class="tn-opt" data-ok="1">English is spoken here.</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> French <em>on</em> → English passive.<div class="fr-text">On parle anglais ici.</div></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 2</span>
-      <p class="question">Rewrite in the passive</p>
-      <p class="why">Keep the same tense. Leave out the doer if it isn't important.</p>
-      <ol class="pv-ex">
-        <li class="rv-item" data-sec="passive" data-ans="[&quot;My wallet was stolen&quot;]" data-model="&quot;My wallet was stolen.&quot;" data-fr="&quot;On m&#x27;a volé mon portefeuille.&quot;"><span class="pv-q">Someone stole my wallet.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the passive sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="passive" data-ans="[&quot;These cars are built in Germany&quot;]" data-model="&quot;These cars are built in Germany.&quot;" data-fr="&quot;Ces voitures sont construites en Allemagne.&quot;"><span class="pv-q">They build these cars in Germany.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the passive sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="passive" data-ans="[&quot;The project has been finished&quot;, &quot;The project has been finished by the team&quot;]" data-model="&quot;The project has been finished (by the team).&quot;" data-fr="&quot;Le projet a été terminé (par l&#x27;équipe).&quot;"><span class="pv-q">The team has finished the project.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the passive sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="passive" data-ans="[&quot;The results will be presented by the CEO&quot;, &quot;The results will be presented&quot;]" data-model="&quot;The results will be presented by the CEO.&quot;" data-fr="&quot;Les résultats seront présentés par le PDG.&quot;"><span class="pv-q">The CEO will present the results.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the passive sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="passive" data-ans="[&quot;The form must be signed&quot;]" data-model="&quot;The form must be signed.&quot;" data-fr="&quot;Le formulaire doit être signé.&quot;"><span class="pv-q">You must sign the form.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the passive sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 3</span>
-      <p class="question">Irregular past participles</p>
-      <p class="why">Write the past participle of the verb in brackets.</p>
-      <ol class="pv-ex">
-        <li class="rv-item" data-sec="passive" data-ans="[&quot;written&quot;]" data-model="&quot;written&quot;" data-fr="&quot;Le rapport a été écrit par Nelly.&quot;"><span class="pv-q">The report was <span class="tn-blank">______</span> (write) by Nelly.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="passive" data-ans="[&quot;chosen&quot;]" data-model="&quot;chosen&quot;" data-fr="&quot;Trois candidats ont été choisis pour l&#x27;entretien final.&quot;"><span class="pv-q">Three candidates were <span class="tn-blank">______</span> (choose) for the final interview.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="passive" data-ans="[&quot;sent&quot;]" data-model="&quot;sent&quot;" data-fr="&quot;Le colis a déjà été envoyé.&quot;"><span class="pv-q">The parcel has already been <span class="tn-blank">______</span> (send).</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="passive" data-ans="[&quot;broken&quot;]" data-model="&quot;broken&quot;" data-fr="&quot;La fenêtre a été cassée pendant la tempête.&quot;"><span class="pv-q">The window was <span class="tn-blank">______</span> (break) during the storm.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="passive" data-ans="[&quot;given&quot;]" data-model="&quot;given&quot;" data-fr="&quot;On nous a donné une prime en fin d&#x27;année.&quot;"><span class="pv-q">We were <span class="tn-blank">______</span> (give) a bonus at the end of the year.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="passive" data-ans="[&quot;taken&quot;]" data-model="&quot;taken&quot;" data-fr="&quot;La décision a été prise lundi.&quot;"><span class="pv-q">The decision was <span class="tn-blank">______</span> (take) on Monday.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 4</span>
-      <p class="question">Speak</p>
-      <p class="why">Answer out loud in the passive.</p>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ Translate aloud: <em>On m'a proposé un poste. On a annulé la réunion. On parle anglais ici.</em></p><div class="fr-text">Traduisez à voix haute ces trois phrases.</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">I was offered a job. The meeting was cancelled. English is spoken here.<div class="fr-text">On m'a proposé un poste. On a annulé la réunion. On parle anglais ici.</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ Explain a process at work in the passive: how is a new client handled, from first call to contract?</p><div class="fr-text">Expliquez un processus au travail au passif : comment un nouveau client est-il pris en charge, du premier appel au contrat ?</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">First, the client is contacted. Then their needs are analyzed and a proposal is prepared. Finally, the contract is signed.<div class="fr-text">D'abord, le client est contacté. Ensuite, ses besoins sont analysés et une proposition est préparée. Enfin, le contrat est signé.</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ Read a news headline aloud as a full sentence: <em>BANK ROBBED — TWO MEN ARRESTED</em>.</p><div class="fr-text">Lisez ce titre de presse comme une phrase complète.</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">A bank was robbed yesterday, and two men have been arrested.<div class="fr-text">Une banque a été braquée hier, et deux hommes ont été arrêtés.</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="rv-endings">
-    <div class="block-head"><span class="block-num">03</span><h2>-ing, -ed &amp; -y</h2><span class="rv-sec-score" id="rv-score-endings"></span></div>
-    <p class="block-intro">Three small endings, three different jobs — plus the spelling rules for words ending in -y.</p>
-    <div class="qcard rv-sum">
-      <span class="idoc-tag">Summary</span>
-      <ul class="rv-points"><li><strong>-ed</strong> = how the person feels: <em>I'm bored. I'm interested in sales.</em><div class="fr-text">-ed = ce que la personne ressent : Je m'ennuie. Je m'intéresse à la vente.</div></li><li><strong>-ing</strong> = what causes the feeling: <em>The meeting is boring.</em><div class="fr-text">-ing = ce qui provoque le sentiment : La réunion est ennuyeuse.</div></li><li><strong>-y</strong> = noun + y, a quality: <em>sunny, rainy, risky, tasty</em>.<div class="fr-text">-y = nom + y, une qualité : ensoleillé, pluvieux, risqué, savoureux.</div></li><li>Spelling: <strong>+ing never touches the y</strong> (study → studying). <strong>Consonant + y → -ied / -ies</strong> (studied, companies). <strong>Vowel + y keeps it</strong> (played, surveys). <strong>-ie → -ying</strong> (lying). Exceptions: paid, said, laid.<div class="fr-text">Orthographe : +ing ne touche jamais le y ; consonne + y → -ied / -ies ; voyelle + y garde le y ; -ie → -ying.</div></li></ul>
-      <div class="rv-traps"><div class="pv-label">Remember the traps</div><div class="rv-trap"><span class="bad">✕ I'm boring at work.</span><span class="good">✓ I'm bored at work.</span></div><div class="rv-trap"><span class="bad">✕ The training was interested.</span><span class="good">✓ The training was interesting.</span></div><div class="rv-trap"><span class="bad">✕ The party was very funny.</span><span class="good">✓ The party was really fun.</span></div><div class="rv-trap"><span class="bad">✕ Two companys applyed.</span><span class="good">✓ Two companies applied.</span></div></div>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 1</span>
-      <p class="question">Quick-fire: which one?</p>
-      <p class="why">Person or cause? Quality or action? Click your answer.</p>
-      <ol class="pv-ex">
-        <li class="rv-choice" data-sec="endings"><span class="pv-q">I'm really <span class="tn-blank">______</span> in this course.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">interesting</button><button class="tn-opt" data-ok="1">interested</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> The person feels it → <em>-ed</em>, and it's <em>interested <strong>in</strong></em>.<div class="fr-text">Ce cours m'intéresse beaucoup.</div></div></li>
-        <li class="rv-choice" data-sec="endings"><span class="pv-q">That was a <span class="tn-blank">______</span> film — I fell asleep.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">bored</button><button class="tn-opt" data-ok="1">boring</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> The film causes the feeling → <em>-ing</em>.<div class="fr-text">C'était un film ennuyeux, je me suis endormie.</div></div></li>
-        <li class="rv-choice" data-sec="endings"><span class="pv-q">The comedian was very <span class="tn-blank">______</span>.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">fun</button><button class="tn-opt" data-ok="1">funny</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> He makes you laugh → <em>funny</em>. A party is <em>fun</em>.<div class="fr-text">L'humoriste était très drôle.</div></div></li>
-        <li class="rv-choice" data-sec="endings"><span class="pv-q">Bring a coat, it's <span class="tn-blank">______</span> outside.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">wind</button><button class="tn-opt" data-ok="1">windy</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> Weather adjectives need <em>-y</em>.<div class="fr-text">Prends un manteau, il y a du vent dehors.</div></div></li>
-        <li class="rv-choice" data-sec="endings"><span class="pv-q">She <span class="tn-blank">______</span> hard for her exams last year.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">studyed</button><button class="tn-opt" data-ok="1">studied</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> Consonant + y → <em>-ied</em>.<div class="fr-text">Elle a beaucoup étudié pour ses examens l'année dernière.</div></div></li>
-        <li class="rv-choice" data-sec="endings"><span class="pv-q">We <span class="tn-blank">______</span> our clients last month.</span><div class="tn-opts"><button class="tn-opt" data-ok="1">surveyed</button><button class="tn-opt" data-ok="0">surveied</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> Vowel + y keeps the y: <em>surveyed</em>.<div class="fr-text">Nous avons sondé nos clients le mois dernier.</div></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 2</span>
-      <p class="question">Make the adjective</p>
-      <p class="why">Write the right form of the word in brackets: -ed, -ing or -y.</p>
-      <ol class="pv-ex">
-        <li class="rv-item" data-sec="endings" data-ans="[&quot;shocked&quot;]" data-model="&quot;shocked&quot;" data-fr="&quot;J&#x27;ai été choquée par la nouvelle.&quot;"><span class="pv-q">I was <span class="tn-blank">______</span> (shock) by the news.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="endings" data-ans="[&quot;disappointing&quot;]" data-model="&quot;disappointing&quot;" data-fr="&quot;Les résultats étaient vraiment décevants.&quot;"><span class="pv-q">The results were really <span class="tn-blank">______</span> (disappoint).</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="endings" data-ans="[&quot;spicy&quot;]" data-model="&quot;spicy&quot;" data-fr="&quot;Ne mange pas ça, c&#x27;est beaucoup trop épicé.&quot;"><span class="pv-q">Don't eat that — it's far too <span class="tn-blank">______</span> (spice).</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="endings" data-ans="[&quot;cloudy&quot;]" data-model="&quot;cloudy&quot;" data-fr="&quot;Aujourd&#x27;hui, c&#x27;est nuageux et gris.&quot;"><span class="pv-q">Today is <span class="tn-blank">______</span> (cloud) and grey.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="endings" data-ans="[&quot;relaxed&quot;]" data-model="&quot;relaxed&quot;" data-fr="&quot;Je me sens tellement détendue après les vacances.&quot;"><span class="pv-q">I feel so <span class="tn-blank">______</span> (relax) after the holidays.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="endings" data-ans="[&quot;frustrating&quot;]" data-model="&quot;frustrating&quot;" data-fr="&quot;Apprendre une langue peut être frustrant au début.&quot;"><span class="pv-q">Learning a language can be <span class="tn-blank">______</span> (frustrate) at first.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 3</span>
-      <p class="question">Spelling</p>
-      <p class="why">Write the form asked for.</p>
-      <ol class="pv-ex">
-        <li class="rv-item" data-sec="endings" data-ans="[&quot;tried&quot;]" data-model="&quot;tried&quot;" data-fr="&quot;essayé&quot;"><span class="pv-q">try + ed →</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="endings" data-ans="[&quot;enjoys&quot;]" data-model="&quot;enjoys&quot;" data-fr="&quot;apprécie&quot;"><span class="pv-q">enjoy + s →</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="endings" data-ans="[&quot;lying&quot;]" data-model="&quot;lying&quot;" data-fr="&quot;en train de mentir / s&#x27;allonger&quot;"><span class="pv-q">lie + ing →</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="endings" data-ans="[&quot;companies&quot;]" data-model="&quot;companies&quot;" data-fr="&quot;entreprises&quot;"><span class="pv-q">company → plural</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="endings" data-ans="[&quot;journeys&quot;]" data-model="&quot;journeys&quot;" data-fr="&quot;trajets, voyages&quot;"><span class="pv-q">journey → plural</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="endings" data-ans="[&quot;paid&quot;]" data-model="&quot;paid&quot;" data-fr="&quot;a payé&quot;"><span class="pv-q">pay → past simple</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 4</span>
-      <p class="question">Speak</p>
-      <p class="why">Answer out loud. Watch the endings!</p>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ Describe your week with three -ed and three -ing adjectives.</p><div class="fr-text">Décrivez votre semaine avec trois adjectifs en -ed et trois en -ing.</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">I was tired because the week was tiring. I was excited about a new project, but one meeting was really confusing.<div class="fr-text">J'étais fatiguée parce que la semaine était fatigante. J'étais enthousiaste à propos d'un nouveau projet, mais une réunion était vraiment déroutante.</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ What do you find boring, exciting and frustrating at work?</p><div class="fr-text">Qu'est-ce que vous trouvez ennuyeux, passionnant et frustrant au travail ?</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">Admin work is boring. Meeting new clients is exciting. Slow software is frustrating!<div class="fr-text">Les tâches administratives sont ennuyeuses. Rencontrer de nouveaux clients est passionnant. Les logiciels lents sont frustrants !</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ Describe today's weather and your favourite meal using -y adjectives.</p><div class="fr-text">Décrivez la météo d'aujourd'hui et votre plat préféré avec des adjectifs en -y.</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">Today it's sunny but a bit windy. My favourite meal is a spicy, salty paella.<div class="fr-text">Aujourd'hui il fait beau mais il y a un peu de vent. Mon plat préféré est une paella épicée et salée.</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="rv-interview">
-    <div class="block-head"><span class="block-num">04</span><h2>Interview English</h2><span class="rv-sec-score" id="rv-score-interview"></span></div>
-    <p class="block-intro">The false friends and fixed phrases that matter most when Nelly talks about her career.</p>
-    <div class="qcard rv-sum">
-      <span class="idoc-tag">Summary</span>
-      <ul class="rv-points"><li><em>Formateur</em> → <strong>trainer / instructor</strong> (never "formator").<div class="fr-text">Formateur → trainer / instructor.</div></li><li><em>Actuellement</em> → <strong>currently</strong>. <em>Actually</em> means <em>en fait</em>.<div class="fr-text">Actuellement → currently. « Actually » veut dire « en fait ».</div></li><li><strong>for</strong> + a length of time (for ten years); <strong>since</strong> + a starting point (since 2015) — both with the present perfect.<div class="fr-text">for + une durée ; since + un point de départ, avec le present perfect.</div></li><li>Figures: <strong>rose / increased from X to Y</strong>; <strong>by</strong> + the difference (rose by 50%).<div class="fr-text">Chiffres : rose from X to Y ; by + l'écart.</div></li><li><strong>solid / strong / extensive experience</strong> — no "a" before experience.<div class="fr-text">solid / strong / extensive experience, sans « a ».</div></li></ul>
-      <div class="rv-traps"><div class="pv-label">Remember the traps</div><div class="rv-trap"><span class="bad">✕ I am formator.</span><span class="good">✓ I am a trainer.</span></div><div class="rv-trap"><span class="bad">✕ Actually, I manage a team.</span><span class="good">✓ Currently, I manage a team.</span></div><div class="rv-trap"><span class="bad">✕ Sales increased of 40% to 90%.</span><span class="good">✓ Sales rose from 40% to 90%.</span></div><div class="rv-trap"><span class="bad">✕ I have a good experience.</span><span class="good">✓ I have solid experience.</span></div></div>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 1</span>
-      <p class="question">Quick-fire: which one?</p>
-      <p class="why">Click the natural English.</p>
-      <ol class="pv-ex">
-        <li class="rv-choice" data-sec="interview"><span class="pv-q"><em>Actuellement, je cherche un poste.</em></span><div class="tn-opts"><button class="tn-opt" data-ok="0">Actually, I'm looking for a job.</button><button class="tn-opt" data-ok="1">Currently, I'm looking for a job.</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Actuellement</em> = <em>currently</em>.<div class="fr-text">Actuellement, je cherche un poste.</div></div></li>
-        <li class="rv-choice" data-sec="interview"><span class="pv-q">I'm a cybersecurity <span class="tn-blank">______</span>.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">formator</button><button class="tn-opt" data-ok="1">trainer</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Formator</em> doesn't exist in English.<div class="fr-text">Je suis formatrice en cybersécurité.</div></div></li>
-        <li class="rv-choice" data-sec="interview"><span class="pv-q">Sales <span class="tn-blank">______</span> 20% to 35%.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">increased of</button><button class="tn-opt" data-ok="1">rose from</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>rise / increase <strong>from</strong> X <strong>to</strong> Y</em>.<div class="fr-text">Les ventes sont passées de 20 % à 35 %.</div></div></li>
-        <li class="rv-choice" data-sec="interview"><span class="pv-q">I have worked in sales <span class="tn-blank">______</span> 2015.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">for</button><button class="tn-opt" data-ok="1">since</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> 2015 is a starting point → <em>since</em>.<div class="fr-text">Je travaille dans la vente depuis 2015.</div></div></li>
-        <li class="rv-choice" data-sec="interview"><span class="pv-q">I have worked in sales <span class="tn-blank">______</span> ten years.</span><div class="tn-opts"><button class="tn-opt" data-ok="1">for</button><button class="tn-opt" data-ok="0">since</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> Ten years is a length of time → <em>for</em>.<div class="fr-text">Je travaille dans la vente depuis dix ans.</div></div></li>
-        <li class="rv-choice" data-sec="interview"><span class="pv-q">I have <span class="tn-blank">______</span> experience in B2B sales.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">a good</button><button class="tn-opt" data-ok="1">solid</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> No <em>a</em> before experience; <em>solid / strong</em> sounds professional.<div class="fr-text">J'ai une solide expérience dans la vente B2B.</div></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 2</span>
-      <p class="question">Fix the sentence</p>
-      <p class="why">Type the whole sentence correctly.</p>
-      <ol class="pv-ex">
-        <li class="rv-item" data-sec="interview" data-ans="[&quot;I have been a trainer for five years&quot;, &quot;I have been an instructor for five years&quot;]" data-model="&quot;I&#x27;ve been a trainer for five years.&quot;" data-fr="&quot;Je suis formatrice depuis cinq ans.&quot;"><span class="pv-q">I am formator since five years.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the corrected sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="interview" data-ans="[&quot;Currently I work as a freelance instructor&quot;, &quot;Currently I am working as a freelance instructor&quot;, &quot;I currently work as a freelance instructor&quot;]" data-model="&quot;Currently, I work as a freelance instructor.&quot;" data-fr="&quot;Actuellement, je travaille comme formatrice indépendante.&quot;"><span class="pv-q">Actually I work as a freelance instructor.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the corrected sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="interview" data-ans="[&quot;Our margin rose from 10% to 25%&quot;, &quot;Our margin increased from 10% to 25%&quot;, &quot;Our margin went up from 10% to 25%&quot;]" data-model="&quot;Our margin rose from 10% to 25%.&quot;" data-fr="&quot;Notre marge est passée de 10 % à 25 %.&quot;"><span class="pv-q">Our margin increased of 10% to 25%.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the corrected sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="interview" data-ans="[&quot;I have solid experience in management&quot;, &quot;I have strong experience in management&quot;, &quot;I have extensive experience in management&quot;, &quot;I have good experience in management&quot;]" data-model="&quot;I have solid experience in management.&quot;" data-fr="&quot;J&#x27;ai une solide expérience en management.&quot;"><span class="pv-q">I have a good experience in management.</span><div class="rv-row"><input class="pv-input rv-in rv-wide" placeholder="Type the corrected sentence..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 3</span>
-      <p class="question">Speak</p>
-      <p class="why">Interview conditions: answer out loud, no notes.</p>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ Introduce yourself in 60 seconds: what you do <em>currently</em>, how long (<em>for / since</em>), and one result (<em>rose from … to …</em>).</p><div class="fr-text">Présentez-vous en 60 secondes : ce que vous faites actuellement, depuis combien de temps, et un résultat chiffré.</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">Currently, I'm a cybersecurity trainer. I've worked in B2B sales and management for many years. In my last role, profitability rose from 40% to 90% in three years.<div class="fr-text">Actuellement, je suis formatrice en cybersécurité. Je travaille dans la vente B2B et le management depuis de nombreuses années. Dans mon dernier poste, la rentabilité est passée de 40 % à 90 % en trois ans.</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ Pronunciation drill — say each word three times: cy-ber-se-<strong>CU</strong>-ri-ty · port-<strong>FO</strong>-lio · <strong>FORE</strong>-cast · <strong>AR</strong>-ki-tek-cher · con-<strong>SUL</strong>-ta-tiv</p><div class="fr-text">Exercice de prononciation : répétez chaque mot trois fois, en accentuant la syllabe en gras.</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">Stress the capital syllable and relax the others.<div class="fr-text">Accentuez la syllabe en majuscules et relâchez les autres.</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ Ask the interviewer two good questions at the end of the interview.</p><div class="fr-text">Posez deux bonnes questions au recruteur à la fin de l'entretien.</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">What does success look like in this role after six months? And what do the first few months of onboarding involve?<div class="fr-text">À quoi ressemble la réussite à ce poste après six mois ? Et en quoi consistent les premiers mois d'intégration ?</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="rv-idioms">
-    <div class="block-head"><span class="block-num">05</span><h2>Idioms</h2><span class="rv-sec-score" id="rv-score-idioms"></span></div>
-    <p class="block-intro">All 28 idioms from Idiom Corner on one page — then put them to work.</p>
-    <div class="qcard rv-sum">
-      <span class="idoc-tag">Summary · 28 idioms</span>
-      <div class="rv-idioms"><div class="rv-idiom"><strong>Break the ice</strong><span>make people feel relaxed at the start</span><em>🇫🇷 briser la glace</em></div><div class="rv-idiom"><strong>Hit the nail on the head</strong><span>say exactly the right thing</span><em>🇫🇷 mettre dans le mille</em></div><div class="rv-idiom"><strong>Under the weather</strong><span>a bit ill</span><em>🇫🇷 pas dans son assiette</em></div><div class="rv-idiom"><strong>Bite the bullet</strong><span>do something difficult you've avoided</span><em>🇫🇷 prendre son courage à deux mains</em></div><div class="rv-idiom"><strong>Once in a blue moon</strong><span>very rarely</span><em>🇫🇷 tous les 36 du mois</em></div><div class="rv-idiom"><strong>Cost an arm and a leg</strong><span>be very expensive</span><em>🇫🇷 coûter les yeux de la tête</em></div><div class="rv-idiom"><strong>Get the ball rolling</strong><span>start something</span><em>🇫🇷 lancer les choses</em></div><div class="rv-idiom"><strong>On the same page</strong><span>in agreement</span><em>🇫🇷 sur la même longueur d'onde</em></div><div class="rv-idiom"><strong>Cut corners</strong><span>do something badly to save time or money</span><em>🇫🇷 bâcler</em></div><div class="rv-idiom"><strong>Speak of the devil</strong><span>the person we were talking about just arrived</span><em>🇫🇷 quand on parle du loup</em></div><div class="rv-idiom"><strong>Piece of cake</strong><span>very easy</span><em>🇫🇷 du gâteau</em></div><div class="rv-idiom"><strong>Let the cat out of the bag</strong><span>reveal a secret by accident</span><em>🇫🇷 vendre la mèche</em></div><div class="rv-idiom"><strong>Burn the midnight oil</strong><span>work late into the night</span><em>🇫🇷 travailler tard</em></div><div class="rv-idiom"><strong>Call it a day</strong><span>stop working for today</span><em>🇫🇷 s'arrêter là</em></div><div class="rv-idiom"><strong>Cut to the chase</strong><span>get to the point</span><em>🇫🇷 aller droit au but</em></div><div class="rv-idiom"><strong>Give someone the benefit of the doubt</strong><span>believe someone</span><em>🇫🇷 accorder le bénéfice du doute</em></div><div class="rv-idiom"><strong>Hit the road</strong><span>leave</span><em>🇫🇷 prendre la route</em></div><div class="rv-idiom"><strong>In the same boat</strong><span>in the same difficult situation</span><em>🇫🇷 dans la même galère</em></div><div class="rv-idiom"><strong>Keep an eye on</strong><span>watch carefully</span><em>🇫🇷 garder un œil sur</em></div><div class="rv-idiom"><strong>Miss the boat</strong><span>lose an opportunity</span><em>🇫🇷 rater le coche</em></div><div class="rv-idiom"><strong>On thin ice</strong><span>in a risky situation</span><em>🇫🇷 sur la corde raide</em></div><div class="rv-idiom"><strong>Pull yourself together</strong><span>calm down</span><em>🇫🇷 se ressaisir</em></div><div class="rv-idiom"><strong>Spill the beans</strong><span>tell a secret</span><em>🇫🇷 cracher le morceau</em></div><div class="rv-idiom"><strong>The ball is in your court</strong><span>it's your decision now</span><em>🇫🇷 la balle est dans ton camp</em></div><div class="rv-idiom"><strong>Throw in the towel</strong><span>give up</span><em>🇫🇷 jeter l'éponge</em></div><div class="rv-idiom"><strong>Time flies</strong><span>time passes quickly</span><em>🇫🇷 le temps file</em></div><div class="rv-idiom"><strong>Get cold feet</strong><span>get nervous before something important</span><em>🇫🇷 se dégonfler</em></div><div class="rv-idiom"><strong>A blessing in disguise</strong><span>bad at first, good in the end</span><em>🇫🇷 un mal pour un bien</em></div></div>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 1</span>
-      <p class="question">Which idiom fits?</p>
-      <p class="why">Read the situation, then click the idiom that matches.</p>
-      <ol class="pv-ex">
-        <li class="rv-choice" data-sec="idioms"><span class="pv-q">The test was really easy.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">On thin ice</button><button class="tn-opt" data-ok="1">A piece of cake</button><button class="tn-opt" data-ok="0">Bite the bullet</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>A piece of cake</em> = very easy.<div class="fr-text">Le test était vraiment facile.</div></div></li>
-        <li class="rv-choice" data-sec="idioms"><span class="pv-q">It's 7 p.m. Let's stop working for today.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">Let's spill the beans.</button><button class="tn-opt" data-ok="0">Let's break the ice.</button><button class="tn-opt" data-ok="1">Let's call it a day.</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Call it a day</em> = stop working.<div class="fr-text">Il est 19 h. Arrêtons-nous là pour aujourd'hui.</div></div></li>
-        <li class="rv-choice" data-sec="idioms"><span class="pv-q">I've made my offer. Now it's their decision.</span><div class="tn-opts"><button class="tn-opt" data-ok="1">The ball is in their court.</button><button class="tn-opt" data-ok="0">Time flies.</button><button class="tn-opt" data-ok="0">I missed the boat.</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>The ball is in their court</em> = it's their turn to act.<div class="fr-text">J'ai fait mon offre. Maintenant, c'est à eux de décider.</div></div></li>
-        <li class="rv-choice" data-sec="idioms"><span class="pv-q">He told everyone about the surprise party by accident.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">He cut corners.</button><button class="tn-opt" data-ok="1">He let the cat out of the bag.</button><button class="tn-opt" data-ok="0">Speak of the devil.</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Let the cat out of the bag</em> = reveal a secret by accident.<div class="fr-text">Il a dévoilé la fête surprise à tout le monde par accident.</div></div></li>
-        <li class="rv-choice" data-sec="idioms"><span class="pv-q">That new car was so expensive!</span><div class="tn-opts"><button class="tn-opt" data-ok="1">It cost an arm and a leg.</button><button class="tn-opt" data-ok="0">It happens once in a blue moon.</button><button class="tn-opt" data-ok="0">I'm under the weather.</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Cost an arm and a leg</em> = very expensive.<div class="fr-text">Cette nouvelle voiture était tellement chère !</div></div></li>
-        <li class="rv-choice" data-sec="idioms"><span class="pv-q">Let's not waste time — what's the main point?</span><div class="tn-opts"><button class="tn-opt" data-ok="0">Let's get the ball rolling.</button><button class="tn-opt" data-ok="0">Pull yourself together.</button><button class="tn-opt" data-ok="1">Let's cut to the chase.</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Cut to the chase</em> = get to the main point.<div class="fr-text">Ne perdons pas de temps, quel est l'essentiel ?</div></div></li>
-        <li class="rv-choice" data-sec="idioms"><span class="pv-q">Losing that job was bad, but it led me to a much better one.</span><div class="tn-opts"><button class="tn-opt" data-ok="1">It was a blessing in disguise.</button><button class="tn-opt" data-ok="0">I threw in the towel.</button><button class="tn-opt" data-ok="0">I burned the midnight oil.</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>A blessing in disguise</em> = bad at first, good in the end.<div class="fr-text">Perdre ce poste, c'était dur, mais ça m'a menée vers un bien meilleur.</div></div></li>
-        <li class="rv-choice" data-sec="idioms"><span class="pv-q">We all have the same problem with the new software.</span><div class="tn-opts"><button class="tn-opt" data-ok="0">We're on the same page.</button><button class="tn-opt" data-ok="1">We're in the same boat.</button><button class="tn-opt" data-ok="0">We hit the nail on the head.</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>In the same boat</em> = same difficult situation. <em>On the same page</em> means you agree.<div class="fr-text">Nous avons tous le même problème avec le nouveau logiciel.</div></div></li>
-        <li class="rv-choice" data-sec="idioms"><span class="pv-q">He was nervous and cancelled the wedding at the last minute.</span><div class="tn-opts"><button class="tn-opt" data-ok="1">He got cold feet.</button><button class="tn-opt" data-ok="0">He broke the ice.</button><button class="tn-opt" data-ok="0">He hit the road.</button></div><div class="tn-explain hidden"><span class="tn-verdict"></span> <em>Get cold feet</em> = become nervous and back out.<div class="fr-text">Il a pris peur et a annulé le mariage au dernier moment.</div></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 2</span>
-      <p class="question">Complete the idiom</p>
-      <p class="why">Type the missing word.</p>
-      <ol class="pv-ex">
-        <li class="rv-item" data-sec="idioms" data-ans="[&quot;day&quot;]" data-model="&quot;day&quot;" data-fr="&quot;Il est tard, arrêtons-nous là pour aujourd&#x27;hui.&quot;"><span class="pv-q">It's late — let's call it a <span class="tn-blank">______</span>.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="idioms" data-ans="[&quot;eye&quot;]" data-model="&quot;eye&quot;" data-fr="&quot;Tu peux surveiller mon sac une minute ?&quot;"><span class="pv-q">Can you keep an <span class="tn-blank">______</span> on my bag for a minute?</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="idioms" data-ans="[&quot;towel&quot;]" data-model="&quot;towel&quot;" data-fr="&quot;N&#x27;abandonne pas ! Ne jette pas l&#x27;éponge.&quot;"><span class="pv-q">Don't give up! Don't throw in the <span class="tn-blank">______</span>.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="idioms" data-ans="[&quot;flies&quot;]" data-model="&quot;flies&quot;" data-fr="&quot;Déjà décembre ? Le temps file !&quot;"><span class="pv-q">It's already December? Time <span class="tn-blank">______</span>!</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="idioms" data-ans="[&quot;ice&quot;]" data-model="&quot;ice&quot;" data-fr="&quot;Une bonne blague est un excellent moyen de briser la glace en réunion.&quot;"><span class="pv-q">A good joke is a great way to break the <span class="tn-blank">______</span> in a meeting.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-        <li class="rv-item" data-sec="idioms" data-ans="[&quot;weather&quot;]" data-model="&quot;weather&quot;" data-fr="&quot;Je ne suis pas dans mon assiette aujourd&#x27;hui, je reste à la maison.&quot;"><span class="pv-q">I feel a bit under the <span class="tn-blank">______</span> today, so I'm staying home.</span><div class="rv-row"><input class="pv-input rv-in" placeholder="Your answer..."><button class="rv-check">Check</button></div><div class="rv-fb hidden"></div></li>
-      </ol>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Exercise 3</span>
-      <p class="question">Speak</p>
-      <p class="why">Use the idioms naturally — not all at once!</p>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ Tell a 30-second story about a stressful day using three idioms.</p><div class="fr-text">Racontez en 30 secondes une journée stressante en utilisant trois idioms.</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">On Monday I had to bite the bullet and call an angry client. I burned the midnight oil to fix the problem, and by Friday it was a piece of cake.<div class="fr-text">Lundi, j'ai dû prendre mon courage à deux mains et appeler un client mécontent. J'ai travaillé tard pour régler le problème, et vendredi, c'était du gâteau.</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-      <div class="rv-speak">
-        <p class="rv-sq">🎙️ Which idiom best describes your week? Why?</p><div class="fr-text">Quel idiom décrit le mieux votre semaine ? Pourquoi ?</div>
-        <details class="reveal"><summary>Example answer</summary><div class="answer-box">Time flies! The week went so fast I didn't notice it.<div class="fr-text">Le temps file ! La semaine est passée si vite que je ne l'ai pas vue passer.</div></div></details>
-        <div class="practiced-row"><label><input type="checkbox">Said it out loud</label></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="rv-final">
-    <div class="block-head"><span class="block-num">06</span><h2>Final challenge: everything together</h2><span class="rv-sec-score" id="rv-score-final"></span></div>
-    <p class="block-intro">One email, one mini interview. Every lesson appears at least once.</p>
-    <div class="qcard">
-      <span class="idoc-tag">Challenge 1 · Find the 8 mistakes</span>
-      <p class="question">Nelly's introduction email</p>
-      <p class="why">There are <strong>8 mistakes</strong>: tenses, passive, -ed/-ing and interview English. Rewrite the email correctly below.</p>
-      <div class="tn-email">Hello, my name is Nelly. Actually I am formator in cybersecurity. I work in this field since ten years. Last year I have trained more than 200 students, and the feedback was very interested. The courses are organize by two business schools. I am really exciting about my next challenge. I will send you my CV when I will finish it.</div>
-      <textarea class="pv-input tn-area" rows="6" placeholder="Rewrite the email here..."></textarea>
-      <details class="reveal"><summary>Show the corrected email</summary><div class="answer-box tn-email-good">Hello, my name is Nelly. <mark>Currently</mark>, I am <mark>a trainer</mark> in cybersecurity. I <mark>have worked</mark> in this field <mark>for</mark> ten years. Last year I <mark>trained</mark> more than 200 students, and the feedback was very <mark>interesting</mark>. The courses are <mark>organized</mark> by two business schools. I am really <mark>excited</mark> about my next challenge. I will send you my CV when I <mark>finish</mark> it.</div></details>
-      <details class="reveal"><summary>Traduction française</summary><div class="answer-box"><div class="fr-text">Bonjour, je m'appelle Nelly. Actuellement, je suis formatrice en cybersécurité. Je travaille dans ce domaine depuis dix ans. L'année dernière, j'ai formé plus de 200 étudiants, et les retours étaient très intéressants. Les cours sont organisés par deux écoles de commerce. Je suis vraiment enthousiaste à l'idée de mon prochain défi. Je vous enverrai mon CV quand je l'aurai terminé.</div></div></details>
-    </div>
-    <div class="qcard">
-      <span class="idoc-tag">Challenge 2 · Mini mock interview</span>
-      <p class="question">Three questions, four targets</p>
-      <p class="why">Lesley asks the questions out loud. Tick each target as soon as Nelly uses it correctly.</p>
-      <ol class="rv-mock">
-        <li>"Tell me about your current role." <div class="fr-text">Parlez-moi de votre poste actuel.</div></li>
-        <li>"What's your biggest professional achievement?" <div class="fr-text">Quelle est votre plus grande réussite professionnelle ?</div></li>
-        <li>"How do you feel about changing jobs?" <div class="fr-text">Que ressentez-vous à l'idée de changer de poste ?</div></li>
-      </ol>
-      <div class="rv-targets">
-        <label><input type="checkbox"> A present perfect with <em>for / since</em></label>
-        <label><input type="checkbox"> A passive sentence</label>
-        <label><input type="checkbox"> An <em>-ed</em> adjective for a feeling</label>
-        <label><input type="checkbox"> An idiom</label>
-      </div>
-    </div>
-
-  </section>
-
-  <div style="text-align:center;margin-top:6px;">
-    <button class="action secondary" id="rv-reset">Clear all answers</button>
-  </div>
-
-  <footer class="note">
-    Scoring: an answer counts if it's right on the first click (quick-fire) or before "Show answer" is used (typed). Speaking exercises aren't scored — Lesley is the judge there.
-  </footer>
-
-</div>
-</div>
-    </div>
-
     <!-- INTERVIEW PREP -->
     <div class="tab-panel hidden" id="panel-interview">
 <div class="interview-doc">
@@ -2229,7 +1490,7 @@
   <header class="hero">
     <span class="idoc-eyebrow"><span class="dot"></span>English with Lesley · Interview Practice</span>
     <h1>Mock Interview — Commercial&nbsp;Sales&nbsp;Manager</h1>
-    <p class="hero-sub">Built from Nelly's cover letter and the questions typically asked for B2B cybersecurity sales roles, for screen-sharing during the lesson.</p>
+    <p class="hero-sub">Built from Nelly's cover letter and the Palo Alto Networks job posting, for screen-sharing during the lesson.</p>
 
     <div class="briefing">
       <div class="briefing-grid">
@@ -2238,16 +1499,20 @@
           <div class="field-value">Nelly Le Blond</div>
         </div>
         <div>
+          <div class="field-label">Company</div>
+          <div class="field-value">Palo Alto Networks</div>
+        </div>
+        <div>
           <div class="field-label">Role</div>
-          <div class="field-value">Commercial Sales Manager</div>
+          <div class="field-value">Commercial Sales Manager – AURA PACA</div>
         </div>
         <div>
-          <div class="field-label">Sector</div>
-          <div class="field-value">Cybersecurity &amp; cloud (B2B)</div>
+          <div class="field-label">Location</div>
+          <div class="field-value">Remote (France) · Marseille · Lyon</div>
         </div>
         <div>
-          <div class="field-label">Format</div>
-          <div class="field-value">Mock interview, in English</div>
+          <div class="field-label">Req ID</div>
+          <div class="field-value mono">JR-019060</div>
         </div>
       </div>
       <p>The interviewer is testing three things at once: can Nelly <strong>talk credibly about SaaS &amp; security</strong>, can she run a <strong>structured, consultative sales cycle</strong> through channel partners, and does her story explain <em>why</em> a regional manager is choosing to go back to an individual, quota-carrying sales seat. Every section below builds toward those three.</p>
@@ -2277,7 +1542,7 @@
         <summary>Model-answer angle</summary>
         <div class="answer-box">
           <ul>
-            <li>Open with the arc: <em>Orange Business → recruited by Bouygues Business as Southeast Regional Manager</em> to fix the branch with the country's toughest results.</li>
+            <li>Open with the arc: <em>Orange Business → poached to Bouygues Business as Southeast Regional Manager</em> to fix the branch with the country's toughest results.</li>
             <li>One line on the result: profitability rose from <strong>40% to 90% in three years</strong>, with a healthy EBITDA.</li>
             <li>Land on the "why now": she's ready to trade the manager's chair for direct client relationships and cybersecurity strategy again — the thing that energizes her most.</li>
           </ul>
@@ -2285,12 +1550,12 @@
       </details>
       <details class="reveal">
         <summary>Traduction française</summary>
-        <div class="answer-box fr-box"><ul><li>Ouvrir sur le parcours : Orange Business → recrutée par Bouygues Business comme Directrice Régionale Sud-Est pour redresser l'agence aux plus mauvais résultats du pays.</li><li>Une phrase sur le résultat : la rentabilité est passée de 40 % à 90 % en trois ans, avec un EBE solide.</li><li>Conclure sur le « pourquoi maintenant » : elle est prête à quitter le fauteuil de manager pour retrouver la relation client directe et la stratégie cybersécurité — ce qui la motive le plus.</li></ul></div>
+        <div class="answer-box fr-box"><ul><li>Ouvrir sur le parcours : Orange Business → débauchée par Bouygues Business comme Directrice Régionale Sud-Est pour redresser l'agence aux plus mauvais résultats du pays.</li><li>Une phrase sur le résultat : la rentabilité est passée de 40 % à 90 % en trois ans, avec un EBE solide.</li><li>Conclure sur le « pourquoi maintenant » : elle est prête à quitter le fauteuil de manager pour retrouver la relation client directe et la stratégie cybersécurité — ce qui la motive le plus.</li></ul></div>
       </details>
       <details class="reveal">
         <summary>Vocabulary</summary>
         <div class="vocab-strip">
-          <span class="vocab-chip">recruited <span>recrutée</span></span>
+          <span class="vocab-chip">poached <span>débauchée</span></span>
           <span class="vocab-chip">turnaround <span>redressement</span></span>
           <span class="vocab-chip">frontline <span>en première ligne</span></span>
         </div>
@@ -2387,24 +1652,24 @@
   <!-- SECTION C -->
   <section class="block" id="rolefit">
     <div class="block-head"><span class="block-num">03</span><h2>Role &amp; technical fit</h2></div>
-    <p class="block-intro">What cybersecurity sales roles usually ask for: SaaS architectures, value/consultative selling, channel partners, and territory forecasting. Nelly's edge is that she <em>teaches</em> this material — make sure that surfaces early.</p>
+    <p class="block-intro">Straight from the job posting's "Your Experience" list: SaaS architectures, value/consultative selling, channel partners, and territory forecasting. Nelly's edge is that she <em>teaches</em> this material — make sure that surfaces early.</p>
 
     <div class="qcard">
       <span class="idoc-tag">Technical credibility</span>
       <p class="question">"How comfortable are you discussing SaaS-based security architecture with a technical customer?"</p><div class="fr-text">« Êtes-vous à l'aise pour parler d'architecture de sécurité SaaS avec un client technique ? »</div>
-      <p class="why">Why they ask: knowledge of SaaS-based architectures, ideally in networking or security, is a standard requirement for these roles.</p>
+      <p class="why">Why they ask: this is a listed qualification — "experience and knowledge of SaaS-based architectures, ideally in networking and/or security."</p>
       <details class="reveal">
         <summary>Model-answer angle</summary>
         <div class="answer-box">
           <ul>
-            <li>The strongest card in her hand: she is a freelance instructor at KEDGE (Marseille) and ESGI (Aix-en-Provence) teaching <strong>Zero Trust, NIS2, cybersecurity, and firewall configuration</strong> — exactly what security vendors sell today.</li>
+            <li>The strongest card in her hand: she is a freelance instructor at KEDGE (Marseille) and ESGI (Aix-en-Provence) teaching <strong>Zero Trust, NIS2, cybersecurity, and firewall configuration</strong> — this is Palo Alto's own core positioning.</li>
             <li>Add the workshops she ran internally at Bouygues on cloud computing, cybersecurity, and AI for sales, pre-sales, and project teams — proof she can translate technical concepts for non-technical people, which <em>is</em> consultative selling.</li>
           </ul>
         </div>
       </details>
       <details class="reveal">
         <summary>Traduction française</summary>
-        <div class="answer-box fr-box"><ul><li>Son meilleur atout : elle est formatrice indépendante à KEDGE (Marseille) et à l'ESGI (Aix-en-Provence) en Zero Trust, NIS2, cybersécurité et configuration de pare-feu — exactement ce que vendent aujourd'hui les éditeurs de sécurité.</li><li>Ajouter les ateliers internes animés chez Bouygues sur le cloud, la cybersécurité et l'IA pour les équipes vente, avant-vente et projet — preuve qu'elle sait traduire des concepts techniques pour des non-techniciens, ce qui est justement la vente consultative.</li></ul></div>
+        <div class="answer-box fr-box"><ul><li>Son meilleur atout : elle est formatrice indépendante à KEDGE (Marseille) et à l'ESGI (Aix-en-Provence) en Zero Trust, NIS2, cybersécurité et configuration de pare-feu — le cœur même du positionnement de Palo Alto.</li><li>Ajouter les ateliers internes animés chez Bouygues sur le cloud, la cybersécurité et l'IA pour les équipes vente, avant-vente et projet — preuve qu'elle sait traduire des concepts techniques pour des non-techniciens, ce qui est justement la vente consultative.</li></ul></div>
       </details>
       <div class="callout"><span class="mark">Coach's note</span>&nbsp;<div>Lead with "I teach this" before "I've sold this" — it's the more unusual, more memorable credential.<div class="fr-text">Commencer par « je l'enseigne » avant « je l'ai vendu » — c'est l'argument le plus rare et le plus marquant.</div></div></div>
       <div class="practiced-row"><label><input type="checkbox">Practiced out loud</label></div>
@@ -2413,27 +1678,27 @@
     <div class="qcard">
       <span class="idoc-tag">Sales method</span>
       <p class="question">"How do you approach value selling versus simply presenting features?"</p><div class="fr-text">« Comment abordez-vous la vente de valeur, plutôt que la simple présentation de fonctionnalités ? »</div>
-      <p class="why">Why they ask: selling complex solutions through value or consultative selling is at the heart of most B2B tech sales roles.</p>
+      <p class="why">Why they ask: listed almost verbatim — "demonstrated experience selling complex solutions, value selling, and/or consultative sales techniques."</p>
       <details class="reveal">
         <summary>Model-answer angle</summary>
         <div class="answer-box">
           <ul>
-            <li>Reframe her turnaround work as diagnostic selling: she didn't start with a fix, she started by observing, analyzing root causes, and only then building the action plan — the exact posture recruiters look for: identify the problem, review the data, find the root cause, then propose a solution that scales.</li>
+            <li>Reframe her turnaround work as diagnostic selling: she didn't start with a fix, she started by observing, analyzing root causes, and only then building the action plan — the exact posture the job description asks for ("identifies problems, reviews data, determines root causes, provides scalable solutions").</li>
             <li>If she has a concrete client story (even from Orange Business), this is the moment for it.</li>
           </ul>
         </div>
       </details>
       <details class="reveal">
         <summary>Traduction française</summary>
-        <div class="answer-box fr-box"><ul><li>Présenter son redressement comme une vente diagnostique : elle n'a pas commencé par une solution, mais par l'observation et l'analyse des causes profondes, puis seulement le plan d'action — exactement la posture qu'attendent les recruteurs.</li><li>Si elle a une histoire client concrète (même chez Orange Business), c'est le moment de la raconter.</li></ul></div>
+        <div class="answer-box fr-box"><ul><li>Présenter son redressement comme une vente diagnostique : elle n'a pas commencé par une solution, mais par l'observation et l'analyse des causes profondes, puis seulement le plan d'action — exactement la posture demandée dans l'offre.</li><li>Si elle a une histoire client concrète (même chez Orange Business), c'est le moment de la raconter.</li></ul></div>
       </details>
       <div class="practiced-row"><label><input type="checkbox">Practiced out loud</label></div>
     </div>
 
     <div class="qcard">
       <span class="idoc-tag">Honest gap</span>
-      <p class="question">"In this kind of role, a lot of sales go through channel partners. Tell me about your experience building partner relationships."</p><div class="fr-text">« Dans ce type de poste, une grande partie des ventes passe par des partenaires de distribution. Parlez-moi de votre expérience dans la construction de relations avec des partenaires. »</div>
-      <p class="why">Why they ask: building partner relationships is a core part of many vendor sales roles — and it's the one area where Nelly's CV doesn't give a direct example.</p>
+      <p class="question">"This role sells largely through channel partners. Tell me about your experience building partner relationships."</p><div class="fr-text">« Ce poste vend en grande partie via des partenaires de distribution. Parlez-moi de votre expérience dans la construction de relations avec des partenaires. »</div>
+      <p class="why">Why they ask: "cultivate relationships with our channel partners" is a named responsibility — and it's the one area where Nelly's CV doesn't give a direct example.</p>
       <details class="reveal">
         <summary>Model-answer angle</summary>
         <div class="answer-box">
@@ -2454,7 +1719,7 @@
     <div class="qcard">
       <span class="idoc-tag">Sales operations</span>
       <p class="question">"How would you go about building a territory plan and keeping your forecast accurate?"</p><div class="fr-text">« Comment construiriez-vous un plan de territoire tout en gardant des prévisions fiables ? »</div>
-      <p class="why">Why they ask: setting clear goals and forecasting accurately through a detailed territory plan is a standard responsibility in sales.</p>
+      <p class="why">Why they ask: "create clear goals and complete accurate forecasting through developing a detailed territory plan" is a listed responsibility.</p>
       <details class="reveal">
         <summary>Model-answer angle</summary>
         <div class="answer-box">
@@ -2511,12 +1776,12 @@
   <!-- SECTION E -->
   <section class="block" id="culture">
     <div class="block-head"><span class="block-num">05</span><h2>Culture fit</h2></div>
-    <p class="block-intro">Tech companies often build questions around their values, such as disruption, collaboration, execution, integrity and inclusion. Expect at least one.</p>
+    <p class="block-intro">Palo Alto Networks names five values on the posting itself: Disruption, Collaboration, Execution, Integrity, Inclusion. Expect at least one question built directly from them.</p>
 
     <div class="qcard">
       <span class="idoc-tag">Values</span>
       <p class="question">"Tell me about a time you challenged the status quo."</p><div class="fr-text">« Parlez-moi d'une fois où vous avez remis en question le statu quo. »</div>
-      <p class="why">Why they ask: tech companies want people who question old habits instead of just following them.</p>
+      <p class="why">Why they ask: "Disruption" is the first value listed on their own careers page.</p>
       <details class="reveal">
         <summary>Model-answer angle</summary>
         <div class="answer-box">
@@ -2605,9 +1870,9 @@
     <div class="block-head"><span class="block-num">07</span><h2>Questions to ask them</h2></div>
     <p class="block-intro">Closing well matters as much as opening well. Three or four of these, not all six.</p>
     <ul class="ask-list">
-      <li><strong>"What does the channel partner ecosystem actually look like in this territory?"</strong><div class="fr-text">« À quoi ressemble concrètement l'écosystème de partenaires sur ce territoire ? »</div>Shows she's already thinking about the one gap in her CV.</li>
+      <li><strong>"What does the channel partner ecosystem actually look like in the AURA PACA territory?"</strong><div class="fr-text">« À quoi ressemble concrètement l'écosystème de partenaires sur le territoire AURA PACA ? »</div>Shows she's already thinking about the one gap in her CV.</li>
       <li><strong>"What does success look like for someone in this seat after six months, and after a year?"</strong><div class="fr-text">« À quoi ressemble la réussite à ce poste après six mois, puis après un an ? »</div></li>
-      <li><strong>"Can you tell me more about your onboarding program — what do the first few months actually involve?"</strong><div class="fr-text">« Pouvez-vous m'en dire plus sur votre programme d'intégration — en quoi consistent concrètement les premiers mois ? »</div>Shows she is already picturing herself in the job.</li>
+      <li><strong>"Can you tell me more about the FLIGHT onboarding program — what does the first few months actually involve?"</strong><div class="fr-text">« Pouvez-vous m'en dire plus sur le programme d'intégration FLIGHT — en quoi consistent concrètement les premiers mois ? »</div>Named directly on the job posting; shows she read it closely.</li>
       <li><strong>"Where do you see the biggest opportunity in this territory right now?"</strong><div class="fr-text">« Où voyez-vous la plus grande opportunité sur ce territoire en ce moment ? »</div></li>
       <li><strong>"How does the sales team work day-to-day with the channel partner team?"</strong><div class="fr-text">« Comment l'équipe commerciale travaille-t-elle au quotidien avec l'équipe partenaires ? »</div></li>
       <li><strong>"What made the last person in this role successful — or what would you change?"</strong><div class="fr-text">« Qu'est-ce qui a fait le succès de la personne précédente à ce poste — ou que changeriez-vous ? »</div></li>
@@ -2742,7 +2007,7 @@ const vocabTopics = {
     {w:"Notice period", p:"noun", d:"The time an employee must work after resigning before leaving.", ex:"My notice period is one month.", lvl:"Upper-Intermediate", fr:"préavis — la période à travailler après une démission."},
     {w:"Reference", p:"noun", d:"A person who can vouch for your work or character.", ex:"Can you provide two professional references?", lvl:"Intermediate", fr:"référence — une personne qui peut témoigner en votre faveur."},
     {w:"Job offer", p:"noun", d:"A formal proposal of employment.", ex:"She received a job offer the next day.", lvl:"Beginner", fr:"offre d'emploi — une proposition formelle d'embauche."},
-    {w:"Recruited", p:"verb", d:"Hired to join a company or team, often after being approached by it.", ex:"She was recruited by a rival firm to lead the new division.", lvl:"Intermediate", fr:"recruté(e) — embauché(e) pour rejoindre une entreprise ou une équipe."},
+    {w:"Poached", p:"adjective/verb", d:"Recruited away from another company, often by a competitor.", ex:"She was poached from a rival firm to lead the new division.", lvl:"Upper-Intermediate", fr:"débauché(e) — recruté(e) en étant convaincu(e) de quitter une autre entreprise."},
     {w:"Turnaround", p:"noun", d:"A successful change from a bad situation to a good one.", ex:"The branch's turnaround took less than three years.", lvl:"Upper-Intermediate", fr:"redressement — le passage réussi d'une situation difficile à une bonne situation."},
     {w:"Frontline", p:"adjective/noun", d:"Directly facing customers, or the most immediate part of an operation.", ex:"Frontline staff are the first to hear customer complaints.", lvl:"Intermediate", fr:"en première ligne — directement au contact des clients ou de l'action."},
     {w:"Turnover", p:"noun", d:"The rate at which employees leave a company.", ex:"High turnover made it hard to keep experienced staff.", lvl:"Intermediate", fr:"turnover, rotation du personnel — le taux de départs des employés."},
@@ -2793,25 +2058,7 @@ const idioms = [
   {t:"Get the ball rolling", m:"To start something happening.", fr:"lancer les choses — faire démarrer quelque chose."},
   {t:"On the same page", m:"To agree with someone or understand a situation the same way.", fr:"être sur la même longueur d'onde — être d'accord."},
   {t:"Cut corners", m:"To do something in the easiest or cheapest way, often lowering quality.", fr:"rogner sur la qualité, bâcler — faire au plus simple, au détriment de la qualité."},
-  {t:"Speak of the devil", m:"Said when a person you were just talking about suddenly appears.", fr:"quand on parle du loup — dit quand une personne dont on parlait apparaît."},
-  {t:"Piece of cake", m:"Something very easy to do.", fr:"simple comme bonjour, du gâteau — très facile."},
-  {t:"Let the cat out of the bag", m:"To reveal a secret by accident.", fr:"vendre la mèche — révéler un secret par accident."},
-  {t:"Burn the midnight oil", m:"To work or study late into the night.", fr:"travailler tard dans la nuit — veiller tard pour finir quelque chose."},
-  {t:"Call it a day", m:"To stop working on something for the day.", fr:"s'arrêter là pour aujourd'hui."},
-  {t:"Cut to the chase", m:"To get to the main point without wasting time.", fr:"aller droit au but."},
-  {t:"Give someone the benefit of the doubt", m:"To believe someone even though you're not completely sure.", fr:"accorder le bénéfice du doute."},
-  {t:"Hit the road", m:"To leave, or start a journey.", fr:"prendre la route, se mettre en route."},
-  {t:"In the same boat", m:"In the same difficult situation as someone else.", fr:"être dans la même galère, logé à la même enseigne."},
-  {t:"Keep an eye on", m:"To watch something or someone carefully.", fr:"garder un œil sur, surveiller."},
-  {t:"Miss the boat", m:"To lose an opportunity by being too slow.", fr:"rater le coche, louper l'occasion."},
-  {t:"On thin ice", m:"In a risky situation where you could get into trouble.", fr:"sur la corde raide, en terrain glissant."},
-  {t:"Pull yourself together", m:"To calm down and control your emotions.", fr:"se ressaisir, reprendre ses esprits."},
-  {t:"Spill the beans", m:"To tell people secret information.", fr:"cracher le morceau, tout raconter."},
-  {t:"The ball is in your court", m:"It's your turn to act or decide.", fr:"la balle est dans ton camp."},
-  {t:"Throw in the towel", m:"To give up, admit defeat.", fr:"jeter l'éponge — abandonner."},
-  {t:"Time flies", m:"Time passes very quickly.", fr:"le temps passe vite, le temps file."},
-  {t:"Get cold feet", m:"To become nervous and hesitate before something important.", fr:"avoir la trouille au dernier moment, se dégonfler."},
-  {t:"A blessing in disguise", m:"Something that seems bad at first but turns out to be good.", fr:"un mal pour un bien."}
+  {t:"Speak of the devil", m:"Said when a person you were just talking about suddenly appears.", fr:"quand on parle du loup — dit quand une personne dont on parlait apparaît."}
 ];
 
 const grammarItems = [
@@ -3238,193 +2485,6 @@ document.querySelectorAll('#panel-endings .pv-input').forEach(inp=>{
     if(e.key === 'Enter'){ e.preventDefault(); const d = inp.nextElementSibling; if(d && d.tagName==='DETAILS') d.open = true; }
   });
 });
-
-// ---------- TENSES ----------
-(function(){
-  const P = document.getElementById('panel-tenses');
-  const LADDER = [["A client you remember", "Un client dont vous vous souvenez"], ["Your team", "Votre équipe"], ["Cybersecurity training", "La formation en cybersécurité"], ["Your English", "Votre anglais"], ["Your dream job", "Le poste de vos rêves"], ["A difficult negotiation", "Une négociation difficile"], ["Your city", "Votre ville"], ["Your free time", "Votre temps libre"]];
-  const DICE_TOPICS = [["your last holiday", "vos dernières vacances"], ["your first job", "votre premier emploi"], ["a mistake you learned from", "une erreur qui vous a appris quelque chose"], ["your ideal weekend", "votre week-end idéal"], ["a client meeting", "une réunion client"], ["your morning routine", "votre routine du matin"], ["a goal for 2027", "un objectif pour 2027"], ["the best manager you ever had", "le meilleur manager que vous ayez eu"], ["a city you love", "une ville que vous aimez"], ["a piece of technology you can't live without", "une technologie dont vous ne pouvez pas vous passer"]];
-  const DICE_TENSES = [["Past simple", "Last year, I…"], ["Present perfect", "I have never… / I have already…"], ["Present continuous", "These days, I'm…"], ["Future: going to", "Next month, I'm going to…"], ["Past continuous", "I was … when suddenly…"], ["Present simple", "Usually, I…"], ["Present perfect continuous", "For the last few months, I've been…"]];
-  // typed answers: Enter opens Check
-  P.querySelectorAll('input.pv-input').forEach(inp=>{
-    inp.addEventListener('keydown',(e)=>{ if(e.key==='Enter'){ e.preventDefault(); const d=inp.nextElementSibling; if(d && d.tagName==='DETAILS') d.open=true; } });
-  });
-  // quick-fire choices
-  const choiceTotal = P.querySelectorAll('.tn-opts').length;
-  function updateChoiceScore(){
-    const done = P.querySelectorAll('.tn-opts.done').length;
-    const firstTry = P.querySelectorAll('.tn-opts.done[data-first="1"]').length;
-    document.getElementById('tn-choice-score').textContent = done ? `Right first time: ${firstTry} / ${done} answered (of ${choiceTotal})` : '';
-  }
-  P.querySelectorAll('.tn-opt').forEach(btn=>{
-    btn.addEventListener('click',()=>{
-      const box = btn.parentElement; if(box.classList.contains('done')) return;
-      const ok = btn.dataset.ok==='1';
-      btn.classList.add(ok?'right':'wrong');
-      if(!box.dataset.first) box.dataset.first = ok?'1':'0';
-      if(ok){
-        box.classList.add('done');
-        const ex = box.nextElementSibling; ex.classList.remove('hidden');
-        ex.querySelector('.tn-verdict').textContent = box.dataset.first==='1' ? '✓ Correct!' : '✓ Got it on the second try.';
-        updateChoiceScore();
-      }
-    });
-  });
-  // ladder
-  let li = 0;
-  function showLadder(){ document.getElementById('tn-ladder-topic').textContent = LADDER[li][0]; document.getElementById('tn-ladder-fr').textContent = LADDER[li][1]; }
-  document.getElementById('tn-ladder-next').addEventListener('click',()=>{ li=(li+1)%LADDER.length; showLadder(); });
-  showLadder();
-  // countdown helper
-  function countdown(el, secs, btn, label){
-    let t=null, left=secs;
-    const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
-    function render(){ el.textContent=fmt(left); el.classList.toggle('warn', left<=10); }
-    function stop(){ clearInterval(t); t=null; btn.textContent=label; }
-    btn.addEventListener('click',()=>{
-      if(t){ stop(); return; }
-      if(left===0) left=secs;
-      btn.textContent='Stop'; render();
-      t=setInterval(()=>{ left--; render(); if(left<=0){ stop(); } },1000);
-    });
-    return { reset(){ stop(); left=secs; render(); } };
-  }
-  const diceClock = countdown(document.getElementById('tn-dice-clock'), 60, document.getElementById('tn-dice-start'), 'Start 60 s');
-  const pressClock = countdown(document.getElementById('tn-press-clock'), 30, document.getElementById('tn-press-start'), 'Start 30 s');
-  // dice
-  document.getElementById('tn-dice-roll').addEventListener('click',()=>{
-    const tp = DICE_TOPICS[Math.floor(Math.random()*DICE_TOPICS.length)];
-    const tn = DICE_TENSES[Math.floor(Math.random()*DICE_TENSES.length)];
-    document.getElementById('tn-dice-topic').textContent = tp[0];
-    document.getElementById('tn-dice-topic-fr').textContent = tp[1];
-    document.getElementById('tn-dice-tense').textContent = tn[0];
-    document.getElementById('tn-dice-starter').textContent = 'Start with: "' + tn[1] + '"';
-    diceClock.reset();
-  });
-  // timeline
-  const evBox = document.getElementById('tn-events');
-  let order = [];
-  evBox.querySelectorAll('.tn-ev').forEach(b=>{
-    b.addEventListener('click',()=>{
-      if(evBox.classList.contains('checked') || b.classList.contains('picked')) return;
-      order.push(+b.dataset.i); b.classList.add('picked');
-      b.querySelector('.tn-num').textContent = order.length;
-    });
-  });
-  function resetTimeline(){
-    order=[]; evBox.classList.remove('checked');
-    evBox.querySelectorAll('.tn-ev').forEach(b=>{ b.classList.remove('picked','right','wrong'); b.querySelector('.tn-num').textContent=''; });
-    document.getElementById('tn-tl-msg').textContent='';
-  }
-  document.getElementById('tn-tl-reset').addEventListener('click', resetTimeline);
-  document.getElementById('tn-tl-check').addEventListener('click',()=>{
-    const all = evBox.querySelectorAll('.tn-ev');
-    if(order.length < all.length){ document.getElementById('tn-tl-msg').textContent = `Click all ${all.length} cards first (${order.length} so far).`; return; }
-    let right=0;
-    all.forEach(b=>{ const pos = order.indexOf(+b.dataset.i); const ok = pos===+b.dataset.i; if(ok) right++; b.classList.add(ok?'right':'wrong'); });
-    evBox.classList.add('checked');
-    document.getElementById('tn-tl-msg').textContent = right===all.length ? '✓ Perfect order! Now tell the story out loud, using the tense on each card.' : `${right} / ${all.length} in the right place. Green = correct. Tell the story anyway, then try again.`;
-  });
-  // detective
-  const verbs = P.querySelectorAll('.tn-v');
-  function updateFound(){ document.getElementById('tn-story-count').textContent = `${P.querySelectorAll('.tn-v.on').length} / ${verbs.length} found`; }
-  verbs.forEach(v=>v.addEventListener('click',()=>{ v.classList.toggle('on'); updateFound(); }));
-  document.getElementById('tn-story-all').addEventListener('click',(e)=>{
-    const allOn = P.querySelectorAll('.tn-v.on').length===verbs.length;
-    verbs.forEach(v=>v.classList.toggle('on', !allOn));
-    e.target.textContent = allOn ? 'Reveal all' : 'Hide all';
-    updateFound();
-  });
-  // reset
-  document.getElementById('tn-reset').addEventListener('click',()=>{
-    P.querySelectorAll('.pv-input').forEach(i=>i.value='');
-    P.querySelectorAll('details.reveal').forEach(d=>d.open=false);
-    P.querySelectorAll('.tn-opts').forEach(b=>{ b.classList.remove('done'); delete b.dataset.first; b.nextElementSibling.classList.add('hidden'); });
-    P.querySelectorAll('.tn-opt').forEach(b=>b.classList.remove('right','wrong'));
-    P.querySelectorAll('.practiced-row input').forEach(c=>c.checked=false);
-    verbs.forEach(v=>v.classList.remove('on')); document.getElementById('tn-story-all').textContent='Reveal all'; updateFound();
-    updateChoiceScore(); resetTimeline(); diceClock.reset(); pressClock.reset();
-  });
-})();
-
-// ---------- REVIEW ----------
-(function(){
-  const P = document.getElementById('panel-review');
-  if(!P) return;
-  const SECS = [['tenses','Tenses'],['passive','Passive'],['endings','-ing / -ed / -y'],['interview','Interview English'],['idioms','Idioms']];
-  const norm = t => (' '+String(t).toLowerCase().replace(/[’‘`]/g,"'")+' ')
-    .replace(/won't/g,'will not').replace(/can't/g,'can not').replace(/cannot/g,'can not')
-    .replace(/n't/g,' not').replace(/'ve/g,' have').replace(/'re/g,' are').replace(/'ll/g,' will')
-    .replace(/i'm/g,'i am').replace(/\bit's\b/g,'it is').replace(/\bthat's\b/g,'that is')
-    .replace(/…|\.\.\./g,' ').replace(/[.,!?;:"()]/g,' ').replace(/\s+/g,' ').trim();
-  const esc = t => String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;');
-  function score(){
-    let tot=0, ok=0; const mini=[];
-    SECS.forEach(([k,label])=>{
-      const items = P.querySelectorAll(`[data-sec="${k}"]`);
-      const good = P.querySelectorAll(`.rv-item.right[data-sec="${k}"]:not(.revealed), .rv-choice.done[data-first="1"][data-sec="${k}"]`).length;
-      tot+=items.length; ok+=good;
-      const el = document.getElementById('rv-score-'+k); if(el) el.textContent = `${good} / ${items.length}`;
-      mini.push(`<a href="#rv-${k}"><b>${good} / ${items.length}</b>${label}</a>`);
-    });
-    document.getElementById('rv-total').textContent = `${ok} / ${tot}`;
-    document.getElementById('rv-bar').style.width = tot ? (100*ok/tot)+'%' : '0';
-    document.getElementById('rv-mini').innerHTML = mini.join('');
-  }
-  // typed items
-  P.querySelectorAll('.rv-item').forEach(li=>{
-    const inp = li.querySelector('.rv-in'), btn = li.querySelector('.rv-check'), fb = li.querySelector('.rv-fb');
-    const answers = JSON.parse(li.dataset.ans).map(norm), model = JSON.parse(li.dataset.model), frt = JSON.parse(li.dataset.fr);
-    const frHtml = `<div class="fr-text">${esc(frt)}</div>`;
-    function showAnswer(){
-      li.classList.add('revealed'); li.classList.remove('wrong');
-      fb.className='rv-fb shown'; fb.innerHTML = `Answer: <strong>${esc(model)}</strong>${frHtml}`; score();
-    }
-    function check(){
-      if(li.classList.contains('right') || li.classList.contains('revealed')) return;
-      const v = norm(inp.value); if(!v) return;
-      if(answers.includes(v)){
-        li.classList.remove('wrong'); li.classList.add('right');
-        fb.className='rv-fb ok'; fb.innerHTML = `✓ Correct!${frHtml}`;
-      } else {
-        li.classList.add('wrong');
-        fb.className='rv-fb no'; fb.innerHTML = 'Not quite — try again, or <button class="rv-show">Show answer</button>';
-        fb.querySelector('.rv-show').addEventListener('click', showAnswer);
-      }
-      score();
-    }
-    btn.addEventListener('click', check);
-    inp.addEventListener('keydown', e=>{ if(e.key==='Enter'){ e.preventDefault(); check(); } });
-    inp.addEventListener('input', ()=>{ if(li.classList.contains('wrong')){ li.classList.remove('wrong'); fb.classList.add('hidden'); } });
-  });
-  // choice items
-  P.querySelectorAll('.rv-choice .tn-opt').forEach(btn=>{
-    btn.addEventListener('click', ()=>{
-      const li = btn.closest('.rv-choice'), box = btn.parentElement;
-      if(box.classList.contains('done')) return;
-      const ok = btn.dataset.ok==='1';
-      btn.classList.add(ok?'right':'wrong');
-      if(!li.dataset.first) li.dataset.first = ok?'1':'0';
-      if(ok){
-        box.classList.add('done'); li.classList.add('done');
-        const ex = box.nextElementSibling; ex.classList.remove('hidden');
-        ex.querySelector('.tn-verdict').textContent = li.dataset.first==='1' ? '✓ Correct!' : '✓ Got it on the second try.';
-      }
-      score();
-    });
-  });
-  // reset
-  document.getElementById('rv-reset').addEventListener('click', ()=>{
-    P.querySelectorAll('.rv-item').forEach(li=>{ li.classList.remove('right','wrong','revealed'); li.querySelector('.rv-in').value=''; li.querySelector('.rv-fb').className='rv-fb hidden'; });
-    P.querySelectorAll('.rv-choice').forEach(li=>{ li.classList.remove('done'); delete li.dataset.first; li.querySelector('.tn-opts').classList.remove('done'); li.querySelector('.tn-explain').classList.add('hidden'); });
-    P.querySelectorAll('.rv-choice .tn-opt').forEach(b=>b.classList.remove('right','wrong'));
-    P.querySelectorAll('textarea').forEach(t=>t.value='');
-    P.querySelectorAll('details.reveal').forEach(d=>d.open=false);
-    P.querySelectorAll('input[type=checkbox]').forEach(c=>c.checked=false);
-    score();
-  });
-  score();
-})();
 
 // ---------- INIT ----------
 populateTopicSelects();
