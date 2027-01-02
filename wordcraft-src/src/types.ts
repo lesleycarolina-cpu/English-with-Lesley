@@ -161,7 +161,6 @@ export interface GameMeta {
   shortDesc: string;
   skillLabel: string;
   durationLabel: string;
-  imageUrl?: string;
   accentHex: string;
   controlsHint: string;
   howToPlay: string[];

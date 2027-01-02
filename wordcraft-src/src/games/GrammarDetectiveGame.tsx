@@ -164,31 +164,31 @@ export function GrammarDetectiveGame({
         <button
           type="button"
           onClick={onExit}
-          className="mb-6 text-sm font-medium text-[#4B5563] hover:text-[#111827] cursor-pointer"
+          className="mb-6 text-sm font-medium text-[#443E3E] hover:text-[#1D1A1A] cursor-pointer"
         >
           ← Retour aux jeux
         </button>
-        <div className="rounded-xl border border-[#E2E6EC] bg-white p-8">
-          <div className="text-xs font-medium text-[#6B7280] mb-2">Repérage &amp; correction</div>
-          <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#111827]">
+        <div className="rounded-xl border border-[#DDD5D4] bg-white p-8">
+          <div className="text-xs font-medium text-[#443E3E] mb-2">Repérage &amp; correction</div>
+          <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#1D1A1A]">
             Détective grammaire
           </h1>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#4B5563]">
+          <p className="mt-3 text-[15px] leading-relaxed text-[#443E3E]">
             Lisez chaque phrase comme un correcteur attentif. Cliquez sur la partie contenant une faute, puis choisissez la meilleure correction.
           </p>
 
           <div className="mt-6">
-            <div className="text-xs font-medium text-[#4B5563] mb-2.5">Choisir un niveau</div>
-            <div className="inline-flex rounded-lg bg-[#EFF1F5] p-1 gap-1">
+            <div className="text-xs font-medium text-[#443E3E] mb-2.5">Choisir un niveau</div>
+            <div className="inline-flex rounded-lg bg-[#F4F0EF] p-1 gap-1">
               {(['beginner', 'intermediate', 'advanced'] as Difficulty[]).map((level) => (
                 <button
                   key={level}
                   type="button"
                   onClick={() => setDifficulty(level)}
-                  className={`rounded-md px-4 py-2 text-sm font-medium transition-colors cursor-pointer ${
+                  className={`rounded-md px-2.5 sm:px-4 py-2 text-sm font-medium transition-colors cursor-pointer ${
                     difficulty === level
-                      ? 'bg-white text-[#111827] shadow-xs'
-                      : 'text-[#4B5563] hover:text-[#111827]'
+                      ? 'bg-[#FFC629] text-[#1D1A1A]'
+                      : 'text-[#443E3E] hover:text-[#1D1A1A]'
                   }`}
                 >
                   {formatDifficultyFr(level)}
@@ -197,7 +197,7 @@ export function GrammarDetectiveGame({
             </div>
           </div>
 
-          <ul className="mt-6 space-y-2 border-t border-[#E2E6EC] pt-5 text-sm text-[#4B5563]">
+          <ul className="mt-6 space-y-2 border-t border-[#DDD5D4] pt-5 text-sm text-[#443E3E]">
             <li>Étape 1 : cliquez sur le segment fautif dans la phrase.</li>
             <li>Étape 2 : choisissez la correction parmi 3 propositions (ou tapez 1–3).</li>
             <li>Trouvez et corrigez du premier coup pour le bonus de série.</li>
@@ -207,11 +207,11 @@ export function GrammarDetectiveGame({
             <button
               type="button"
               onClick={() => startSession(difficulty)}
-              className="rounded-lg bg-[#2563EB] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#1D4ED8] transition-colors cursor-pointer"
+              className="rounded-lg bg-[#1D1A1A] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#3A3434] transition-colors cursor-pointer"
             >
               Commencer
             </button>
-            <span className="text-xs text-[#6B7280] font-mono tabular-nums">6 enquêtes</span>
+            <span className="text-xs text-[#443E3E] font-mono tabular-nums">6 enquêtes</span>
           </div>
         </div>
       </div>
@@ -256,35 +256,35 @@ export function GrammarDetectiveGame({
         onExit={onExit}
       />
 
-      <div className="rounded-xl border border-[#E2E6EC] bg-white p-6 sm:p-8">
-        <div className="text-xs text-[#6B7280] mb-3">
+      <div className="rounded-xl border border-[#DDD5D4] bg-white p-6 sm:p-8">
+        <div className="text-xs text-[#443E3E] mb-3">
           {currentItem.category} <span aria-hidden="true">·</span>{' '}
           {formatDifficultyFr(currentItem.difficulty)}
           <span aria-hidden="true"> · </span>
-          <span className="font-semibold text-[#2563EB]">
+          <span className="font-semibold text-[#0A6C61]">
             {step === 'spot' ? 'Étape 1 : cliquez sur l’erreur' : step === 'fix' ? 'Étape 2 : choisissez la correction' : 'Enquête résolue'}
           </span>
         </div>
 
         {/* Interactive sentence segments */}
-        <div className="mt-4 flex flex-wrap items-center gap-2.5 rounded-xl border border-[#E2E6EC] bg-[#F6F7F9] p-5 sm:p-6">
+        <div className="mt-4 flex flex-wrap items-center gap-2.5 rounded-xl border border-[#DDD5D4] bg-[#F4F0EF] p-5 sm:p-6">
           {currentItem.segments.map((seg, segIdx) => {
             const isWrongGuess = wrongSegIndices.includes(segIdx);
             const isFoundError = seg.isError && (step === 'fix' || step === 'done');
             let styleClass =
-              'border-[#E2E6EC] bg-white text-[#111827] hover:border-[#2563EB] hover:bg-[#EFF6FF] cursor-pointer';
+              'border-[#DDD5D4] bg-white text-[#1D1A1A] hover:border-[#0A6C61] hover:bg-[#DDF6F3] cursor-pointer';
             if (isWrongGuess) {
               styleClass =
-                'border-[#CBD5E1] bg-[#EFF1F5] text-[#6B7280] line-through decoration-[#9CA3AF] cursor-default';
+                'border-[#8A8181] bg-[#F4F0EF] text-[#443E3E] line-through decoration-[#6E6666] cursor-default';
             }
             if (isFoundError && step === 'fix') {
               styleClass =
-                'border-[#D97706] bg-[#FFFBEB] text-[#92400E] cursor-default';
+                'border-[#8A5200] bg-[#FFF1C9] text-[#5F3900] cursor-default';
             }
             if (isFoundError && step === 'done') {
               styleClass = fixWasRight
-                ? 'border-[#059669] bg-[#059669]/10 text-[#065F46] cursor-default'
-                : 'border-[#DC2626] bg-[#DC2626]/10 text-[#991B1B] cursor-default';
+                ? 'border-[#1F6335] bg-[#1F6335]/10 text-[#173F23] cursor-default'
+                : 'border-[#BF1B33] bg-[#BF1B33]/10 text-[#8F1226] cursor-default';
             }
 
             return (
@@ -302,7 +302,7 @@ export function GrammarDetectiveGame({
         </div>
 
         {step === 'spot' && wrongSegIndices.length > 0 && (
-          <p className="mt-3 text-sm text-[#6B7280]">
+          <p className="mt-3 text-sm text-[#443E3E]">
             Ce segment est correct. Essayez une autre partie de la phrase.
           </p>
         )}
@@ -310,9 +310,9 @@ export function GrammarDetectiveGame({
         {/* Step 2: Fix Choices */}
         {step === 'fix' && (
           <div className="mt-6 animate-settle">
-            <div className="text-sm font-medium text-[#111827] mb-3">
+            <div className="text-sm font-medium text-[#1D1A1A] mb-3">
               Remplacer{' '}
-              <span className="font-mono text-[#92400E] bg-[#FFFBEB] px-1.5 py-0.5 rounded">
+              <span className="font-mono text-[#5F3900] bg-[#FFF1C9] px-1.5 py-0.5 rounded">
                 {currentItem.segments.find((s) => s.isError)?.text}
               </span>{' '}
               par :
@@ -323,9 +323,9 @@ export function GrammarDetectiveGame({
                   key={opt}
                   type="button"
                   onClick={() => handleChooseFix(opt)}
-                  className="flex items-center justify-center gap-2 rounded-lg border border-[#E2E6EC] bg-white px-4 py-3 text-sm font-semibold text-[#111827] hover:border-[#2563EB] hover:bg-[#EFF6FF] transition-all cursor-pointer"
+                  className="flex items-center justify-center gap-2 rounded-lg border border-[#DDD5D4] bg-white px-4 py-3 text-sm font-semibold text-[#1D1A1A] hover:border-[#0A6C61] hover:bg-[#DDF6F3] transition-all cursor-pointer"
                 >
-                  <span className="font-mono text-xs text-[#9CA3AF]">{idx + 1}</span>
+                  <span className="font-mono text-xs text-[#6E6666]">{idx + 1}</span>
                   {opt}
                 </button>
               ))}
@@ -338,27 +338,27 @@ export function GrammarDetectiveGame({
           <div
             className={`mt-6 rounded-lg border p-4 animate-settle ${
               fixWasRight
-                ? 'border-[#059669]/30 bg-[#059669]/5'
-                : 'border-[#DC2626]/30 bg-[#DC2626]/5'
+                ? 'border-[#1F6335]/30 bg-[#1F6335]/5'
+                : 'border-[#BF1B33]/30 bg-[#BF1B33]/5'
             }`}
           >
             <div className="flex items-start gap-2.5">
               {fixWasRight ? (
-                <CheckCircle2 className="h-5 w-5 text-[#059669] shrink-0 mt-0.5" aria-hidden="true" />
+                <CheckCircle2 className="h-5 w-5 text-[#1F6335] shrink-0 mt-0.5" aria-hidden="true" />
               ) : (
-                <XCircle className="h-5 w-5 text-[#DC2626] shrink-0 mt-0.5" aria-hidden="true" />
+                <XCircle className="h-5 w-5 text-[#BF1B33] shrink-0 mt-0.5" aria-hidden="true" />
               )}
               <div>
                 <div
                   className={`text-sm font-semibold ${
-                    fixWasRight ? 'text-[#065F46]' : 'text-[#991B1B]'
+                    fixWasRight ? 'text-[#173F23]' : 'text-[#8F1226]'
                   }`}
                 >
                   {fixWasRight
                     ? 'Corrigé avec justesse !'
                     : `Correction : « ${currentItem.correctFix} » (vous avez choisi « ${selectedFix} »)`}
                 </div>
-                <p className="mt-1 text-sm text-[#374151] leading-relaxed">
+                <p className="mt-1 text-sm text-[#3A3434] leading-relaxed">
                   {currentItem.explanation}
                 </p>
               </div>
@@ -367,11 +367,11 @@ export function GrammarDetectiveGame({
         )}
 
         {step === 'done' && (
-          <div className="mt-6 flex justify-end border-t border-[#E2E6EC] pt-5">
+          <div className="mt-6 flex justify-end border-t border-[#DDD5D4] pt-5">
             <button
               type="button"
               onClick={handleNext}
-              className="inline-flex items-center gap-2 rounded-lg bg-[#111827] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#1F2937] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#1D1A1A] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#3A3434] transition-colors cursor-pointer"
             >
               {index + 1 >= items.length ? 'Voir les résultats' : 'Enquête suivante'}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

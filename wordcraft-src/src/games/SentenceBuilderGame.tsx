@@ -231,31 +231,31 @@ export function SentenceBuilderGame({
         <button
           type="button"
           onClick={onExit}
-          className="mb-6 text-sm font-medium text-[#4B5563] hover:text-[#111827] cursor-pointer"
+          className="mb-6 text-sm font-medium text-[#443E3E] hover:text-[#1D1A1A] cursor-pointer"
         >
           ← Retour aux jeux
         </button>
-        <div className="rounded-xl border border-[#E2E6EC] bg-white p-8">
-          <div className="text-xs font-medium text-[#6B7280] mb-2">Syntaxe &amp; ordre des mots</div>
-          <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#111827]">
+        <div className="rounded-xl border border-[#DDD5D4] bg-white p-8">
+          <div className="text-xs font-medium text-[#443E3E] mb-2">Syntaxe &amp; ordre des mots</div>
+          <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#1D1A1A]">
             Phrases en puzzle
           </h1>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#4B5563]">
+          <p className="mt-3 text-[15px] leading-relaxed text-[#443E3E]">
             Assemblez les étiquettes mélangées pour former une phrase anglaise naturelle et correcte. Un modèle facultatif et une explication en français accompagnent chaque défi.
           </p>
 
           <div className="mt-6">
-            <div className="text-xs font-medium text-[#4B5563] mb-2.5">Choisir un niveau</div>
-            <div className="inline-flex rounded-lg bg-[#EFF1F5] p-1 gap-1">
+            <div className="text-xs font-medium text-[#443E3E] mb-2.5">Choisir un niveau</div>
+            <div className="inline-flex rounded-lg bg-[#F4F0EF] p-1 gap-1">
               {(['beginner', 'intermediate', 'advanced'] as Difficulty[]).map((level) => (
                 <button
                   key={level}
                   type="button"
                   onClick={() => setDifficulty(level)}
-                  className={`rounded-md px-4 py-2 text-sm font-medium transition-colors cursor-pointer ${
+                  className={`rounded-md px-2.5 sm:px-4 py-2 text-sm font-medium transition-colors cursor-pointer ${
                     difficulty === level
-                      ? 'bg-white text-[#111827] shadow-xs'
-                      : 'text-[#4B5563] hover:text-[#111827]'
+                      ? 'bg-[#FFC629] text-[#1D1A1A]'
+                      : 'text-[#443E3E] hover:text-[#1D1A1A]'
                   }`}
                 >
                   {formatDifficultyFr(level)}
@@ -264,7 +264,7 @@ export function SentenceBuilderGame({
             </div>
           </div>
 
-          <ul className="mt-6 space-y-2 border-t border-[#E2E6EC] pt-5 text-sm text-[#4B5563]">
+          <ul className="mt-6 space-y-2 border-t border-[#DDD5D4] pt-5 text-sm text-[#443E3E]">
             <li>Cliquez sur les étiquettes (ou tapez 1–9) pour placer les mots dans l’ordre.</li>
             <li>Méfiez-vous du mot intrus qui ne respecte pas la règle.</li>
             <li>Appuyez sur Entrée pour vérifier ou passer au défi suivant.</li>
@@ -274,11 +274,11 @@ export function SentenceBuilderGame({
             <button
               type="button"
               onClick={() => startSession(difficulty)}
-              className="rounded-lg bg-[#2563EB] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#1D4ED8] transition-colors cursor-pointer"
+              className="rounded-lg bg-[#1D1A1A] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#3A3434] transition-colors cursor-pointer"
             >
               Commencer
             </button>
-            <span className="text-xs text-[#6B7280] font-mono tabular-nums">6 défis</span>
+            <span className="text-xs text-[#443E3E] font-mono tabular-nums">6 défis</span>
           </div>
         </div>
       </div>
@@ -323,8 +323,8 @@ export function SentenceBuilderGame({
         onExit={onExit}
       />
 
-      <div className="rounded-xl border border-[#E2E6EC] bg-white p-6 sm:p-8">
-        <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-[#6B7280] mb-3">
+      <div className="rounded-xl border border-[#DDD5D4] bg-white p-6 sm:p-8">
+        <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-[#443E3E] mb-3">
           <span>
             {currentItem.category} <span aria-hidden="true">·</span>{' '}
             {formatDifficultyFr(currentItem.difficulty)}
@@ -333,7 +333,7 @@ export function SentenceBuilderGame({
             <button
               type="button"
               onClick={() => setShowPattern((p) => !p)}
-              className="inline-flex items-center gap-1.5 text-xs font-medium text-[#4B5563] hover:text-[#111827] cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-[#443E3E] hover:text-[#1D1A1A] cursor-pointer"
             >
               <Eye className="h-3.5 w-3.5" aria-hidden="true" />
               {showPattern ? 'Masquer le modèle' : 'Voir le modèle'}
@@ -342,7 +342,7 @@ export function SentenceBuilderGame({
               type="button"
               onClick={handleHint}
               disabled={checked !== 'idle'}
-              className="inline-flex items-center gap-1.5 text-xs font-medium text-[#D97706] hover:text-[#B45309] disabled:opacity-40 cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-[#8A5200] hover:text-[#5F3900] disabled:opacity-40 cursor-pointer"
             >
               <Lightbulb className="h-3.5 w-3.5" aria-hidden="true" />
               Mot suivant
@@ -350,12 +350,12 @@ export function SentenceBuilderGame({
           </div>
         </div>
 
-        <h2 className="font-display text-2xl sm:text-[28px] font-semibold leading-snug text-[#111827] text-balance">
+        <h2 className="font-display text-2xl sm:text-[28px] font-semibold leading-snug text-[#1D1A1A] text-balance">
           {currentItem.prompt}
         </h2>
 
         {showPattern && (
-          <div className="mt-3 rounded-lg bg-[#EFF1F5] px-4 py-2.5 font-mono text-xs text-[#374151]">
+          <div className="mt-3 rounded-lg bg-[#F4F0EF] px-4 py-2.5 font-mono text-xs text-[#3A3434]">
             Modèle : {currentItem.pattern}
           </div>
         )}
@@ -364,14 +364,14 @@ export function SentenceBuilderGame({
         <div
           className={`mt-6 min-h-[84px] rounded-lg border border-dashed p-3.5 flex flex-wrap items-center gap-2 transition-colors ${
             checked === 'correct'
-              ? 'border-[#059669] bg-[#059669]/5'
+              ? 'border-[#1F6335] bg-[#1F6335]/5'
               : checked === 'wrong'
-                ? 'border-[#DC2626] bg-[#DC2626]/5 animate-shake'
-                : 'border-[#CBD5E1] bg-[#F6F7F9]'
+                ? 'border-[#BF1B33] bg-[#BF1B33]/5 animate-shake'
+                : 'border-[#8A8181] bg-[#F4F0EF]'
           }`}
         >
           {selectedIds.length === 0 ? (
-            <span className="text-sm text-[#6B7280] px-1">
+            <span className="text-sm text-[#443E3E] px-1">
               Cliquez sur les étiquettes ci-dessous pour former votre phrase…
             </span>
           ) : (
@@ -387,8 +387,8 @@ export function SentenceBuilderGame({
                   disabled={checked !== 'idle' || isLocked}
                   className={`animate-tile-pop rounded-lg border px-3.5 py-2 text-sm font-semibold transition-all cursor-pointer ${
                     isLocked
-                      ? 'border-[#D97706]/50 bg-[#FFFBEB] text-[#92400E]'
-                      : 'border-[#2563EB]/30 bg-white text-[#111827] hover:border-[#2563EB]'
+                      ? 'border-[#8A5200]/50 bg-[#FFF1C9] text-[#5F3900]'
+                      : 'border-[#0A6C61]/30 bg-white text-[#1D1A1A] hover:border-[#0A6C61]'
                   } disabled:cursor-default`}
                 >
                   {token.text}
@@ -406,9 +406,9 @@ export function SentenceBuilderGame({
               type="button"
               onClick={() => handleSelectToken(tok.id)}
               disabled={checked !== 'idle'}
-              className="group relative inline-flex items-center gap-1.5 rounded-lg border border-[#E2E6EC] bg-white px-4 py-2.5 text-sm font-medium text-[#111827] hover:border-[#2563EB] hover:bg-[#EFF6FF] active:scale-[0.97] transition-all disabled:opacity-45 cursor-pointer"
+              className="group relative inline-flex items-center gap-1.5 rounded-lg border border-[#DDD5D4] bg-white px-4 py-2.5 text-sm font-medium text-[#1D1A1A] hover:border-[#0A6C61] hover:bg-[#DDF6F3] active:scale-[0.97] transition-all disabled:opacity-45 cursor-pointer"
             >
-              <span className="font-mono text-[10px] text-[#9CA3AF] hidden sm:inline">
+              <span className="font-mono text-[10px] text-[#6E6666] hidden sm:inline">
                 {i < 9 ? i + 1 : ''}
               </span>
               {tok.text}
@@ -421,30 +421,30 @@ export function SentenceBuilderGame({
           <div
             className={`mt-6 rounded-lg border p-4 animate-settle ${
               checked === 'correct'
-                ? 'border-[#059669]/30 bg-[#059669]/5'
-                : 'border-[#DC2626]/30 bg-[#DC2626]/5'
+                ? 'border-[#1F6335]/30 bg-[#1F6335]/5'
+                : 'border-[#BF1B33]/30 bg-[#BF1B33]/5'
             }`}
           >
             <div className="flex items-start gap-2.5">
               {checked === 'correct' ? (
-                <CheckCircle2 className="h-5 w-5 text-[#059669] shrink-0 mt-0.5" aria-hidden="true" />
+                <CheckCircle2 className="h-5 w-5 text-[#1F6335] shrink-0 mt-0.5" aria-hidden="true" />
               ) : (
-                <XCircle className="h-5 w-5 text-[#DC2626] shrink-0 mt-0.5" aria-hidden="true" />
+                <XCircle className="h-5 w-5 text-[#BF1B33] shrink-0 mt-0.5" aria-hidden="true" />
               )}
               <div className="min-w-0">
                 <div
                   className={`text-sm font-semibold ${
-                    checked === 'correct' ? 'text-[#065F46]' : 'text-[#991B1B]'
+                    checked === 'correct' ? 'text-[#173F23]' : 'text-[#8F1226]'
                   }`}
                 >
                   {checked === 'correct' ? 'Ordre des mots exact !' : 'Pas tout à fait'}
                 </div>
                 {checked === 'wrong' && (
-                  <p className="mt-1 text-sm font-medium text-[#111827]">
+                  <p className="mt-1 text-sm font-medium text-[#1D1A1A]">
                     Phrase correcte : {currentItem.words.join(' ')}
                   </p>
                 )}
-                <p className="mt-1 text-sm text-[#374151] leading-relaxed">
+                <p className="mt-1 text-sm text-[#3A3434] leading-relaxed">
                   {currentItem.explanation}
                 </p>
               </div>
@@ -453,14 +453,14 @@ export function SentenceBuilderGame({
         )}
 
         {/* Action Row */}
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#E2E6EC] pt-5">
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#DDD5D4] pt-5">
           {checked === 'idle' ? (
             <>
               <button
                 type="button"
                 onClick={handleClear}
                 disabled={selectedIds.length <= lockedCount}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-[#E2E6EC] bg-white px-4 py-2.5 text-sm font-medium text-[#4B5563] hover:text-[#111827] hover:bg-[#EFF1F5] disabled:opacity-40 cursor-pointer"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#DDD5D4] bg-white px-4 py-2.5 text-sm font-medium text-[#443E3E] hover:text-[#1D1A1A] hover:bg-[#F4F0EF] disabled:opacity-40 cursor-pointer"
               >
                 <RotateCcw className="h-4 w-4" aria-hidden="true" />
                 Effacer
@@ -469,7 +469,7 @@ export function SentenceBuilderGame({
                 type="button"
                 onClick={handleCheck}
                 disabled={selectedIds.length === 0}
-                className="rounded-lg bg-[#2563EB] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#1D4ED8] disabled:bg-[#CBD5E1] disabled:cursor-not-allowed transition-colors cursor-pointer"
+                className="rounded-lg bg-[#1D1A1A] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#3A3434] disabled:bg-[#8A8181] disabled:cursor-not-allowed transition-colors cursor-pointer"
               >
                 Vérifier la phrase
               </button>
@@ -479,7 +479,7 @@ export function SentenceBuilderGame({
               <button
                 type="button"
                 onClick={handleNext}
-                className="inline-flex items-center gap-2 rounded-lg bg-[#111827] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#1F2937] transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 rounded-lg bg-[#1D1A1A] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#3A3434] transition-colors cursor-pointer"
               >
                 {index + 1 >= items.length ? 'Voir les résultats' : 'Défi suivant'}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />

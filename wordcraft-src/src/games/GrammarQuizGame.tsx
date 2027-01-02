@@ -174,31 +174,31 @@ export function GrammarQuizGame({
         <button
           type="button"
           onClick={onExit}
-          className="mb-6 text-sm font-medium text-[#4B5563] hover:text-[#111827] cursor-pointer"
+          className="mb-6 text-sm font-medium text-[#443E3E] hover:text-[#1D1A1A] cursor-pointer"
         >
           ← Retour aux jeux
         </button>
-        <div className="rounded-xl border border-[#E2E6EC] bg-white p-8">
-          <div className="text-xs font-medium text-[#6B7280] mb-2">Règles &amp; pièges clés</div>
-          <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#111827]">
+        <div className="rounded-xl border border-[#DDD5D4] bg-white p-8">
+          <div className="text-xs font-medium text-[#443E3E] mb-2">Règles &amp; pièges clés</div>
+          <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#1D1A1A]">
             Quiz à trous
           </h1>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#4B5563]">
+          <p className="mt-3 text-[15px] leading-relaxed text-[#443E3E]">
             Complétez chaque phrase anglaise en choisissant la bonne forme grammaticale. Recevez aussitôt un retour précis et une explication détaillée en français, pensée pour les francophones.
           </p>
 
           <div className="mt-6">
-            <div className="text-xs font-medium text-[#4B5563] mb-2.5">Choisir un niveau</div>
-            <div className="inline-flex rounded-lg bg-[#EFF1F5] p-1 gap-1">
+            <div className="text-xs font-medium text-[#443E3E] mb-2.5">Choisir un niveau</div>
+            <div className="inline-flex rounded-lg bg-[#F4F0EF] p-1 gap-1">
               {(['beginner', 'intermediate', 'advanced'] as Difficulty[]).map((level) => (
                 <button
                   key={level}
                   type="button"
                   onClick={() => setDifficulty(level)}
-                  className={`rounded-md px-4 py-2 text-sm font-medium transition-colors cursor-pointer ${
+                  className={`rounded-md px-2.5 sm:px-4 py-2 text-sm font-medium transition-colors cursor-pointer ${
                     difficulty === level
-                      ? 'bg-white text-[#111827] shadow-xs'
-                      : 'text-[#4B5563] hover:text-[#111827]'
+                      ? 'bg-[#FFC629] text-[#1D1A1A]'
+                      : 'text-[#443E3E] hover:text-[#1D1A1A]'
                   }`}
                 >
                   {formatDifficultyFr(level)}
@@ -207,7 +207,7 @@ export function GrammarQuizGame({
             </div>
           </div>
 
-          <ul className="mt-6 space-y-2 border-t border-[#E2E6EC] pt-5 text-sm text-[#4B5563]">
+          <ul className="mt-6 space-y-2 border-t border-[#DDD5D4] pt-5 text-sm text-[#443E3E]">
             <li>Cliquez sur une réponse (ou appuyez sur 1–4) pour remplir le blanc.</li>
             <li>Utilisez l’indice 50/50 ou affichez la traduction française si besoin.</li>
             <li>Chaque choix déclenche une explication sur mesure en français.</li>
@@ -217,11 +217,11 @@ export function GrammarQuizGame({
             <button
               type="button"
               onClick={() => startSession(difficulty)}
-              className="rounded-lg bg-[#2563EB] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#1D4ED8] transition-colors cursor-pointer"
+              className="rounded-lg bg-[#1D1A1A] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#3A3434] transition-colors cursor-pointer"
             >
               Commencer le quiz
             </button>
-            <span className="text-xs text-[#6B7280] font-mono tabular-nums">6 phrases</span>
+            <span className="text-xs text-[#443E3E] font-mono tabular-nums">6 phrases</span>
           </div>
         </div>
       </div>
@@ -273,8 +273,8 @@ export function GrammarQuizGame({
         onExit={onExit}
       />
 
-      <div className="rounded-xl border border-[#E2E6EC] bg-white p-6 sm:p-8">
-        <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-[#6B7280] mb-5">
+      <div className="rounded-xl border border-[#DDD5D4] bg-white p-6 sm:p-8">
+        <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-[#443E3E] mb-5">
           <span>
             {currentItem.category} <span aria-hidden="true">·</span>{' '}
             {formatDifficultyFr(currentItem.difficulty)}
@@ -283,7 +283,7 @@ export function GrammarQuizGame({
             <button
               type="button"
               onClick={() => setShowTranslation((v) => !v)}
-              className="inline-flex items-center gap-1.5 text-xs font-medium text-[#4B5563] hover:text-[#111827] cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-[#443E3E] hover:text-[#1D1A1A] cursor-pointer"
             >
               <Languages className="h-3.5 w-3.5" aria-hidden="true" />
               {showTranslation ? 'Masquer la traduction' : 'Traduction'}
@@ -292,7 +292,7 @@ export function GrammarQuizGame({
               type="button"
               onClick={handleFiftyFifty}
               disabled={!!picked || eliminated.length > 0}
-              className="inline-flex items-center gap-1.5 text-xs font-medium text-[#D97706] hover:text-[#B45309] disabled:opacity-40 cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-[#8A5200] hover:text-[#5F3900] disabled:opacity-40 cursor-pointer"
             >
               <Scissors className="h-3.5 w-3.5" aria-hidden="true" />
               Indice 50/50
@@ -301,15 +301,15 @@ export function GrammarQuizGame({
         </div>
 
         {/* Fill-in-the-blank sentence */}
-        <p className="font-display text-2xl sm:text-[30px] leading-[1.45] text-[#111827]">
+        <p className="font-display text-2xl sm:text-[30px] leading-[1.45] text-[#1D1A1A]">
           {currentItem.sentenceBefore}{' '}
           <span
             className={`inline-block min-w-[110px] border-b-2 px-2.5 pb-0.5 text-center font-sans text-xl sm:text-2xl font-semibold transition-colors ${
               !picked
-                ? 'border-[#2563EB] text-[#2563EB] bg-[#EFF6FF] rounded-t'
+                ? 'border-[#0A6C61] text-[#0A6C61] bg-[#DDF6F3] rounded-t'
                 : isAnswerCorrect
-                  ? 'border-[#059669] text-[#059669] bg-[#059669]/5 rounded-t'
-                  : 'border-[#DC2626] text-[#DC2626] bg-[#DC2626]/5 rounded-t'
+                  ? 'border-[#1F6335] text-[#1F6335] bg-[#1F6335]/5 rounded-t'
+                  : 'border-[#BF1B33] text-[#BF1B33] bg-[#BF1B33]/5 rounded-t'
             }`}
           >
             {picked ? currentItem.correctAnswer : '________'}
@@ -318,7 +318,7 @@ export function GrammarQuizGame({
         </p>
 
         {(showTranslation || picked) && (
-          <p className="mt-3 text-sm italic text-[#6B7280] animate-settle">
+          <p className="mt-3 text-sm italic text-[#443E3E] animate-settle">
             « {currentItem.frenchTranslation} »
           </p>
         )}
@@ -331,17 +331,17 @@ export function GrammarQuizGame({
             const isRight = opt === currentItem.correctAnswer;
 
             let cls =
-              'border-[#E2E6EC] bg-white text-[#111827] hover:border-[#2563EB] hover:bg-[#EFF6FF] cursor-pointer';
+              'border-[#DDD5D4] bg-white text-[#1D1A1A] hover:border-[#0A6C61] hover:bg-[#DDF6F3] cursor-pointer';
             if (isElim) {
-              cls = 'border-[#E2E6EC] bg-[#F6F7F9] text-[#9CA3AF] line-through cursor-not-allowed';
+              cls = 'border-[#DDD5D4] bg-[#F4F0EF] text-[#6E6666] line-through cursor-not-allowed';
             }
             if (picked) {
               if (isRight) {
-                cls = 'border-[#059669] bg-[#059669]/10 text-[#065F46] cursor-default';
+                cls = 'border-[#1F6335] bg-[#1F6335]/10 text-[#173F23] cursor-default';
               } else if (isChosen) {
-                cls = 'border-[#DC2626] bg-[#DC2626]/10 text-[#991B1B] animate-shake cursor-default';
+                cls = 'border-[#BF1B33] bg-[#BF1B33]/10 text-[#8F1226] animate-shake cursor-default';
               } else {
-                cls = 'border-[#E2E6EC] bg-[#F6F7F9] text-[#9CA3AF] cursor-default';
+                cls = 'border-[#DDD5D4] bg-[#F4F0EF] text-[#6E6666] cursor-default';
               }
             }
 
@@ -354,14 +354,14 @@ export function GrammarQuizGame({
                 className={`flex items-center justify-between rounded-lg border px-5 py-3.5 text-left text-[15px] font-semibold transition-all ${cls}`}
               >
                 <span className="flex items-center gap-3">
-                  <span className="font-mono text-xs text-[#9CA3AF]">{idx + 1}</span>
+                  <span className="font-mono text-xs text-[#6E6666]">{idx + 1}</span>
                   <span>{opt}</span>
                 </span>
                 {picked && isRight && (
-                  <CheckCircle2 className="h-4 w-4 text-[#059669] shrink-0" aria-hidden="true" />
+                  <CheckCircle2 className="h-4 w-4 text-[#1F6335] shrink-0" aria-hidden="true" />
                 )}
                 {picked && isChosen && !isRight && (
-                  <XCircle className="h-4 w-4 text-[#DC2626] shrink-0" aria-hidden="true" />
+                  <XCircle className="h-4 w-4 text-[#BF1B33] shrink-0" aria-hidden="true" />
                 )}
               </button>
             );
@@ -373,38 +373,38 @@ export function GrammarQuizGame({
           <div
             className={`mt-6 rounded-lg border p-4 animate-settle ${
               isAnswerCorrect
-                ? 'border-[#059669]/30 bg-[#059669]/5'
-                : 'border-[#DC2626]/30 bg-[#DC2626]/5'
+                ? 'border-[#1F6335]/30 bg-[#1F6335]/5'
+                : 'border-[#BF1B33]/30 bg-[#BF1B33]/5'
             }`}
           >
             <div className="flex items-start gap-2.5">
               {isAnswerCorrect ? (
-                <CheckCircle2 className="h-5 w-5 text-[#059669] shrink-0 mt-0.5" aria-hidden="true" />
+                <CheckCircle2 className="h-5 w-5 text-[#1F6335] shrink-0 mt-0.5" aria-hidden="true" />
               ) : (
-                <XCircle className="h-5 w-5 text-[#DC2626] shrink-0 mt-0.5" aria-hidden="true" />
+                <XCircle className="h-5 w-5 text-[#BF1B33] shrink-0 mt-0.5" aria-hidden="true" />
               )}
               <div>
                 <div
                   className={`text-sm font-semibold ${
-                    isAnswerCorrect ? 'text-[#065F46]' : 'text-[#991B1B]'
+                    isAnswerCorrect ? 'text-[#173F23]' : 'text-[#8F1226]'
                   }`}
                 >
                   {isAnswerCorrect
                     ? 'Bonne réponse !'
                     : `Incorrect — la bonne réponse était « ${currentItem.correctAnswer} »`}
                 </div>
-                <p className="mt-1.5 text-sm text-[#374151] leading-relaxed">{feedbackText}</p>
+                <p className="mt-1.5 text-sm text-[#3A3434] leading-relaxed">{feedbackText}</p>
               </div>
             </div>
           </div>
         )}
 
         {picked && (
-          <div className="mt-6 flex justify-end border-t border-[#E2E6EC] pt-5">
+          <div className="mt-6 flex justify-end border-t border-[#DDD5D4] pt-5">
             <button
               type="button"
               onClick={handleNext}
-              className="inline-flex items-center gap-2 rounded-lg bg-[#111827] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#1F2937] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#1D1A1A] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#3A3434] transition-colors cursor-pointer"
             >
               {index + 1 >= items.length ? 'Voir les résultats' : 'Phrase suivante'}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

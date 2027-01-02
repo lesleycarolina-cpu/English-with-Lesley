@@ -160,21 +160,21 @@ export function SpeedSortGame({
         <button
           type="button"
           onClick={onExit}
-          className="mb-6 text-sm font-medium text-[#4B5563] hover:text-[#111827] cursor-pointer"
+          className="mb-6 text-sm font-medium text-[#443E3E] hover:text-[#1D1A1A] cursor-pointer"
         >
           ← Retour aux jeux
         </button>
-        <div className="rounded-xl border border-[#E2E6EC] bg-white p-8">
-          <div className="text-xs font-medium text-[#6B7280] mb-2">Réflexes &amp; tri</div>
-          <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#111827]">
+        <div className="rounded-xl border border-[#DDD5D4] bg-white p-8">
+          <div className="text-xs font-medium text-[#443E3E] mb-2">Réflexes &amp; tri</div>
+          <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#1D1A1A]">
             Tri rapide
           </h1>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#4B5563]">
+          <p className="mt-3 text-[15px] leading-relaxed text-[#443E3E]">
             Développez vos réflexes grammaticaux en classant chaque carte dans le bon bac. Jouez tranquillement ou activez le défi chrono 45 secondes.
           </p>
 
           <div className="mt-6">
-            <div className="text-xs font-medium text-[#4B5563] mb-2.5">Choisir un paquet</div>
+            <div className="text-xs font-medium text-[#443E3E] mb-2.5">Choisir un paquet</div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               {SORT_DECKS.map((d) => {
                 const isActive = d.id === selectedDeckId;
@@ -185,12 +185,12 @@ export function SpeedSortGame({
                     onClick={() => setSelectedDeckId(d.id)}
                     className={`rounded-lg border p-3.5 text-left transition-colors cursor-pointer ${
                       isActive
-                        ? 'border-[#2563EB] bg-[#EFF6FF]'
-                        : 'border-[#E2E6EC] bg-white hover:bg-[#F6F7F9]'
+                        ? 'border-[#0A6C61] bg-[#DDF6F3]'
+                        : 'border-[#DDD5D4] bg-white hover:bg-[#F4F0EF]'
                     }`}
                   >
-                    <div className="text-sm font-semibold text-[#111827]">{d.title}</div>
-                    <div className="mt-0.5 text-xs text-[#6B7280]">
+                    <div className="text-sm font-semibold text-[#1D1A1A]">{d.title}</div>
+                    <div className="mt-0.5 text-xs text-[#443E3E]">
                       {formatDifficultyFr(d.difficulty)} <span aria-hidden="true">·</span> {d.cards.length} cartes
                     </div>
                   </button>
@@ -199,10 +199,10 @@ export function SpeedSortGame({
             </div>
           </div>
 
-          <div className="mt-5 flex items-center justify-between rounded-lg border border-[#E2E6EC] bg-[#F6F7F9] px-4 py-3">
+          <div className="mt-5 flex items-center justify-between rounded-lg border border-[#DDD5D4] bg-[#F4F0EF] px-4 py-3">
             <div>
-              <div className="text-sm font-medium text-[#111827]">Chrono 45 secondes</div>
-              <div className="text-xs text-[#6B7280]">Défi de rapidité optionnel (+15 XP)</div>
+              <div className="text-sm font-medium text-[#1D1A1A]">Chrono 45 secondes</div>
+              <div className="text-xs text-[#443E3E]">Défi de rapidité optionnel (+15 XP)</div>
             </div>
             <button
               type="button"
@@ -210,7 +210,7 @@ export function SpeedSortGame({
               aria-checked={timedMode}
               onClick={() => setTimedMode((t) => !t)}
               className={`relative h-6 w-11 rounded-full transition-colors cursor-pointer ${
-                timedMode ? 'bg-[#2563EB]' : 'bg-[#CBD5E1]'
+                timedMode ? 'bg-[#1D1A1A]' : 'bg-[#8A8181]'
               }`}
             >
               <span
@@ -225,11 +225,11 @@ export function SpeedSortGame({
             <button
               type="button"
               onClick={() => startSession(activeDeck, timedMode)}
-              className="rounded-lg bg-[#2563EB] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#1D4ED8] transition-colors cursor-pointer"
+              className="rounded-lg bg-[#1D1A1A] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#3A3434] transition-colors cursor-pointer"
             >
               Commencer le tri
             </button>
-            <span className="text-xs text-[#6B7280]">Touches : 1, 2, 3 ou flèches</span>
+            <span className="text-xs text-[#443E3E]">Touches : 1, 2, 3 ou flèches</span>
           </div>
         </div>
       </div>
@@ -275,8 +275,8 @@ export function SpeedSortGame({
         timerSeconds={secondsLeft}
       />
 
-      <div className="rounded-xl border border-[#E2E6EC] bg-white p-6 sm:p-8">
-        <div className="text-center text-xs text-[#6B7280] mb-6">{deck.instruction}</div>
+      <div className="rounded-xl border border-[#DDD5D4] bg-white p-6 sm:p-8">
+        <div className="text-center text-xs text-[#443E3E] mb-6">{deck.instruction}</div>
 
         {/* Center Card */}
         <div
@@ -284,16 +284,16 @@ export function SpeedSortGame({
           className={`mx-auto flex min-h-[168px] max-w-md flex-col items-center justify-center rounded-xl border p-8 text-center animate-tile-pop ${
             feedback
               ? feedback.correct
-                ? 'border-[#059669] bg-[#059669]/5'
-                : 'border-[#DC2626] bg-[#DC2626]/5 animate-shake'
-              : 'border-[#CBD5E1] bg-[#F6F7F9]'
+                ? 'border-[#1F6335] bg-[#1F6335]/5'
+                : 'border-[#BF1B33] bg-[#BF1B33]/5 animate-shake'
+              : 'border-[#8A8181] bg-[#F4F0EF]'
           }`}
         >
-          <span className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#111827]">
+          <span className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#1D1A1A]">
             {currentCard.prompt}
           </span>
           {currentCard.sublabel && (
-            <span className="mt-2 font-mono text-xs text-[#6B7280]">{currentCard.sublabel}</span>
+            <span className="mt-2 font-mono text-xs text-[#443E3E]">{currentCard.sublabel}</span>
           )}
         </div>
 
@@ -307,14 +307,14 @@ export function SpeedSortGame({
             const isCorrectBin = bin.id === currentCard.correctBin;
             const isChosen = feedback?.chosenBin === bin.id;
             let cls =
-              'border-[#E2E6EC] bg-white hover:border-[#2563EB] hover:bg-[#EFF6FF] cursor-pointer';
+              'border-[#DDD5D4] bg-white hover:border-[#0A6C61] hover:bg-[#DDF6F3] cursor-pointer';
             if (feedback) {
               if (isCorrectBin) {
-                cls = 'border-[#059669] bg-[#059669]/10 cursor-default';
+                cls = 'border-[#1F6335] bg-[#1F6335]/10 cursor-default';
               } else if (isChosen) {
-                cls = 'border-[#DC2626] bg-[#DC2626]/10 cursor-default';
+                cls = 'border-[#BF1B33] bg-[#BF1B33]/10 cursor-default';
               } else {
-                cls = 'border-[#E2E6EC] bg-[#F6F7F9] opacity-55 cursor-default';
+                cls = 'border-[#DDD5D4] bg-[#F4F0EF] opacity-55 cursor-default';
               }
             }
             return (
@@ -326,12 +326,12 @@ export function SpeedSortGame({
                 className={`rounded-lg border p-4 text-left transition-all ${cls}`}
               >
                 <div className="flex items-center justify-between gap-2">
-                  <span className="font-display text-lg font-semibold text-[#111827]">
+                  <span className="font-display text-lg font-semibold text-[#1D1A1A]">
                     {bin.label}
                   </span>
-                  <span className="font-mono text-xs text-[#9CA3AF]">{idx + 1}</span>
+                  <span className="font-mono text-xs text-[#6E6666]">{idx + 1}</span>
                 </div>
-                <div className="mt-1 text-xs text-[#6B7280]">{bin.hint}</div>
+                <div className="mt-1 text-xs text-[#443E3E]">{bin.hint}</div>
               </button>
             );
           })}
@@ -339,24 +339,24 @@ export function SpeedSortGame({
 
         {/* Instant Tip */}
         {feedback && (
-          <div className="mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-[#E2E6EC] pt-5 animate-settle">
+          <div className="mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-[#DDD5D4] pt-5 animate-settle">
             <div className="flex items-start gap-2.5 text-sm">
               {feedback.correct ? (
-                <CheckCircle2 className="h-5 w-5 text-[#059669] shrink-0 mt-0.5" aria-hidden="true" />
+                <CheckCircle2 className="h-5 w-5 text-[#1F6335] shrink-0 mt-0.5" aria-hidden="true" />
               ) : (
-                <XCircle className="h-5 w-5 text-[#DC2626] shrink-0 mt-0.5" aria-hidden="true" />
+                <XCircle className="h-5 w-5 text-[#BF1B33] shrink-0 mt-0.5" aria-hidden="true" />
               )}
               <div>
-                <span className={`font-semibold ${feedback.correct ? 'text-[#065F46]' : 'text-[#991B1B]'}`}>
+                <span className={`font-semibold ${feedback.correct ? 'text-[#173F23]' : 'text-[#8F1226]'}`}>
                   {feedback.correct ? 'Exact ! ' : 'À retenir : '}
                 </span>
-                <span className="text-[#374151]">{feedback.tip}</span>
+                <span className="text-[#3A3434]">{feedback.tip}</span>
               </div>
             </div>
             <button
               type="button"
               onClick={handleNext}
-              className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#111827] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1F2937] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#1D1A1A] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#3A3434] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             >
               {index + 1 >= cards.length ? 'Voir les résultats' : 'Carte suivante'}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

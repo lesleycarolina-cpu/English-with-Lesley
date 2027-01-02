@@ -182,15 +182,15 @@ export function QuickRoundGame({
         onExit={onExit}
       />
 
-      <div className="rounded-xl border border-[#E2E6EC] bg-white p-6 sm:p-8">
+      <div className="rounded-xl border border-[#DDD5D4] bg-white p-6 sm:p-8">
         {current.kind === 'gq' && (
           <div>
-            <div className="text-xs text-[#6B7280] mb-3">
+            <div className="text-xs text-[#443E3E] mb-3">
               Quiz à trous <span aria-hidden="true">·</span> {current.data.category}
             </div>
-            <p className="font-display text-2xl sm:text-[26px] leading-snug text-[#111827]">
+            <p className="font-display text-2xl sm:text-[26px] leading-snug text-[#1D1A1A]">
               {current.data.sentenceBefore}{' '}
-              <span className="inline-block min-w-[100px] border-b-2 border-[#2563EB] px-2 text-center font-sans text-xl font-semibold text-[#2563EB]">
+              <span className="inline-block min-w-[100px] border-b-2 border-[#0A6C61] px-2 text-center font-sans text-xl font-semibold text-[#0A6C61]">
                 {gqPicked ? current.data.correctAnswer : '______'}
               </span>{' '}
               {current.data.sentenceAfter}
@@ -199,11 +199,11 @@ export function QuickRoundGame({
               {gqOptions.map((opt) => {
                 const isAnswer = opt === current.data.correctAnswer;
                 const isChosen = gqPicked === opt;
-                let cls = 'border-[#E2E6EC] bg-white text-[#111827] hover:border-[#2563EB] hover:bg-[#EFF6FF] cursor-pointer';
+                let cls = 'border-[#DDD5D4] bg-white text-[#1D1A1A] hover:border-[#0A6C61] hover:bg-[#DDF6F3] cursor-pointer';
                 if (gqPicked) {
-                  if (isAnswer) cls = 'border-[#059669] bg-[#059669]/10 text-[#065F46]';
-                  else if (isChosen) cls = 'border-[#DC2626] bg-[#DC2626]/10 text-[#991B1B]';
-                  else cls = 'border-[#E2E6EC] bg-[#F6F7F9] text-[#9CA3AF]';
+                  if (isAnswer) cls = 'border-[#1F6335] bg-[#1F6335]/10 text-[#173F23]';
+                  else if (isChosen) cls = 'border-[#BF1B33] bg-[#BF1B33]/10 text-[#8F1226]';
+                  else cls = 'border-[#DDD5D4] bg-[#F4F0EF] text-[#6E6666]';
                 }
                 return (
                   <button
@@ -243,25 +243,25 @@ export function QuickRoundGame({
 
         {current.kind === 'gd' && (
           <div>
-            <div className="text-xs text-[#6B7280] mb-3">
+            <div className="text-xs text-[#443E3E] mb-3">
               Détective grammaire <span aria-hidden="true">·</span>{' '}
-              <span className="font-semibold text-[#2563EB]">
+              <span className="font-semibold text-[#0A6C61]">
                 {!gdSpot ? 'Cliquez sur l’erreur' : answered === 'idle' ? 'Choisissez la correction' : 'Corrigé'}
               </span>
             </div>
 
-            <div className="flex flex-wrap items-center gap-2.5 rounded-xl border border-[#E2E6EC] bg-[#F6F7F9] p-5">
+            <div className="flex flex-wrap items-center gap-2.5 rounded-xl border border-[#DDD5D4] bg-[#F4F0EF] p-5">
               {current.data.segments.map((seg, segIdx) => {
                 const isWrong = gdWrongSegs.includes(segIdx);
                 const isFound = seg.isError && gdSpot;
-                let cls = 'border-[#E2E6EC] bg-white text-[#111827] hover:border-[#2563EB] cursor-pointer';
-                if (isWrong) cls = 'border-[#CBD5E1] bg-[#EFF1F5] text-[#6B7280] line-through';
-                if (isFound && answered === 'idle') cls = 'border-[#D97706] bg-[#FFFBEB] text-[#92400E]';
+                let cls = 'border-[#DDD5D4] bg-white text-[#1D1A1A] hover:border-[#0A6C61] cursor-pointer';
+                if (isWrong) cls = 'border-[#8A8181] bg-[#F4F0EF] text-[#443E3E] line-through';
+                if (isFound && answered === 'idle') cls = 'border-[#8A5200] bg-[#FFF1C9] text-[#5F3900]';
                 if (isFound && answered !== 'idle') {
                   cls =
                     answered === 'correct'
-                      ? 'border-[#059669] bg-[#059669]/10 text-[#065F46]'
-                      : 'border-[#DC2626] bg-[#DC2626]/10 text-[#991B1B]';
+                      ? 'border-[#1F6335] bg-[#1F6335]/10 text-[#173F23]'
+                      : 'border-[#BF1B33] bg-[#BF1B33]/10 text-[#8F1226]';
                 }
                 return (
                   <button
@@ -296,7 +296,7 @@ export function QuickRoundGame({
                       const ok = opt === current.data.correctFix && gdWrongSegs.length === 0;
                       recordOutcome(ok, current.data.correctedSentence, 'Détective grammaire', current.data.ruleId);
                     }}
-                    className="rounded-lg border border-[#E2E6EC] bg-white px-4 py-3 text-sm font-semibold text-[#111827] hover:border-[#2563EB] hover:bg-[#EFF6FF] cursor-pointer"
+                    className="rounded-lg border border-[#DDD5D4] bg-white px-4 py-3 text-sm font-semibold text-[#1D1A1A] hover:border-[#0A6C61] hover:bg-[#DDF6F3] cursor-pointer"
                   >
                     {opt}
                   </button>
@@ -320,12 +320,12 @@ export function QuickRoundGame({
 
         {current.kind === 'cm' && (
           <div>
-            <div className="text-xs text-[#6B7280] mb-3">
+            <div className="text-xs text-[#443E3E] mb-3">
               Mot juste <span aria-hidden="true">·</span> Vocabulaire
             </div>
-            <p className="font-display text-2xl sm:text-[26px] leading-snug text-[#111827]">
+            <p className="font-display text-2xl sm:text-[26px] leading-snug text-[#1D1A1A]">
               {current.data.sentenceBefore}{' '}
-              <span className="inline-block min-w-[110px] border-b-2 border-[#2563EB] px-2 text-center font-sans text-xl font-semibold text-[#2563EB]">
+              <span className="inline-block min-w-[110px] border-b-2 border-[#0A6C61] px-2 text-center font-sans text-xl font-semibold text-[#0A6C61]">
                 {cmPicked ? current.data.correctWord : '______'}
               </span>{' '}
               {current.data.sentenceAfter}
@@ -335,11 +335,11 @@ export function QuickRoundGame({
               {cmOptions.map((opt) => {
                 const isAnswer = opt === current.data.correctWord;
                 const isChosen = cmPicked === opt;
-                let cls = 'border-[#E2E6EC] bg-white text-[#111827] hover:border-[#2563EB] hover:bg-[#EFF6FF] cursor-pointer';
+                let cls = 'border-[#DDD5D4] bg-white text-[#1D1A1A] hover:border-[#0A6C61] hover:bg-[#DDF6F3] cursor-pointer';
                 if (cmPicked) {
-                  if (isAnswer) cls = 'border-[#059669] bg-[#059669]/10 text-[#065F46]';
-                  else if (isChosen) cls = 'border-[#DC2626] bg-[#DC2626]/10 text-[#991B1B]';
-                  else cls = 'border-[#E2E6EC] bg-[#F6F7F9] text-[#9CA3AF]';
+                  if (isAnswer) cls = 'border-[#1F6335] bg-[#1F6335]/10 text-[#173F23]';
+                  else if (isChosen) cls = 'border-[#BF1B33] bg-[#BF1B33]/10 text-[#8F1226]';
+                  else cls = 'border-[#DDD5D4] bg-[#F4F0EF] text-[#6E6666]';
                 }
                 return (
                   <button
@@ -369,11 +369,11 @@ export function QuickRoundGame({
         )}
 
         {answered !== 'idle' && (
-          <div className="mt-6 flex justify-end border-t border-[#E2E6EC] pt-5">
+          <div className="mt-6 flex justify-end border-t border-[#DDD5D4] pt-5">
             <button
               type="button"
               onClick={handleNext}
-              className="inline-flex items-center gap-2 rounded-lg bg-[#111827] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#1F2937] cursor-pointer"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#1D1A1A] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#3A3434] cursor-pointer"
             >
               {index + 1 >= items.length ? 'Voir les résultats' : 'Question suivante'}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -398,21 +398,21 @@ function FeedbackStrip({
     <div
       className={`mt-6 rounded-lg border p-4 animate-settle ${
         correct
-          ? 'border-[#059669]/30 bg-[#059669]/5'
-          : 'border-[#DC2626]/30 bg-[#DC2626]/5'
+          ? 'border-[#1F6335]/30 bg-[#1F6335]/5'
+          : 'border-[#BF1B33]/30 bg-[#BF1B33]/5'
       }`}
     >
       <div className="flex items-start gap-2.5">
         {correct ? (
-          <CheckCircle2 className="h-5 w-5 text-[#059669] shrink-0 mt-0.5" aria-hidden="true" />
+          <CheckCircle2 className="h-5 w-5 text-[#1F6335] shrink-0 mt-0.5" aria-hidden="true" />
         ) : (
-          <XCircle className="h-5 w-5 text-[#DC2626] shrink-0 mt-0.5" aria-hidden="true" />
+          <XCircle className="h-5 w-5 text-[#BF1B33] shrink-0 mt-0.5" aria-hidden="true" />
         )}
         <div>
-          <div className={`text-sm font-semibold ${correct ? 'text-[#065F46]' : 'text-[#991B1B]'}`}>
+          <div className={`text-sm font-semibold ${correct ? 'text-[#173F23]' : 'text-[#8F1226]'}`}>
             {correct ? 'Bonne réponse !' : `Réponse : ${target}`}
           </div>
-          <p className="mt-1 text-sm text-[#374151] leading-relaxed">{explanation}</p>
+          <p className="mt-1 text-sm text-[#3A3434] leading-relaxed">{explanation}</p>
         </div>
       </div>
     </div>

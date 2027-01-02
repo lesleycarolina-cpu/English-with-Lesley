@@ -7,8 +7,7 @@ export const GAME_CATALOG: GameMeta[] = [
     shortDesc: 'Complétez des phrases anglaises et recevez aussitôt une explication claire en français.',
     skillLabel: 'Règles & pièges clés',
     durationLabel: '6 phrases',
-    imageUrl: './images/grammar_quiz.jpg',
-    accentHex: '#2563EB',
+    accentHex: '#FFC629',
     controlsHint: 'Cliquez sur une réponse ou appuyez sur 1–4. Entrée passe à la suite.',
     howToPlay: [
       'Lisez la phrase à trou et choisissez la forme grammaticale qui convient.',
@@ -22,8 +21,7 @@ export const GAME_CATALOG: GameMeta[] = [
     shortDesc: 'Associez les mots anglais à leurs définitions françaises sur une grille chronométrée.',
     skillLabel: 'Mémoire & rapidité',
     durationLabel: '6 à 8 paires',
-    imageUrl: './images/vocab_match.jpg',
-    accentHex: '#059669',
+    accentHex: '#FF9DBC',
     controlsHint: 'Cliquez sur un mot anglais puis sur sa définition française.',
     howToPlay: [
       'Retrouvez toutes les paires mot anglais ↔ définition française le plus vite possible.',
@@ -37,8 +35,7 @@ export const GAME_CATALOG: GameMeta[] = [
     shortDesc: 'Remettez les étiquettes dans le bon ordre pour former une phrase anglaise naturelle.',
     skillLabel: 'Syntaxe & ordre des mots',
     durationLabel: '6 défis',
-    imageUrl: './images/sentence_builder.jpg',
-    accentHex: '#1D4ED8',
+    accentHex: '#5CC8EE',
     controlsHint: 'Cliquez sur les mots ou tapez 1–9. Entrée valide la phrase.',
     howToPlay: [
       'Lisez la consigne en français et assemblez les mots dans l’ordre exact.',
@@ -52,8 +49,7 @@ export const GAME_CATALOG: GameMeta[] = [
     shortDesc: 'Repérez la faute cachée dans une phrase, puis choisissez la meilleure correction.',
     skillLabel: 'Repérage & correction',
     durationLabel: '6 enquêtes',
-    imageUrl: './images/grammar_detective.jpg',
-    accentHex: '#0F766E',
+    accentHex: '#FF9447',
     controlsHint: 'Cliquez sur le segment fautif, puis sélectionnez la correction.',
     howToPlay: [
       'Chaque phrase est découpée en 4 segments : un seul contient une erreur.',
@@ -67,8 +63,7 @@ export const GAME_CATALOG: GameMeta[] = [
     shortDesc: 'Choisissez le mot ou l’expression idiomatique qui s’accorde le mieux au contexte.',
     skillLabel: 'Vocabulaire & nuance',
     durationLabel: '6 phrases',
-    imageUrl: './images/context_match.jpg',
-    accentHex: '#047857',
+    accentHex: '#B9A0FF',
     controlsHint: 'Cliquez sur une option ou tapez 1–4. Sauvegardez vos mots favoris.',
     howToPlay: [
       'Utilisez le ton et le sens de la phrase pour trouver le mot exact.',
@@ -82,8 +77,7 @@ export const GAME_CATALOG: GameMeta[] = [
     shortDesc: 'Classez chaque carte dans le bon bac grammatical, à votre rythme ou en 45 secondes.',
     skillLabel: 'Réflexes & tri',
     durationLabel: '8–9 cartes',
-    imageUrl: './images/speed_sort.jpg',
-    accentHex: '#D97706',
+    accentHex: '#A9DC5B',
     controlsHint: 'Cliquez sur un bac ou utilisez les touches 1, 2, 3 (ou flèches).',
     howToPlay: [
       'Choisissez un thème : A ou An, Fewer ou Less, Nature des mots, Registre.',
@@ -99,7 +93,7 @@ export const QUICK_ROUND_META: GameMeta = {
   shortDesc: 'Un mix rythmé de 6 questions mêlant quiz à trous, enquête et vocabulaire.',
   skillLabel: 'Entraînement mixte',
   durationLabel: '6 questions',
-  accentHex: '#2563EB',
+  accentHex: '#FFC629',
   controlsHint: 'Les commandes s’adaptent automatiquement à chaque défi.',
   howToPlay: [
     'Enchaînez des phrases à trous, des corrections et des choix de vocabulaire.',

@@ -1,3 +1,4 @@
+import { Meadow } from './components/Ladybird';
 import { useEffect, useState } from 'react';
 import { AppView, Difficulty, GameId, GrammarRule, ProgressData } from './types';
 import { TopBar } from './components/TopBar';
@@ -88,7 +89,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F6F7F9] text-[#111827]">
+    <div className="min-h-screen flex flex-col bg-[#4CCFC0] text-[#1D1A1A]">
       <TopBar
         activeView={view}
         onNavigate={handleNavigate}
@@ -270,11 +271,11 @@ export default function App() {
         )}
       </main>
 
-      <footer className="border-t border-[#E2E6EC] bg-white">
-        <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-4 px-6 py-5 text-xs text-[#6B7280]">
-          <span className="font-display text-sm font-semibold text-[#111827]">Wordcraft</span>
-          <span>Votre progression est enregistrée localement dans votre navigateur.</span>
-        </div>
+      <footer className="relative overflow-hidden pt-16">
+        <Meadow className="block h-[110px] w-full" />
+        <p className="absolute inset-x-4 bottom-2 text-center text-xs leading-tight font-medium text-white">
+          Votre progression est enregistrée localement dans votre navigateur.
+        </p>
       </footer>
     </div>
   );

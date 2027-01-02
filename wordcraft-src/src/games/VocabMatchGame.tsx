@@ -212,31 +212,31 @@ export function VocabMatchGame({
         <button
           type="button"
           onClick={onExit}
-          className="mb-6 text-sm font-medium text-[#4B5563] hover:text-[#111827] cursor-pointer"
+          className="mb-6 text-sm font-medium text-[#443E3E] hover:text-[#1D1A1A] cursor-pointer"
         >
           ← Retour aux jeux
         </button>
-        <div className="rounded-xl border border-[#E2E6EC] bg-white p-8">
-          <div className="text-xs font-medium text-[#6B7280] mb-2">Mémoire &amp; rapidité</div>
-          <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#111827]">
+        <div className="rounded-xl border border-[#DDD5D4] bg-white p-8">
+          <div className="text-xs font-medium text-[#443E3E] mb-2">Mémoire &amp; rapidité</div>
+          <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#1D1A1A]">
             Paires de mots
           </h1>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#4B5563]">
+          <p className="mt-3 text-[15px] leading-relaxed text-[#443E3E]">
             Associez chaque mot anglais à sa définition française sur une grille interactive. Un chronomètre et un multiplicateur de série récompensent votre précision et votre rapidité.
           </p>
 
           <div className="mt-6">
-            <div className="text-xs font-medium text-[#4B5563] mb-2.5">Choisir un niveau</div>
-            <div className="inline-flex rounded-lg bg-[#EFF1F5] p-1 gap-1">
+            <div className="text-xs font-medium text-[#443E3E] mb-2.5">Choisir un niveau</div>
+            <div className="inline-flex rounded-lg bg-[#F4F0EF] p-1 gap-1">
               {(['beginner', 'intermediate', 'advanced'] as Difficulty[]).map((level) => (
                 <button
                   key={level}
                   type="button"
                   onClick={() => setDifficulty(level)}
-                  className={`rounded-md px-4 py-2 text-sm font-medium transition-colors cursor-pointer ${
+                  className={`rounded-md px-2.5 sm:px-4 py-2 text-sm font-medium transition-colors cursor-pointer ${
                     difficulty === level
-                      ? 'bg-white text-[#111827] shadow-xs'
-                      : 'text-[#4B5563] hover:text-[#111827]'
+                      ? 'bg-[#FFC629] text-[#1D1A1A]'
+                      : 'text-[#443E3E] hover:text-[#1D1A1A]'
                   }`}
                 >
                   {formatDifficultyFr(level)}
@@ -245,7 +245,7 @@ export function VocabMatchGame({
             </div>
           </div>
 
-          <ul className="mt-6 space-y-2 border-t border-[#E2E6EC] pt-5 text-sm text-[#4B5563]">
+          <ul className="mt-6 space-y-2 border-t border-[#DDD5D4] pt-5 text-sm text-[#443E3E]">
             <li>Cliquez sur une carte mot anglais (fond blanc), puis sur sa définition française (fond gris clair).</li>
             <li>Enchaînez les paires sans erreur pour augmenter le bonus de série (+20 pts/combo).</li>
             <li>Plus vous terminez vite, plus le bonus chrono est élevé.</li>
@@ -255,11 +255,11 @@ export function VocabMatchGame({
             <button
               type="button"
               onClick={() => startSession(difficulty)}
-              className="rounded-lg bg-[#2563EB] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#1D4ED8] transition-colors cursor-pointer"
+              className="rounded-lg bg-[#1D1A1A] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#3A3434] transition-colors cursor-pointer"
             >
               Lancer la grille
             </button>
-            <span className="text-xs text-[#6B7280] font-mono tabular-nums">
+            <span className="text-xs text-[#443E3E] font-mono tabular-nums">
               {pairCount} paires · {pairCount * 2} cartes
               {previousBestTime ? ` · Record : ${formatSeconds(previousBestTime)}` : ''}
             </span>
@@ -309,11 +309,11 @@ export function VocabMatchGame({
         extraStatLabel={`${moves} essais`}
       />
 
-      <div className="rounded-xl border border-[#E2E6EC] bg-white p-5 sm:p-7">
-        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#6B7280] mb-4">
+      <div className="rounded-xl border border-[#DDD5D4] bg-white p-5 sm:p-7">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#443E3E] mb-4">
           <span>
-            Associez les <strong className="text-[#111827]">mots anglais</strong> aux{' '}
-            <strong className="text-[#111827]">définitions françaises</strong>
+            Associez les <strong className="text-[#1D1A1A]">mots anglais</strong> aux{' '}
+            <strong className="text-[#1D1A1A]">définitions françaises</strong>
           </span>
           <span className="font-mono tabular-nums">
             {pairs.length - matchedPairIds.length} paire(s) restante(s)
@@ -329,17 +329,17 @@ export function VocabMatchGame({
 
             let cls =
               tile.side === 'word'
-                ? 'border-[#CBD5E1] bg-white text-[#111827] hover:border-[#2563EB] hover:bg-[#EFF6FF]'
-                : 'border-[#E2E6EC] bg-[#F6F7F9] text-[#374151] hover:border-[#2563EB] hover:bg-[#EFF6FF]';
+                ? 'border-[#8A8181] bg-white text-[#1D1A1A] hover:border-[#0A6C61] hover:bg-[#DDF6F3]'
+                : 'border-[#DDD5D4] bg-[#F4F0EF] text-[#3A3434] hover:border-[#0A6C61] hover:bg-[#DDF6F3]';
 
             if (isSelected) {
-              cls = 'border-[#2563EB] bg-[#EFF6FF] text-[#1E40AF] ring-2 ring-[#2563EB]/25 scale-[1.01]';
+              cls = 'border-[#0A6C61] bg-[#DDF6F3] text-[#1D1A1A] ring-2 ring-[#0A6C61]/25 scale-[1.01]';
             }
             if (isWrong) {
-              cls = 'border-[#DC2626] bg-[#DC2626]/10 text-[#991B1B] animate-shake';
+              cls = 'border-[#BF1B33] bg-[#BF1B33]/10 text-[#8F1226] animate-shake';
             }
             if (isMatched) {
-              cls = 'border-[#059669]/40 bg-[#059669]/10 text-[#065F46] cursor-default opacity-80';
+              cls = 'border-[#1F6335]/40 bg-[#1F6335]/10 text-[#173F23] cursor-default opacity-80';
             }
 
             return (
@@ -355,7 +355,7 @@ export function VocabMatchGame({
                     <span className="font-display text-lg sm:text-xl font-semibold leading-tight">
                       {tile.label}
                     </span>
-                    <span className="mt-1 text-[11px] italic text-[#6B7280]">
+                    <span className="mt-1 text-[11px] italic text-[#443E3E]">
                       {tile.sublabel}
                     </span>
                   </>
@@ -367,7 +367,7 @@ export function VocabMatchGame({
 
                 {isMatched && (
                   <CheckCircle2
-                    className="absolute right-2 top-2 h-4 w-4 text-[#059669]"
+                    className="absolute right-2 top-2 h-4 w-4 text-[#1F6335]"
                     aria-hidden="true"
                   />
                 )}
@@ -386,7 +386,7 @@ export function VocabMatchGame({
                         speakWord(tile.label);
                       }
                     }}
-                    className="absolute left-2 top-2 rounded p-0.5 text-[#065F46] hover:bg-[#059669]/15"
+                    className="absolute left-2 top-2 rounded p-0.5 text-[#173F23] hover:bg-[#1F6335]/15"
                   >
                     <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
                   </span>
@@ -397,23 +397,23 @@ export function VocabMatchGame({
         </div>
 
         {/* Live Feedback Strip */}
-        <div className="mt-5 min-h-[52px] rounded-lg border border-[#E2E6EC] bg-[#F6F7F9] px-4 py-3 flex items-center justify-between gap-3 text-sm">
+        <div className="mt-5 min-h-[52px] rounded-lg border border-[#DDD5D4] bg-[#F4F0EF] px-4 py-3 flex items-center justify-between gap-3 text-sm">
           {lastTip ? (
             <div className="flex flex-wrap items-baseline gap-2">
               <span
-                className={`font-semibold ${lastTip.ok ? 'text-[#059669]' : 'text-[#DC2626]'}`}
+                className={`font-semibold ${lastTip.ok ? 'text-[#1F6335]' : 'text-[#BF1B33]'}`}
               >
                 {lastTip.ok ? `Paire trouvée : ${lastTip.word}` : lastTip.word}
               </span>
-              <span className="text-[#374151]">{lastTip.def}</span>
+              <span className="text-[#3A3434]">{lastTip.def}</span>
               {lastTip.note && (
-                <span className="text-xs font-medium text-[#92400E] bg-[#FFFBEB] px-2 py-0.5 rounded">
+                <span className="text-xs font-medium text-[#5F3900] bg-[#FFF1C9] px-2 py-0.5 rounded">
                   {lastTip.note}
                 </span>
               )}
             </div>
           ) : (
-            <span className="text-[#6B7280]">
+            <span className="text-[#443E3E]">
               Sélectionnez une première carte pour démarrer la série.
             </span>
           )}
