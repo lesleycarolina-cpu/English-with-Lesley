@@ -123,6 +123,12 @@
   #panel-wordcraft h1.stage-title{text-align:left;margin-bottom:6px;}
   .wordcraft-open{margin:0 0 14px;font-weight:700;}
   .wordcraft-open a{color:var(--ink);}
+  .lesson-share{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-bottom:14px;padding:12px 18px;background:#fff;border-radius:24px;}
+  .lesson-share select,#share-link{min-height:44px;padding:6px 16px;border:2px solid var(--ink);border-radius:99px;background:#fff;color:var(--ink);font-size:1rem;}
+  .lesson-share select{font-weight:700;}
+  .lesson-share button.action{min-height:44px;padding:8px 20px;}
+  #share-link{flex:1 1 260px;}
+  #share-msg{font-weight:700;color:var(--leaf-dark);}
   .wordcraft-frame{display:block;width:100%;height:80vh;min-height:560px;border:0;background:var(--tab);}
 
   .login-gate{position:fixed;inset:0;z-index:1000;display:flex;overflow-y:auto;padding:20px 20px 120px;background:#5CC8EE;}
@@ -953,6 +959,14 @@
       <div class="eyebrow">Wordcraft</div>
       <h1 class="stage-title">Play with grammar and words</h1>
       <p class="wordcraft-open"><a href="wordcraft/index.html" target="_blank" rel="noopener">Open full screen ↗</a></p>
+      <div class="lesson-share">
+        <strong>Share for this lesson</strong>
+        <label for="share-mins">Lasts</label>
+        <select id="share-mins"><option value="30">30 min</option><option value="45">45 min</option><option value="60" selected>60 min</option><option value="90">90 min</option></select>
+        <button class="action" id="share-copy">Copy student link</button>
+        <input class="hidden" id="share-link" readonly aria-label="Student link">
+        <span id="share-msg" role="status"></span>
+      </div>
       <iframe class="wordcraft-frame" id="wordcraft-frame" title="Wordcraft word and grammar games" data-src="wordcraft/index.html"></iframe>
     </div>
 
@@ -3369,6 +3383,19 @@ showWarmup(); showVocab(); showIdiom(); showGrammar(); showScramble(); renderTim
   // A new tab always opens at its top.
   document.querySelectorAll('.nav-btn').forEach(b=>b.addEventListener('click',()=>{ window.scrollTo(0,0); b.scrollIntoView({block:'nearest',inline:'center'}); }));
 }
+
+// ---------- SHARE THE GAMES FOR ONE LESSON ----------
+// The link carries its own end time; the games read it and close then (see wordcraft-src LessonPass).
+document.getElementById('share-copy').addEventListener('click', async ()=>{
+  const end = Date.now() + document.getElementById('share-mins').value*60000;
+  const base = location.protocol.startsWith('http') ? location.href : 'https://lesleycarolina-cpu.github.io/English-with-Lesley/';
+  const link = new URL('wordcraft/', base); link.search = '?until='+end.toString(36);
+  const box = document.getElementById('share-link'), msg = document.getElementById('share-msg');
+  box.value = link.href; box.classList.remove('hidden');
+  const at = new Date(end).toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
+  try{ await navigator.clipboard.writeText(link.href); msg.textContent = `Copied! Works until ${at}.`; }
+  catch(e){ box.focus(); box.select(); msg.textContent = `Copy the link in the box. It works until ${at}.`; }
+});
 </script>
 </body>
 </html>
